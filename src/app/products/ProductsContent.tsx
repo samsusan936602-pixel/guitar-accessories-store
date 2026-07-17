@@ -42,6 +42,8 @@ export function ProductsContent() {
   const [loadingMore, setLoadingMore] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [filtersOpen, setFiltersOpen] = useState(false);
+  const filterButtonRef = useRef<HTMLButtonElement>(null);
+  const filterRegionRef = useRef<HTMLElement>(null);
 
   const [minPriceInput, setMinPriceInput] = useState(() =>
     centsToDollarInput(minPriceParam),
@@ -64,6 +66,33 @@ export function ProductsContent() {
       .then((response) => setCategories(response.items))
       .catch(() => setCategories([]));
   }, []);
+
+  useEffect(() => {
+    if (!filtersOpen) return;
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== "Escape") return;
+      event.preventDefault();
+      setFiltersOpen(false);
+      requestAnimationFrame(() => filterButtonRef.current?.focus());
+    };
+
+    const handlePointerDown = (event: PointerEvent) => {
+      if (
+        event.target instanceof Node &&
+        !filterRegionRef.current?.contains(event.target)
+      ) {
+        setFiltersOpen(false);
+      }
+    };
+
+    document.addEventListener("keydown", handleKeyDown);
+    document.addEventListener("pointerdown", handlePointerDown);
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      document.removeEventListener("pointerdown", handlePointerDown);
+    };
+  }, [filtersOpen]);
 
   const fetchFirstPage = useCallback(async () => {
     const seq = ++fetchSeq.current;
@@ -163,10 +192,12 @@ export function ProductsContent() {
       </div>
 
       <section
+        ref={filterRegionRef}
         aria-label="Product filters"
         className="mt-8 rounded-lg border border-[var(--line)] bg-[var(--paper-strong)] p-4 sm:p-5"
       >
         <button
+          ref={filterButtonRef}
           type="button"
           aria-expanded={filtersOpen}
           aria-controls="product-filter-controls"
