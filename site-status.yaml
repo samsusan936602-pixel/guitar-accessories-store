@@ -1,16 +1,16 @@
 schema_version: "1.0.0"
-revision: 4
+revision: 5
 run_id: null
 site_id: SITE-12
-state: USER_REVIEW
+state: FIXING
 interrupted_status: null
-status_reason: common-chord-redesign-qa-pass-with-concerns
+status_reason: user-requested-public-product-image-import
 contract:
   version: 1
   commit: pending
   sha256: CE9A9A3DAD73C4AE89A78BC91A5709952038E2530481467BDC654C140B6E4263
 started_at: "2026-07-17T00:00:00Z"
-updated_at: "2026-07-17T17:56:12+08:00"
+updated_at: "2026-07-17T18:37:58+08:00"
 updated_by: site-controller
 budgets:
   wall_clock_limit_minutes: 240
@@ -46,6 +46,10 @@ tasks:
     agent: qa
     status: DONE
     description: Visual, responsive, accessibility, and shopping-flow verification
+  - id: T-PROD-IMAGES-001
+    agent: product
+    status: RUNNING
+    description: Trial import of openly licensed, traceable product imagery
 blockers: []
 evidence_refs:
   - reports/qa-self-review.md
