@@ -25,24 +25,30 @@ export function ProductImage({
   sizes,
   className,
 }: ProductImageProps) {
+  const resolvedSource = resolveProductImage(src, categorySlug);
   const fallback =
     fallbackByCategory[categorySlug] ?? fallbackByCategory["guitar-strings"];
-  const [imageSource, setImageSource] = useState(() =>
-    resolveProductImage(src, categorySlug),
-  );
+  const [failedSource, setFailedSource] = useState<string | null>(null);
+  const displaySource =
+    failedSource === resolvedSource ? fallback : resolvedSource;
+  const isRemoteSource =
+    typeof displaySource === "string" &&
+    (displaySource.startsWith("http://") ||
+      displaySource.startsWith("https://"));
 
   return (
     <Image
       fill
-      src={imageSource}
+      src={displaySource}
       alt={alt}
       priority={priority}
       sizes={sizes}
       className={className}
+      unoptimized={isRemoteSource}
       onError={() => {
-        setImageSource((currentSource) =>
-          currentSource === fallback ? currentSource : fallback,
-        );
+        if (displaySource !== fallback && typeof resolvedSource === "string") {
+          setFailedSource(resolvedSource);
+        }
       }}
     />
   );
