@@ -108,7 +108,7 @@ export function CategoryMosaic({
 
       {knownCategories.length === 0 ? (
         <div className="border-y border-line py-12">
-          <p className="max-w-xl leading-7 text-muted">
+          <p className="max-w-xl leading-7 text-forest-soft">
             Categories are temporarily unavailable. You can still browse the
             full collection.
           </p>

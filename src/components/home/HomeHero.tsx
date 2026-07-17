@@ -17,7 +17,7 @@ export function HomeHero() {
             >
               Ready when inspiration shows up.
             </h1>
-            <p className="mt-7 max-w-md text-base leading-7 text-muted sm:text-lg">
+            <p className="mt-7 max-w-md text-base leading-7 text-forest-soft sm:text-lg">
               Thoughtfully chosen accessories that help you practice, play,
               and sound your best—every day.
             </p>

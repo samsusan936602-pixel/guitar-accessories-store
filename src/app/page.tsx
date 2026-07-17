@@ -56,7 +56,7 @@ export default async function HomePage() {
           </Link>
         </div>
         {featuredProducts === null ? (
-          <p className="border-y border-line py-10 leading-7 text-muted">
+          <p className="border-y border-line py-10 leading-7 text-forest-soft">
             Products are temporarily unavailable.{" "}
             <Link
               href="/products"

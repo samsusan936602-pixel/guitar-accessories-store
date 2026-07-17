@@ -33,7 +33,7 @@ export function TrustStrip() {
           >
             “Common Chord has the little things that make a huge difference.”
           </blockquote>
-          <figcaption className="mt-6 text-sm font-semibold text-muted">
+          <figcaption className="mt-6 text-sm font-semibold text-forest-soft">
             Marcus H., Nashville
           </figcaption>
         </figure>
@@ -48,7 +48,7 @@ export function TrustStrip() {
               />
               <div>
                 <h3 className="text-sm font-semibold text-forest">{title}</h3>
-                <p className="mt-1 text-sm text-muted">{detail}</p>
+                <p className="mt-1 text-sm text-forest-soft">{detail}</p>
               </div>
             </div>
           ))}

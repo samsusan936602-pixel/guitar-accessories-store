@@ -56,7 +56,7 @@ export function StarterKits() {
           >
             Start strong. Sound great.
           </h2>
-          <p className="mt-3 leading-7 text-muted">
+          <p className="mt-3 leading-7 text-forest-soft">
             Practical starting points made from the accessories already in our
             collection.
           </p>
@@ -76,7 +76,7 @@ export function StarterKits() {
                 <h3 className="font-display text-3xl font-semibold leading-tight text-forest">
                   {kit.name}
                 </h3>
-                <p className="mt-3 text-sm leading-6 text-muted">
+                <p className="mt-3 text-sm leading-6 text-forest-soft">
                   {kit.description}
                 </p>
                 <p className="mt-6 font-semibold text-ink">{kit.price}</p>
