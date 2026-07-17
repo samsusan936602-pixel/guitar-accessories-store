@@ -20,6 +20,12 @@ export function ProductDetail({ product }: ProductDetailProps) {
   const [adding, setAdding] = useState(false);
   const { addToCart } = useCart();
 
+  const handleSelectVariant = (variant: ProductVariant) => {
+    setSelectedVariant(variant);
+    const maxQuantity = Math.max(1, Math.min(variant.stock, 20));
+    setQuantity((current) => Math.min(Math.max(current, 1), maxQuantity));
+  };
+
   const handleAddToCart = async () => {
     if (!selectedVariant) return;
     setAdding(true);
@@ -75,7 +81,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
             {product.name}
           </h1>
           {product.brand && (
-            <p className="mt-2 text-sm text-[var(--muted)]">by {product.brand}</p>
+            <p className="mt-2 text-sm text-[var(--forest-soft)]">by {product.brand}</p>
           )}
         </div>
 
@@ -87,7 +93,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
 
         <div>
           <h2 className="text-sm font-semibold text-[var(--forest)]">Description</h2>
-          <p className="mt-2 text-base leading-7 text-[var(--muted)]">
+          <p className="mt-2 text-base leading-7 text-[var(--forest-soft)]">
             {product.description}
           </p>
         </div>
@@ -95,11 +101,11 @@ export function ProductDetail({ product }: ProductDetailProps) {
         <VariantSelector
           variants={product.variants}
           selectedId={selectedVariant?.id ?? null}
-          onSelect={setSelectedVariant}
+          onSelect={handleSelectVariant}
         />
 
         {selectedVariant ? (
-          <p className="text-sm text-[var(--muted)]">
+          <p className="text-sm text-[var(--forest-soft)]">
             SKU: {selectedVariant.sku}
             {selectedVariant.stock > 0 && ` · ${selectedVariant.stock} in stock`}
           </p>
@@ -147,15 +153,15 @@ export function ProductDetail({ product }: ProductDetailProps) {
         <dl className="grid gap-3 border-y border-[var(--line)] py-5 text-sm sm:grid-cols-3">
           <div>
             <dt className="font-semibold text-[var(--forest)]">Delivery</dt>
-            <dd className="mt-1 text-[var(--muted)]">Free shipping over $50</dd>
+            <dd className="mt-1 text-[var(--forest-soft)]">Free shipping over $50</dd>
           </div>
           <div>
             <dt className="font-semibold text-[var(--forest)]">Returns</dt>
-            <dd className="mt-1 text-[var(--muted)]">30-day returns</dd>
+            <dd className="mt-1 text-[var(--forest-soft)]">30-day returns</dd>
           </div>
           <div>
             <dt className="font-semibold text-[var(--forest)]">Help</dt>
-            <dd className="mt-1 text-[var(--muted)]">
+            <dd className="mt-1 text-[var(--forest-soft)]">
               Questions? We’re musicians too.
             </dd>
           </div>

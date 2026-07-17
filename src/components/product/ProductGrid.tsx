@@ -5,7 +5,7 @@ export function ProductGrid({ products }: { products: Product[] }) {
   if (products.length === 0) {
     return (
       <div className="py-16 text-center">
-        <p className="text-[var(--muted)]">No products found.</p>
+        <p className="text-[var(--forest-soft)]">No products found.</p>
       </div>
     );
   }

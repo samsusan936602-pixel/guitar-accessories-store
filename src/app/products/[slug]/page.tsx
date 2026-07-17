@@ -73,14 +73,16 @@ export default async function ProductPage({ params }: Props) {
       { "@type": "ListItem", position: 3, name: product.name, item: `/products/${product.slug}` },
     ],
   };
+  const productJsonLd = JSON.stringify(jsonLd).replace(/</g, "\\u003c");
+  const breadcrumbJsonLd = JSON.stringify(breadcrumbLd).replace(/</g, "\\u003c");
 
   return (
     <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: productJsonLd }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: breadcrumbJsonLd }} />
 
       {/* Breadcrumbs */}
-      <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-[var(--muted)]">
+      <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-[var(--forest-soft)]">
         <Link href="/" className="rounded-sm hover:text-[var(--terracotta)]">Home</Link>
         <span aria-hidden="true">/</span>
         <Link href="/products" className="rounded-sm hover:text-[var(--terracotta)]">Products</Link>

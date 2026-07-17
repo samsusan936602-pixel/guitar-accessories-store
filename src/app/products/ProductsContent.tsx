@@ -97,6 +97,7 @@ export function ProductsContent() {
   const fetchFirstPage = useCallback(async () => {
     const seq = ++fetchSeq.current;
     setLoading(true);
+    setLoadingMore(false);
     setError(null);
     try {
       const response = await listProducts({
@@ -179,7 +180,7 @@ export function ProductsContent() {
         <h1 className="mt-3 font-display text-4xl font-semibold leading-none text-[var(--forest)] sm:text-5xl">
           Everyday gear
         </h1>
-        <p className="mt-4 text-base leading-7 text-[var(--muted)]">
+        <p className="mt-4 text-base leading-7 text-[var(--forest-soft)]">
           Thoughtful essentials for practice, rehearsal, care, and the music
           you make every day.
         </p>
@@ -301,7 +302,7 @@ export function ProductsContent() {
       </section>
 
       {q && (
-        <p className="mt-5 text-sm text-[var(--muted)]">
+        <p className="mt-5 text-sm text-[var(--forest-soft)]">
           Search results for &quot;
           <span className="font-semibold text-[var(--ink)]">{q}</span>&quot;
         </p>
@@ -314,7 +315,7 @@ export function ProductsContent() {
           <EmptyState
             title="Something went wrong"
             description={error}
-            action={{ label: "Try Again", href: "/products" }}
+            action={{ label: "Try Again", onClick: fetchFirstPage }}
           />
         ) : products.length === 0 ? (
           <EmptyState
@@ -336,7 +337,7 @@ export function ProductsContent() {
                   {loadingMore ? "Loading..." : "Load More"}
                 </button>
               ) : (
-                <p className="text-sm text-[var(--muted)]">
+                <p className="text-sm text-[var(--forest-soft)]">
                   Showing {products.length} of {total} result
                   {total === 1 ? "" : "s"}
                 </p>

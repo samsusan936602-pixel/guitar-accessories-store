@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { AlertCircle, CheckCircle2, Info } from "lucide-react";
 
 interface ToastProps {
@@ -26,7 +26,7 @@ export function Toast({ message, type = "info", onClose }: ToastProps) {
   return (
     <div
       role={type === "error" ? "alert" : "status"}
-      className={`fixed bottom-4 right-4 z-50 flex max-w-[calc(100vw-2rem)] items-center gap-3 rounded-lg border ${treatment} px-4 py-3 text-[var(--paper)] shadow-lg`}
+      className={`pointer-events-auto flex items-center gap-3 rounded-lg border ${treatment} px-4 py-3 text-[var(--paper)] shadow-lg`}
     >
       <Icon aria-hidden="true" className="h-5 w-5 shrink-0" />
       <p className="text-sm font-medium">{message}</p>
@@ -37,12 +37,18 @@ export function Toast({ message, type = "info", onClose }: ToastProps) {
 let toastId = 0;
 let toastListener: ((msg: string, type: "success" | "error" | "info") => void) | null = null;
 
+interface ToastEntry {
+  id: number;
+  message: string;
+  type: "success" | "error" | "info";
+}
+
 export function showToast(message: string, type: "success" | "error" | "info" = "info") {
   toastListener?.(message, type);
 }
 
 export function ToastContainer() {
-  const [toasts, setToasts] = useState<{ id: number; message: string; type: "success" | "error" | "info" }[]>([]);
+  const [toasts, setToasts] = useState<ToastEntry[]>([]);
 
   useEffect(() => {
     toastListener = (message, type) => {
@@ -52,13 +58,35 @@ export function ToastContainer() {
     return () => { toastListener = null; };
   }, []);
 
-  const remove = (id: number) => setToasts((prev) => prev.filter((t) => t.id !== id));
+  const remove = useCallback((id: number) => {
+    setToasts((current) => current.filter((toast) => toast.id !== id));
+  }, []);
 
   return (
-    <>
-      {toasts.map((t) => (
-        <Toast key={t.id} message={t.message} type={t.type} onClose={() => remove(t.id)} />
+    <div className="pointer-events-none fixed bottom-4 right-4 z-50 flex w-[min(24rem,calc(100vw-2rem))] flex-col gap-3">
+      {toasts.map((toast) => (
+        <ToastItem key={toast.id} toast={toast} onRemove={remove} />
       ))}
-    </>
+    </div>
+  );
+}
+
+function ToastItem({
+  toast,
+  onRemove,
+}: {
+  toast: ToastEntry;
+  onRemove: (id: number) => void;
+}) {
+  const handleClose = useCallback(() => {
+    onRemove(toast.id);
+  }, [onRemove, toast.id]);
+
+  return (
+    <Toast
+      message={toast.message}
+      type={toast.type}
+      onClose={handleClose}
+    />
   );
 }
