@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { Menu, Search, ShoppingBag, UserRound, X } from "lucide-react";
 import { BrandMark } from "@/components/layout/BrandMark";
 import { useAuth } from "@/contexts/AuthContext";
@@ -15,8 +16,9 @@ const navigation = [
 ] as const;
 
 export function Header() {
-  const { user, logout } = useAuth();
-  const { cart } = useCart();
+  const router = useRouter();
+  const { user, loading: authLoading, logout } = useAuth();
+  const { cart, fetchCart } = useCart();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
   const [userMenuOpen, setUserMenuOpen] = useState(false);
@@ -31,12 +33,10 @@ export function Header() {
 
       if (mobileOpen && !headerRef.current?.contains(target)) {
         setMobileOpen(false);
-        requestAnimationFrame(() => mobileToggleRef.current?.focus());
       }
 
       if (userMenuOpen && !userMenuRef.current?.contains(target)) {
         setUserMenuOpen(false);
-        requestAnimationFrame(() => userMenuButtonRef.current?.focus());
       }
     };
 
@@ -62,10 +62,17 @@ export function Header() {
     };
   }, [mobileOpen, userMenuOpen]);
 
+  useEffect(() => {
+    if (!authLoading) {
+      void fetchCart();
+    }
+  }, [authLoading, fetchCart, user]);
+
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
     if (searchQuery.trim()) {
-      window.location.href = `/products?q=${encodeURIComponent(searchQuery.trim())}`;
+      setMobileOpen(false);
+      router.push(`/products?q=${encodeURIComponent(searchQuery.trim())}`);
     }
   };
 
@@ -89,7 +96,7 @@ export function Header() {
             placeholder="Search the shop"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            className="min-h-11 w-full border border-line bg-paper-strong pl-11 pr-4 text-sm text-ink placeholder:text-muted focus:outline-none"
+            className="min-h-11 w-full border border-line bg-paper-strong pl-11 pr-4 text-sm text-ink placeholder:text-muted"
           />
         </form>
 
@@ -224,7 +231,7 @@ export function Header() {
               placeholder="Search the shop"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="min-h-11 w-full border border-line bg-paper-strong pl-11 pr-4 text-sm text-ink placeholder:text-muted focus:outline-none"
+              className="min-h-11 w-full border border-line bg-paper-strong pl-11 pr-4 text-sm text-ink placeholder:text-muted"
             />
           </form>
           <nav aria-label="Mobile navigation" className="flex flex-col">
