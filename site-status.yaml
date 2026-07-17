@@ -1,16 +1,16 @@
 schema_version: "1.0.0"
-revision: 5
+revision: 6
 run_id: null
 site_id: SITE-12
-state: FIXING
+state: ON_HOLD
 interrupted_status: null
-status_reason: user-requested-public-product-image-import
+status_reason: exact-product-catalog-requires-authorized-source-or-credentials
 contract:
   version: 1
   commit: pending
   sha256: CE9A9A3DAD73C4AE89A78BC91A5709952038E2530481467BDC654C140B6E4263
 started_at: "2026-07-17T00:00:00Z"
-updated_at: "2026-07-17T18:37:58+08:00"
+updated_at: "2026-07-18T02:06:02+08:00"
 updated_by: site-controller
 budgets:
   wall_clock_limit_minutes: 240
@@ -48,9 +48,11 @@ tasks:
     description: Visual, responsive, accessibility, and shopping-flow verification
   - id: T-PROD-IMAGES-001
     agent: product
-    status: RUNNING
-    description: Trial import of openly licensed, traceable product imagery
-blockers: []
+    status: BLOCKED
+    description: Replace synthetic catalog records with exact, traceable products and explicitly reusable matching images
+blockers:
+  - No audited source currently supplies all 101 required exact products with current USD prices, source-backed variants, exact matching images, and explicit commercial-compatible reuse rights.
+  - Progress requires an authorized catalog source such as verified Open Icecat access, a manufacturer/distributor syndication feed, or equivalent written image-use permission.
 evidence_refs:
   - reports/qa-self-review.md
   - docs/test-results/common-chord/desktop-home.png
@@ -60,3 +62,5 @@ evidence_refs:
   - docs/test-results/common-chord/comparison.png
   - design-qa.md
   - docs/requirements/requirements-matrix.md
+  - data/raw/product-catalog/source-audit.json
+  - data/raw/product-catalog/candidates.json
