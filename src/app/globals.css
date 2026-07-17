@@ -1,40 +1,52 @@
 @import "tailwindcss";
 
+:root {
+  --paper: #f5f0e6;
+  --paper-strong: #ebe4d6;
+  --forest: #18352b;
+  --forest-soft: #2e5144;
+  --terracotta: #a45132;
+  --sage: #aab6a4;
+  --ink: #17231f;
+  --muted: #66736d;
+  --line: #d8d1c4;
+}
+
 @theme inline {
   --font-sans: var(--font-body);
   --font-display: var(--font-heading);
 
-  --color-paper: #f5f0e6;
-  --color-paper-strong: #ebe4d6;
-  --color-forest: #18352b;
-  --color-forest-soft: #2e5144;
-  --color-terracotta: #a45132;
-  --color-sage: #aab6a4;
-  --color-ink: #17231f;
-  --color-muted: #66736d;
-  --color-line: #d8d1c4;
+  --color-paper: var(--paper);
+  --color-paper-strong: var(--paper-strong);
+  --color-forest: var(--forest);
+  --color-forest-soft: var(--forest-soft);
+  --color-terracotta: var(--terracotta);
+  --color-sage: var(--sage);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
 }
 
 @layer base {
   html {
-    background: #f5f0e6;
+    background: var(--paper);
     scroll-behavior: smooth;
   }
 
   body {
     min-width: 320px;
-    background: #f5f0e6;
-    color: #17231f;
+    background: var(--paper);
+    color: var(--ink);
     @apply antialiased;
   }
 
   ::selection {
-    background: #a45132;
-    color: #f5f0e6;
+    background: var(--terracotta);
+    color: var(--paper);
   }
 
   :focus-visible {
-    outline: 3px solid #a45132;
+    outline: 3px solid var(--terracotta);
     outline-offset: 3px;
   }
 

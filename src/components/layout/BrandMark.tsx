@@ -4,7 +4,7 @@ export function BrandMark() {
   return (
     <Link
       href="/"
-      className="group inline-flex min-h-11 flex-col justify-center leading-none"
+      className="inline-flex min-h-11 flex-col justify-center leading-none group"
       aria-label="Common Chord home"
     >
       <span className="font-display text-[1.65rem] font-semibold tracking-[-0.035em] text-forest">

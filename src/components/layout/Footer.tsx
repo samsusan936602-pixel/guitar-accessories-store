@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BrandMark } from "@/components/brand/BrandMark";
+import { BrandMark } from "@/components/layout/BrandMark";
 
 export function Footer() {
   return (
@@ -26,8 +26,8 @@ export function Footer() {
           <div>
             <h2 className="font-display text-xl font-semibold text-forest">Starter kits</h2>
             <ul className="mt-4 space-y-1">
-              <li><Link href="/products?q=beginner+starter+kit" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">Beginner picks</Link></li>
-              <li><Link href="/products?q=practice+care+kit" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">Practice &amp; care</Link></li>
+              <li><Link href="/products?category=guitar-strings" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">Fresh strings &amp; tune-up</Link></li>
+              <li><Link href="/products?category=cases-storage" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">First rehearsal</Link></li>
             </ul>
           </div>
           <div>
