@@ -63,10 +63,12 @@ export function Header() {
   }, [mobileOpen, userMenuOpen]);
 
   useEffect(() => {
-    if (!authLoading) {
+    if (!authLoading && user) {
       void fetchCart();
     }
   }, [authLoading, fetchCart, user]);
+
+  const visibleCart = user ? cart : null;
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
@@ -115,13 +117,13 @@ export function Header() {
         <div className="hidden items-center gap-1 lg:flex">
           <Link
             href="/cart"
-            aria-label={`Shopping bag${cart?.itemCount ? `, ${cart.itemCount} items` : ""}`}
+            aria-label={`Shopping bag${visibleCart?.itemCount ? `, ${visibleCart.itemCount} items` : ""}`}
             className="relative inline-flex size-11 items-center justify-center text-forest transition-colors hover:text-terracotta"
           >
             <ShoppingBag aria-hidden="true" className="size-5" strokeWidth={1.8} />
-            {(cart?.itemCount ?? 0) > 0 && (
+            {(visibleCart?.itemCount ?? 0) > 0 && (
               <span className="absolute right-0.5 top-0.5 flex min-h-5 min-w-5 items-center justify-center bg-terracotta px-1 text-[0.625rem] font-bold text-paper">
-                {cart?.itemCount}
+                {visibleCart?.itemCount}
               </span>
             )}
           </Link>
@@ -251,7 +253,7 @@ export function Header() {
               onClick={() => setMobileOpen(false)}
             >
               <ShoppingBag aria-hidden="true" className="size-5" strokeWidth={1.8} />
-              Shopping bag ({cart?.itemCount ?? 0})
+              Shopping bag ({visibleCart?.itemCount ?? 0})
             </Link>
             {user ? (
               <>
