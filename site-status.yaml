@@ -1,0 +1,58 @@
+schema_version: "1.0.0"
+revision: 4
+run_id: null
+site_id: SITE-12
+state: USER_REVIEW
+interrupted_status: null
+status_reason: common-chord-redesign-qa-pass-with-concerns
+contract:
+  version: 1
+  commit: pending
+  sha256: CE9A9A3DAD73C4AE89A78BC91A5709952038E2530481467BDC654C140B6E4263
+started_at: "2026-07-17T00:00:00Z"
+updated_at: "2026-07-17T17:56:12+08:00"
+updated_by: site-controller
+budgets:
+  wall_clock_limit_minutes: 240
+  agent_work_limit_minutes: 480
+  wall_clock_used_minutes: 236
+  agent_work_used_minutes: 420
+tasks:
+  - id: T-ARCH-001
+    agent: architect
+    status: DONE
+    description: Requirements analysis, architecture, and frozen API contract
+  - id: T-BE-001
+    agent: backend
+    status: DONE
+    description: Backend API implementation with 32 endpoints
+  - id: T-FE-001
+    agent: frontend
+    status: DONE
+    description: Initial frontend implementation with 16 pages
+  - id: T-QA-001
+    agent: qa
+    status: DONE
+    description: Initial QA and second-round review
+  - id: T-PROD-001
+    agent: product
+    status: DONE
+    description: Product data import with 101 products and 190 variants
+  - id: T-FE-REDESIGN-001
+    agent: frontend
+    status: DONE
+    description: Common Chord full-site visual redesign selected by the user
+  - id: T-QA-REDESIGN-001
+    agent: qa
+    status: DONE
+    description: Visual, responsive, accessibility, and shopping-flow verification
+blockers: []
+evidence_refs:
+  - reports/qa-self-review.md
+  - docs/test-results/common-chord/desktop-home.png
+  - docs/test-results/common-chord/mobile-home.png
+  - docs/test-results/common-chord/desktop-products.png
+  - docs/test-results/common-chord/desktop-product-detail.png
+  - docs/test-results/common-chord/comparison.png
+  - design-qa.md
+  - docs/requirements/requirements-matrix.md
