@@ -1,0 +1,66 @@
+import Link from "next/link";
+import { BrandMark } from "@/components/brand/BrandMark";
+
+export function Footer() {
+  return (
+    <footer className="border-t border-line bg-paper-strong">
+      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_repeat(5,1fr)]">
+          <div className="max-w-xs">
+            <BrandMark />
+            <p className="mt-5 text-sm leading-6 text-muted">
+              Thoughtful essentials for practice rooms, stages, and every song in between.
+            </p>
+          </div>
+          <div>
+            <h2 className="font-display text-xl font-semibold text-forest">Shop</h2>
+            <ul className="mt-4 space-y-1">
+              <li><Link href="/products" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">All gear</Link></li>
+              <li><Link href="/products?category=guitar-strings" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">Guitar Strings</Link></li>
+              <li><Link href="/products?category=picks" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">Picks</Link></li>
+              <li><Link href="/products?category=capos" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">Capos</Link></li>
+              <li><Link href="/products?category=metronomes" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">Metronomes</Link></li>
+              <li><Link href="/products?category=cases-storage" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">Cases &amp; Storage</Link></li>
+            </ul>
+          </div>
+          <div>
+            <h2 className="font-display text-xl font-semibold text-forest">Starter kits</h2>
+            <ul className="mt-4 space-y-1">
+              <li><Link href="/products?q=beginner+starter+kit" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">Beginner picks</Link></li>
+              <li><Link href="/products?q=practice+care+kit" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">Practice &amp; care</Link></li>
+            </ul>
+          </div>
+          <div>
+            <h2 className="font-display text-xl font-semibold text-forest">Account</h2>
+            <ul className="mt-4 space-y-1">
+              <li><Link href="/auth/login" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">Sign In</Link></li>
+              <li><Link href="/auth/register" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">Create account</Link></li>
+              <li><Link href="/account/orders" className="inline-flex min-h-11 items-center text-sm text-muted hover:text-terracotta">Order history</Link></li>
+            </ul>
+          </div>
+          <div>
+            <h2 className="font-display text-xl font-semibold text-forest">Help</h2>
+            <ul className="mt-4 space-y-4 text-sm text-muted">
+              <li><span>Shipping &amp; returns</span></li>
+              <li><span>Care guidance</span></li>
+              <li><span>Contact</span></li>
+            </ul>
+          </div>
+          <div>
+            <h2 className="font-display text-xl font-semibold text-forest">Company</h2>
+            <ul className="mt-4 space-y-4 text-sm text-muted">
+              <li><span>Our story</span></li>
+              <li><span>Journal</span></li>
+              <li><span>Privacy</span></li>
+            </ul>
+          </div>
+        </div>
+        <div className="mt-12 border-t border-line pt-7">
+          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">
+            &copy; 2026 Common Chord
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
