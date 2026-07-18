@@ -52,6 +52,10 @@ function isInside(root, candidatePath) {
   return candidatePath === root || candidatePath.startsWith(root + path.sep);
 }
 
+function isNonEmptyString(value) {
+  return typeof value === "string" && value.trim().length > 0;
+}
+
 async function main() {
   const [
     candidatesDoc,
@@ -126,11 +130,23 @@ async function main() {
   const visualById = new Map(
     visuals.map((decision) => [decision.auditId, decision]),
   );
+  const invalidSourceIds = (sourcesDoc.sources ?? []).filter(
+    (source) => !isNonEmptyString(source.id),
+  );
+  if (invalidSourceIds.length) {
+    errors.push(
+      "source-audit contains missing/empty/non-string source id",
+    );
+  }
   const sourceById = new Map(
-    (sourcesDoc.sources ?? []).map((source) => [source.id, source]),
+    (sourcesDoc.sources ?? [])
+      .filter((source) => isNonEmptyString(source.id))
+      .map((source) => [source.id, source]),
   );
   const duplicateSourceIds = duplicateValues(
-    (sourcesDoc.sources ?? []).map((source) => source.id),
+    (sourcesDoc.sources ?? [])
+      .map((source) => source.id)
+      .filter(isNonEmptyString),
   );
   if (duplicateSourceIds.length) {
     errors.push(
@@ -140,8 +156,20 @@ async function main() {
     );
   }
   for (const source of sourcesDoc.sources ?? []) {
+    const invalidSnapshotIds = (source.evidenceSnapshots ?? []).filter(
+      (snapshot) => !isNonEmptyString(snapshot.id),
+    );
+    if (invalidSnapshotIds.length) {
+      errors.push(
+        `source-audit contains missing/empty/non-string snapshot id in ${
+          isNonEmptyString(source.id) ? source.id : "<invalid-source-id>"
+        }`,
+      );
+    }
     const duplicateSnapshotIds = duplicateValues(
-      (source.evidenceSnapshots ?? []).map((snapshot) => snapshot.id),
+      (source.evidenceSnapshots ?? [])
+        .map((snapshot) => snapshot.id)
+        .filter(isNonEmptyString),
     );
     if (duplicateSnapshotIds.length) {
       errors.push(
@@ -367,13 +395,38 @@ async function main() {
       procurement.unitPrice.amountMinor > 0 &&
       /^[A-Z]{3}$/.test(procurement.unitPrice?.currency ?? "") &&
       Boolean(procurement.observedAt);
-    const boundSource = sourceById.get(
+    const bindingIds = [
       candidate.evidenceBindings?.sourceAuditId,
+      candidate.evidenceBindings?.rightsSnapshotId,
+      candidate.evidenceBindings?.procurementSnapshotId,
+      candidate.evidenceBindings?.visualSnapshotId,
+    ];
+    if (bindingIds.some((id) => !isNonEmptyString(id))) {
+      errors.push(
+        `${candidate.auditId}: accepted candidate contains missing/empty/non-string evidence binding id`,
+      );
+    }
+    const boundSource = isNonEmptyString(
+        candidate.evidenceBindings?.sourceAuditId,
+      )
+      ? sourceById.get(candidate.evidenceBindings.sourceAuditId)
+      : undefined;
+    const normalizedSourceSupplier = normalizeIdentity(
+      boundSource?.supplier,
     );
+    const normalizedCandidateSupplier = normalizeIdentity(
+      candidate.supplier,
+    );
+    if (!normalizedSourceSupplier || !normalizedCandidateSupplier) {
+      errors.push(
+        `${candidate.auditId}: source and candidate supplier must normalize to non-empty values`,
+      );
+    }
     const supplierMatches =
       boundSource &&
-      normalizeIdentity(boundSource.supplier) ===
-        normalizeIdentity(candidate.supplier);
+      Boolean(normalizedSourceSupplier) &&
+      Boolean(normalizedCandidateSupplier) &&
+      normalizedSourceSupplier === normalizedCandidateSupplier;
     if (!supplierMatches) {
       errors.push(
         `${candidate.auditId}: accepted supplier does not match bound source-audit supplier`,

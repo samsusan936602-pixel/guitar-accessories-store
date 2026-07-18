@@ -357,6 +357,57 @@ async function main() {
       "accepted supplier does not match bound source-audit supplier",
     );
 
+    const invalidIdentifiers = await loadDocuments();
+    const invalidIdentifierBase =
+      invalidIdentifiers.rejected.candidates.find(
+        (candidate) =>
+          candidate.auditId.startsWith("jade-") &&
+          candidate.imageEvidence.longestEdge >= 1600 &&
+          candidate.procurementEvidence.proofLevel ===
+            "current-price-and-stock",
+      );
+    const invalidIdentifierAccepted = markAccepted(
+      invalidIdentifiers,
+      invalidIdentifierBase,
+    );
+    bindAcceptedEvidence(
+      invalidIdentifiers,
+      invalidIdentifierAccepted,
+    );
+    const invalidIdentifierSource = invalidIdentifiers.sources.sources.find(
+      (source) =>
+        source.id ===
+          invalidIdentifierAccepted.evidenceBindings.sourceAuditId,
+    );
+    invalidIdentifierSource.id = "";
+    invalidIdentifierSource.supplier = "...";
+    delete invalidIdentifierSource.evidenceSnapshots[0].id;
+    invalidIdentifierSource.evidenceSnapshots[1].id = "";
+    invalidIdentifierSource.evidenceSnapshots[2].id = 42;
+    invalidIdentifiers.sources.sources.push(
+      { supplier: "", categories: [] },
+      { id: 42, supplier: "valid", categories: [] },
+    );
+    invalidIdentifierAccepted.supplier = "---";
+    invalidIdentifierAccepted.evidenceBindings.sourceAuditId = "---";
+    delete invalidIdentifierAccepted.evidenceBindings.rightsSnapshotId;
+    invalidIdentifierAccepted.evidenceBindings.procurementSnapshotId = "";
+    invalidIdentifierAccepted.evidenceBindings.visualSnapshotId = 42;
+    const invalidIdentifiersDir = path.join(
+      tempRoot,
+      "invalid-identifiers",
+    );
+    await writeFixture(invalidIdentifiersDir, invalidIdentifiers);
+    expectRejected(
+      runValidator(invalidIdentifiersDir),
+      [
+        "source-audit contains missing/empty/non-string source id",
+        "source-audit contains missing/empty/non-string snapshot id",
+        "accepted candidate contains missing/empty/non-string evidence binding id",
+        "source and candidate supplier must normalize to non-empty values",
+      ],
+    );
+
     const duplicateSource = await loadDocuments();
     const duplicateSourceBase = duplicateSource.rejected.candidates.find(
       (candidate) =>
@@ -478,6 +529,7 @@ async function main() {
             "same product/image duplicated under a new auditId",
             "forged rights/procurement metadata without response snapshots",
             "candidate supplier changed after source binding",
+            "missing/empty/non-string IDs and punctuation-only suppliers",
             "duplicate source-audit source id",
             "duplicate snapshot id within one source",
             "local evidence image replaced after manifest capture",
