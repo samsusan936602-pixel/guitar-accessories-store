@@ -1,5 +1,5 @@
 schema_version: "1.0.0"
-revision: 9
+revision: 10
 site_id: SITE-12
 state: FIXING
 fact_policy:
@@ -65,21 +65,34 @@ verified_facts:
       - reports/qa-self-review.md
   - fact_id: FACT-CONCERNS-001
     category: known_issues
-    statement: Remaining accepted concerns are no API rate limiting, no server-side JWT blacklist, an unresolved real-product catalog image shortfall, and no named Playwright chromium project.
-    last_verified_at: "2026-07-19T03:20:37+08:00"
+    statement: Remaining accepted concerns are no API rate limiting, no server-side JWT blacklist, a blocked real-product catalog replacement, and no named Playwright chromium project.
+    last_verified_at: "2026-07-19T04:45:00+08:00"
     evidence_refs:
       - reports/qa-self-review.md
       - data/raw/product-catalog/source-audit.json
   - fact_id: FACT-CATALOG-SOURCE-001
     category: data
-    statement: Fourteen alternative commercial-use sources were audited. Anonymous sources yielded 6 fully traceable, image-rights-cleared, and currently procurable products (4 guitar strings and 2 metronomes), leaving a quota shortfall of 95; seven higher-coverage affiliate feeds require account registration and merchant approval.
-    last_verified_at: "2026-07-18T23:32:03+08:00"
+    statement: Twenty-nine public sources produced 126 audit candidates, but the hardened evidence gate accepts 0 and rejects 126; no candidate currently proves real photography, exact SKU identity, commercial reuse rights, current procurement, and ecommerce-main-image suitability together, so the formal catalog and database were not changed.
+    last_verified_at: "2026-07-19T04:45:00+08:00"
     evidence_refs:
-      - data/raw/product-catalog/source-audit.json
-      - data/raw/product-catalog/candidates.json
+      - data/raw/product-catalog/official-audit/audit-summary.json
+      - data/raw/product-catalog/official-audit/accepted-manifest.json
+      - data/raw/product-catalog/official-audit/rejected-manifest.json
+      - scripts/import-official-product-audit-validate.ts
+      - scripts/import-official-product-audit-validate-negative.ts
     invalidated_by:
       - Approved access to one or more audited affiliate product feeds
       - A replacement source that supplies enough exact, currently procurable products with commercially reusable matching images
+  - fact_id: FACT-PRODUCT-IMAGE-GATE-001
+    category: quality
+    statement: The product-media validator rejects manifest reassignment, duplicated product/SKU/image identities, forged metadata, replaced files, mismatched suppliers, ambiguous or invalid source/snapshot/binding identifiers, and evidence not bound to local response and visual snapshots; the current import gate remains closed.
+    last_verified_at: "2026-07-19T04:45:00+08:00"
+    evidence_refs:
+      - scripts/import-official-product-audit-validate.ts
+      - scripts/import-official-product-audit-validate-negative.ts
+      - data/raw/product-catalog/official-audit/source-audit.json
+    invalidated_by:
+      - A later validator change that weakens any real-product evidence gate
   - fact_id: FACT-PRODUCT-IMAGE-POLICY-001
     category: contract
     statement: Product catalog entries must represent real, specifically identifiable and procurable products using matching real photographs; AI-generated imagery, generative edits, 3D renders, illustrations, placeholders, and one-image-for-multiple-products substitution are prohibited.
@@ -110,5 +123,5 @@ operational_state_policy:
 structural_state_policy:
   storage: docs/agent-memory/current-state.yaml
   expires_when: A related decision is formally superseded or its evidence becomes invalid.
-last_verified_at: "2026-07-19T03:20:37+08:00"
+last_verified_at: "2026-07-19T04:45:00+08:00"
 updated_by: site-controller
