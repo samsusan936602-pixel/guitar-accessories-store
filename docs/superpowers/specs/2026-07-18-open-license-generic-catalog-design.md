@@ -51,6 +51,25 @@ Every accepted image must:
 
 CC BY and CC BY-SA images record that auto-orientation, resizing, cropping when necessary for ordinary framing, and WebP conversion occurred. CC BY-SA attribution and license information must remain available in the catalog manifest and storefront attribution surface. No watermark or logo is removed.
 
+## Ecommerce image system
+
+The main-image standard follows the shared patterns used by mature marketplaces and independent commerce platforms:
+
+- a square 1600×1600 output canvas;
+- a pure white product canvas for collection and primary detail images;
+- the entire product visible, centered, and normally filling 72–88% of the canvas;
+- consistent neutral lighting and accurate color;
+- no unrelated props, lifestyle scene, text overlay, watermark, promotional badge, or decorative background;
+- one unique main photograph for each SKU;
+- source resolution at least 1600 pixels on the longest side;
+- `object-contain` presentation with a stable safe area, never `object-cover` cropping.
+
+Small products such as picks may use an included pack or a clean group arrangement when that is the procurement unit. Cases and stands use the same square canvas and are scaled by their longest dimension rather than cropped.
+
+Lifestyle and in-use photographs are optional secondary media only. They do not replace the clean primary image.
+
+The product-card and detail-page media containers use a square aspect ratio, white surface, subtle boundary, and category-independent fallback state. Import validation rejects duplicate main assets, and the frontend must not silently replace broken product images with a repeated category hero.
+
 ## Product content rules
 
 Names and descriptions are store-authored generic merchandising content. They are limited to visible characteristics, category, and ordinary intended use. They do not copy source marketing text or claim a pictured brand, exact material, gauge, mechanism, compatibility, certification, country of origin, or performance unless the evidence supports it.
@@ -62,7 +81,7 @@ Prices are estimated in USD according to category, visible construction, and exp
 1. Audit permitted source domains, robots rules, and image terms.
 2. Build a candidate pool larger than the required quota.
 3. Reject weak-license, low-resolution, watermarked, branded, duplicate, or category-mismatched images.
-4. Download originals and generate optimized WebP files without upscaling.
+4. Visually review contact sheets, then download originals and generate 1600×1600 white-canvas WebP files without upscaling.
 5. Generate `source-manifest.json` and the existing v1 `products.json`.
 6. Dry-run validation checks quotas, rights, hashes, local image files, prices, stock, and variants.
 7. The approved import script publishes local images and upserts the catalog.
@@ -70,7 +89,7 @@ Prices are estimated in USD according to category, visible construction, and exp
 
 ## Error handling
 
-A failed download, missing license, bad decode, image smaller than 800 pixels, duplicate asset, prominent brand, or category mismatch rejects that candidate and advances to the next candidate. The pipeline uses a request delay and resumable local metadata so interrupted acquisition does not repeat completed requests.
+A failed download, missing license, bad decode, source image smaller than 1600 pixels, duplicate asset, prominent brand, category mismatch, cluttered background, weak focus, inconsistent framing, or insufficient subject fill rejects that candidate and advances to the next candidate. The pipeline uses a request delay and resumable local metadata so interrupted acquisition does not repeat completed requests.
 
 The import is atomic at the validation boundary: no database or public-image writes occur in dry-run mode, and a failed validation prevents import.
 
@@ -80,6 +99,7 @@ Completion requires:
 
 - exactly 101 products with the required category quotas;
 - 101 locally published, decodable product images;
+- every main image is exactly 1600×1600 with a white canvas and a visually reviewed centered product;
 - zero placeholder or generated image URLs;
 - zero missing rights records;
 - no unresolved prominent third-party branding;

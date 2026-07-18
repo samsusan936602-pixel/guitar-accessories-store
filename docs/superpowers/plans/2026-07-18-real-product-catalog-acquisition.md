@@ -20,6 +20,9 @@
 - `data/products/<slug>/images/main.webp`: optimized main image; ignored by Git.
 - `scripts/import-products.ts`: validate provenance, support dry-run, copy images into `public/products/SITE-12/`, and import portable image URLs.
 - `public/products/SITE-12/<slug>/main.webp`: generated runtime artifact; ignored by Git.
+- `src/components/product/ProductCard.tsx`: square, contained collection media.
+- `src/components/product/ProductDetail.tsx`: square, contained primary and thumbnail media.
+- `src/components/product/ProductImage.tsx`: honest product-image error state without category-image substitution.
 - `reports/product-import-report.md`: QA-owned final import evidence.
 - `test/qa-helpers/verify-product-catalog.mjs`: QA validation of counts, provenance, image integrity, and runtime output.
 
@@ -28,7 +31,7 @@
 1. Exactly 101 active products: guitar strings 21; picks 20; capos 20; metronomes 20; cases/storage 20.
 2. Every product has an item-level image source URL, retrieval timestamp, source title, and category-exact real photograph. Its catalog identity is explicitly marked `store-defined-generic-sku`; it does not claim the source title, creator, or photographed manufacturer as its brand/model.
 3. Descriptions are factual paraphrases, not copied marketing text.
-4. Images are at least 800px on one axis, decode successfully, have unique SHA-256 unless the source explicitly shares one product-family image, and have no third-party watermark.
+4. Source images are at least 1600px on the longest side, decode successfully, have unique SHA-256, and have no third-party watermark.
 5. Every image records creator/owner, original URL, landing URL, reuse basis, license/terms URL, attribution text, performed modifications, dimensions, and SHA-256.
 6. A publicly visible page is not sufficient evidence of reuse rights. If image rights are not explicit, reject the candidate.
 7. Do not use search-result thumbnails, third-party image proxies, anti-bot bypasses, or Unsplash web scraping.
@@ -39,6 +42,9 @@
 12. Open Icecat is excluded because its Content License v1.4 restriction blocks this AI-assisted commercial workflow without separate authorization.
 13. Images with prominent or unresolved third-party product branding are rejected. Watermarks and logos are never removed.
 14. Accepted image licenses are CC0, Public Domain, CC BY, and CC BY-SA. NC and ND licenses are rejected. Image resizing, ordinary framing crops, auto-orientation, and WebP conversion are disclosed; ShareAlike obligations are preserved.
+15. Primary product images use a 1600×1600 pure-white canvas, show the complete product centered at normally 72–88% canvas fill, and contain no unrelated props, decorative scene, text overlay, or promotional badge.
+16. Every SKU has a unique primary image. Lifestyle images may appear only as secondary media.
+17. Product cards and primary detail media use a square container with `object-contain`; runtime image errors must not silently display a repeated category hero as though it were the product.
 
 ---
 
@@ -174,7 +180,7 @@ The pipeline must reject a record when:
 ```ts
 if (!record.sourceUrl.startsWith("https://")) reject("missing HTTPS source");
 if (!record.image.licenseUrl.startsWith("https://")) reject("missing image license");
-if (record.image.width < 800 && record.image.height < 800) reject("image below 800px");
+if (record.image.width < 1600 && record.image.height < 1600) reject("image below 1600px");
 if (/\bNC\b|noncommercial/i.test(record.image.reuseBasis)) reject("non-commercial license");
 if (/\bND\b|no-derivatives/i.test(record.image.reuseBasis)) reject("no-derivatives license");
 if (record.factualFields.variants.length === 0) reject("missing store sale option");
@@ -251,7 +257,7 @@ data/products/<slug>/images/original.<source-extension>
 data/products/<slug>/images/main.webp
 ```
 
-Use Sharp to auto-orient and create a WebP constrained to 1600×1600 without upscaling. Do not remove watermarks or logos. Reject prominent or unresolved third-party branding. Record resizing, cropping, auto-orientation, and WebP conversion in the manifest.
+Use Sharp to auto-orient the source and place the complete product onto an exact 1600×1600 pure-white WebP canvas without upscaling. Preserve aspect ratio and use containment, not cover cropping. Target 72–88% subject fill after visual review. Do not remove watermarks or logos. Reject prominent or unresolved third-party branding, cluttered/lifestyle backgrounds, props not included in the procurement unit, weak focus, and inconsistent lighting. Record resizing, padding, auto-orientation, and WebP conversion in the manifest.
 
 - [ ] **Step 7: Generate final import JSON**
 
@@ -288,6 +294,8 @@ npx tsx scripts/import-products.ts --dry-run
 
 Expected: exit 0 with all acceptance counts and no rights, image, duplicate, or placeholder failures.
 
+Before full normalization, generate a contact sheet for each category and visually approve the framing, background, focus, product match, and brand/watermark risk. A metadata-only `needsVisualReview` record cannot enter `source-manifest.json`.
+
 - [ ] **Step 9: Commit Product-owned metadata and scripts**
 
 Do not commit downloaded image binaries. Commit only the normalized JSON, rights/source manifest, source audit, candidate metadata, and import scripts:
@@ -295,6 +303,51 @@ Do not commit downloaded image binaries. Commit only the normalized JSON, rights
 ```powershell
 git add data/raw/product-catalog/source-audit.json data/raw/product-catalog/candidates.json data/products/products.json data/products/source-manifest.json scripts/import-open-product-catalog.ts scripts/import-products.ts
 git commit -m "feat(product): replace synthetic catalog with sourced products"
+```
+
+---
+
+### Task 3A: Calibrate storefront product-image presentation
+
+**Owner:** Frontend
+
+**Files:**
+
+- Modify: `src/components/product/ProductCard.tsx`
+- Modify: `src/components/product/ProductDetail.tsx`
+- Modify: `src/components/product/ProductImage.tsx`
+- Modify: `src/lib/client/product-image.ts` only if needed to remove category substitution
+- Modify: `test/frontend/common-chord.test.ts`
+
+- [ ] **Step 1: Write the failing presentation tests**
+
+Assert that product cards and the primary detail gallery use square media containers and contained imagery. Assert that a failed product image renders a neutral unavailable state and does not substitute a category hero.
+
+- [ ] **Step 2: Implement the collection-card image system**
+
+Use a square white media surface with a subtle border, stable padding, and `object-contain`. Do not use cover cropping or category-specific decorative fallbacks. Keep the existing Common Chord typography and card spacing.
+
+- [ ] **Step 3: Implement the detail image system**
+
+Use a square white primary canvas with `object-contain`, stable padding, and contained square thumbnails. The main product remains fully visible at desktop and mobile widths.
+
+- [ ] **Step 4: Implement an honest error state**
+
+When an imported product image fails, display a neutral `Image unavailable` state with accessible text. Do not show another product or category image under the failed product's name.
+
+- [ ] **Step 5: Verify and commit**
+
+Run:
+
+```powershell
+npm test
+npm run typecheck
+```
+
+Expected: all exit 0. Commit only Frontend-owned files:
+
+```powershell
+git commit -m "fix(frontend): standardize ecommerce product imagery"
 ```
 
 ---
@@ -321,7 +374,7 @@ Expected: exit 0, 5 categories, exactly 101 active products, all accepted varian
 
 - [ ] **Step 2: Verify the API**
 
-The QA helper must request all pages from `/api/products`, assert 101 unique slugs, assert the exact category quotas, assert every `imageUrl` resolves with HTTP 200 and an image content type, and assert no URL contains `placehold.co`.
+The QA helper must request all pages from `/api/products`, assert 101 unique slugs, assert the exact category quotas, assert every `imageUrl` resolves with HTTP 200 and an image content type, assert every decoded main image is exactly 1600×1600, assert all main hashes are unique, and assert no URL contains `placehold.co`.
 
 Run:
 
@@ -345,7 +398,7 @@ Expected: all exit 0.
 
 - [ ] **Step 4: Capture evidence**
 
-QA captures homepage, each category-filtered product list, and five representative detail pages. Reject mismatched brands, repeated fallback images, broken images, placeholder URLs, and descriptions that claim unsupported specifications.
+QA captures homepage, each category-filtered product list, and five representative detail pages. Reject mismatched brands, repeated fallback images, broken images, placeholder URLs, cover-cropped products, inconsistent backgrounds, weak subject scale, and descriptions that claim unsupported specifications.
 
 - [ ] **Step 5: Record the import report**
 
