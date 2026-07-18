@@ -1,10 +1,61 @@
 import { readFileSync } from "node:fs";
-import { describe, expect, it } from "vitest";
+import * as React from "react";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 
+import { ProductImage } from "../../src/components/product/ProductImage";
 import {
   isPlaceholderProductImage,
   resolveProductImage,
 } from "../../src/lib/client/product-image";
+
+const hookHarness = vi.hoisted(() => ({
+  initialized: false,
+  value: null as unknown,
+}));
+
+vi.mock("react", async (importOriginal) => {
+  const react = await importOriginal<typeof import("react")>();
+
+  return {
+    ...react,
+    useState<T>(initialValue: T) {
+      if (!hookHarness.initialized) {
+        hookHarness.value = initialValue;
+        hookHarness.initialized = true;
+      }
+
+      const setValue = (nextValue: T | ((current: T) => T)) => {
+        hookHarness.value =
+          typeof nextValue === "function"
+            ? (nextValue as (current: T) => T)(hookHarness.value as T)
+            : nextValue;
+      };
+
+      return [hookHarness.value as T, setValue] as const;
+    },
+  };
+});
+
+vi.mock("next/image", () => ({
+  default: function MockNextImage() {
+    return null;
+  },
+}));
+
+(globalThis as typeof globalThis & { React: typeof React }).React = React;
+
+interface RenderedImageProps {
+  src: string;
+  alt: string;
+  onError: () => void;
+}
+
+interface UnavailableProps {
+  role: string;
+  "aria-label": string;
+  children: string;
+  onError?: () => void;
+}
 
 describe("Common Chord product images", () => {
   const productCardSource = readFileSync(
@@ -19,6 +70,11 @@ describe("Common Chord product images", () => {
     "src/components/product/ProductImage.tsx",
     "utf8",
   );
+
+  beforeEach(() => {
+    hookHarness.initialized = false;
+    hookHarness.value = null;
+  });
 
   it("identifies placehold.co image URLs", () => {
     expect(
@@ -69,5 +125,54 @@ describe("Common Chord product images", () => {
     expect(productImageSource).toContain('role="img"');
     expect(productImageSource).toContain('aria-label={`${alt}: Image unavailable`}');
     expect(productImageSource).toContain("Image unavailable");
+  });
+
+  it("passes a normal product URL to Next Image", () => {
+    const imageUrl =
+      "https://images.example.com/catalog/rosewood-metronome.webp";
+    const rendered = ProductImage({
+      src: imageUrl,
+      alt: "Rosewood metronome",
+      categorySlug: "metronomes",
+    });
+
+    expect(React.isValidElement<RenderedImageProps>(rendered)).toBe(true);
+    if (!React.isValidElement<RenderedImageProps>(rendered)) {
+      throw new Error("Expected ProductImage to render Next Image");
+    }
+
+    expect(typeof rendered.type).toBe("function");
+    expect(rendered.props.src).toBe(imageUrl);
+    expect(rendered.props.alt).toBe("Rosewood metronome");
+  });
+
+  it("switches a failed Next Image to an accessible unavailable state", () => {
+    const props = {
+      src: "https://images.example.com/catalog/broken-product.webp",
+      alt: "Unavailable guitar capo",
+      categorySlug: "capos",
+    };
+    const image = ProductImage(props);
+
+    expect(React.isValidElement<RenderedImageProps>(image)).toBe(true);
+    if (!React.isValidElement<RenderedImageProps>(image)) {
+      throw new Error("Expected ProductImage to render Next Image first");
+    }
+
+    image.props.onError();
+
+    const unavailable = ProductImage(props);
+    expect(React.isValidElement<UnavailableProps>(unavailable)).toBe(true);
+    if (!React.isValidElement<UnavailableProps>(unavailable)) {
+      throw new Error("Expected an unavailable image state");
+    }
+
+    expect(unavailable.type).toBe("div");
+    expect(unavailable.props.role).toBe("img");
+    expect(unavailable.props["aria-label"]).toBe(
+      "Unavailable guitar capo: Image unavailable",
+    );
+    expect(unavailable.props.children).toBe("Image unavailable");
+    expect(unavailable.props.onError).toBeUndefined();
   });
 });
