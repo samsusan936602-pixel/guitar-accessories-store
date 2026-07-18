@@ -5,36 +5,39 @@
     "name": "Open Icecat",
     "domain": "data.icecat.biz",
     "access": "authenticated",
-    "authenticationEvidence": {
-      "credentialSource": "user-provided screenshots",
-      "credentialsPersisted": false,
-      "credentialsLogged": false,
-      "categoriesList": {
-        "url": "https://data.icecat.biz/export/freexml/refs/CategoriesList.xml.gz",
-        "httpStatus": 200,
-        "compressedBytes": 31026969,
-        "storage": "OS temporary directory only"
-      },
-      "filesIndex": {
-        "url": "https://data.icecat.biz/export/freexml/EN/files.index.xml.gz",
-        "httpStatus": 200,
-        "compressedBytes": 272982009,
-        "generated": "20260717062001",
-        "storage": "OS temporary directory only"
-      },
-      "qualifiedProductXmlRequests": {
-        "requested": 20,
-        "http200": 20
-      }
+    "credentialsPersisted": false,
+    "categoriesList": {
+      "url": "https://data.icecat.biz/export/freexml/refs/CategoriesList.xml.gz",
+      "httpStatus": 200,
+      "compressedBytes": 31026969,
+      "storage": "OS temporary directory only"
+    },
+    "filesIndex": {
+      "url": "https://data.icecat.biz/export/freexml/EN/files.index.xml.gz",
+      "httpStatus": 200,
+      "compressedBytes": 272982009,
+      "generated": "20260717062001",
+      "recordsScanned": 7428003,
+      "storage": "OS temporary directory only"
     },
     "reuseBasis": {
-      "type": "Open Icecat reuse subject to the Open Content License and authenticated API terms",
+      "type": "Open Icecat authenticated product feed subject to the applicable Open Content License and fair-use policy",
       "requestDocumentation": "https://iceclog.com/manual-for-icecat-json-product-requests/",
-      "fairUsePolicy": "https://iceclog.com/open-icecat-fair-use-policy/",
-      "notes": "The audit used the authenticated Free XML reference and product feeds conservatively. Authentication establishes access, but does not replace the product-level gates for a current USD price and a source-backed variant."
+      "fairUsePolicy": "https://iceclog.com/open-icecat-fair-use-policy/"
     }
   },
-  "scope": {
+  "admissionRules": {
+    "required": [
+      "real product identity proven by authenticated Icecat title, model, category, or description",
+      "exact matching Icecat product image",
+      "Open Icecat reuse basis",
+      "HighPic with max(width, height) at least 800 pixels"
+    ],
+    "localMerchandising": {
+      "price": "estimatedPriceMinor in USD using pricingBasis local-procurement-estimate",
+      "variant": "Standard sale option permitted using variantBasis local-standard-option",
+      "inventory": "plannedStock using inventoryBasis local-purchase-plan"
+    },
     "screeningMinimum": {
       "total": 130,
       "perCategory": 26
@@ -46,65 +49,31 @@
       "capos": 20,
       "metronomes": 20,
       "cases-storage": 20
-    },
-    "imageRule": "HighPic is present and max(HighPicWidth, HighPicHeight) is at least 800 pixels.",
-    "classificationRule": "Use exact English Icecat category names first; include broader categories only when a conservative title/model keyword inspection proves the record is a guitar case, bag, holder, stand, or storage product."
+    }
   },
-  "categoryMapping": {
-    "guitar-strings": [
-      {
-        "icecatCategoryId": 2742,
-        "icecatCategoryName": "Musical Instrument Strings",
-        "classification": "possible; product-level guitar relevance still required"
-      }
-    ],
-    "picks": [
-      {
-        "icecatCategoryId": 2701,
-        "icecatCategoryName": "Guitar Picks",
-        "classification": "exact"
-      }
-    ],
-    "capos": [
-      {
-        "icecatCategoryId": 6455,
-        "icecatCategoryName": "String Capos",
-        "classification": "exact"
-      }
-    ],
-    "metronomes": [
-      {
-        "icecatCategoryId": 2482,
-        "icecatCategoryName": "Metronomes",
-        "classification": "exact"
-      }
-    ],
-    "cases-storage": [
-      {
-        "icecatCategoryId": 7954,
-        "icecatCategoryName": "Guitar Holders",
-        "classification": "exact"
-      },
-      {
-        "icecatCategoryId": 6467,
-        "icecatCategoryName": "String Musical Instrument Cases",
-        "classification": "possible; product-level guitar relevance still required"
-      }
+  "fullIndexKeywordInspection": {
+    "method": "Conservative case-insensitive inspection of Model_Name, Prod_ID, and exact English category name across the complete index. Broader records required explicit guitar, bass guitar, acoustic guitar, electric guitar, classical guitar, plectrum, capo, metronome, or guitar storage terminology, followed by product XML verification.",
+    "rawMatches": {
+      "guitar-strings": 0,
+      "picks": 0,
+      "capos": 1,
+      "metronomes": 0,
+      "cases-storage": 35
+    },
+    "highImageAtLeast800": {
+      "guitar-strings": 0,
+      "picks": 0,
+      "capos": 0,
+      "metronomes": 0,
+      "cases-storage": 18
+    },
+    "notes": [
+      "The single capo keyword match was in Food Lids & Covers and was rejected as a false positive.",
+      "All 35 cases-storage keyword matches were in the exact Guitar Holders category.",
+      "The Yamaha CN 10 string set was recovered through the exact relevant Musical Instrument Strings category and authenticated XML because its index model name alone did not state guitar."
     ]
   },
-  "excludedBroadCategories": [
-    {
-      "icecatCategoryId": 6448,
-      "icecatCategoryName": "Musical Instrument Stands & Mounts",
-      "reason": "No guitar, acoustic, classical, electric, bass, or ukulele signal appeared in the index title/model inspection."
-    },
-    {
-      "icecatCategoryId": 2846,
-      "icecatCategoryName": "Audio Equipment Cases",
-      "reason": "No guitar, acoustic, classical, electric, bass, or ukulele signal appeared in the index title/model inspection."
-    }
-  ],
-  "coverage": {
+  "relevantCategoryInspection": {
     "rawPossibleRecords": {
       "guitar-strings": 4,
       "picks": 0,
@@ -121,76 +90,106 @@
       "cases-storage": 19,
       "total": 20
     },
-    "sampledProductXml": {
-      "guitar-strings": 1,
-      "picks": 0,
-      "capos": 0,
-      "metronomes": 0,
-      "cases-storage": 19,
-      "total": 20
+    "authenticatedProductXml": {
+      "requested": 20,
+      "http200": 20,
+      "identityAndExactImageVerified": 16
     },
-    "exactTitleBrandModel": {
-      "guitar-strings": 1,
-      "picks": 0,
-      "capos": 0,
-      "metronomes": 0,
-      "cases-storage": 19,
-      "total": 20
-    },
-    "currentUsdPrice": {
-      "guitar-strings": 0,
-      "picks": 0,
-      "capos": 0,
-      "metronomes": 0,
-      "cases-storage": 0,
-      "total": 0
-    },
-    "sourceBackedVariant": {
-      "guitar-strings": 0,
-      "picks": 0,
-      "capos": 0,
-      "metronomes": 0,
-      "cases-storage": 0,
-      "total": 0
-    },
-    "accepted": {
-      "guitar-strings": 0,
-      "picks": 0,
-      "capos": 0,
-      "metronomes": 0,
-      "cases-storage": 0,
-      "total": 0
-    }
+    "identityRejections": [
+      {
+        "icecatProductId": "65985486",
+        "model": "HA100",
+        "reason": "XML description proves it is a brass-instrument mute holder, despite the index category/title."
+      },
+      {
+        "icecatProductId": "106514460",
+        "model": "USP10WB",
+        "reason": "XML description proves it is a folk-instrument hanger for ukuleles, mandolins, and banjos, not a guitar product."
+      },
+      {
+        "icecatProductId": "106515927",
+        "model": "USP20CB",
+        "reason": "XML description proves it is a ukulele clamp."
+      },
+      {
+        "icecatProductId": "114768316",
+        "model": "GSB001",
+        "reason": "XML proves a generic Hercules carrying bag but does not prove that it is a guitar case or bag."
+      }
+    ]
+  },
+  "accepted": {
+    "guitar-strings": 1,
+    "picks": 0,
+    "capos": 0,
+    "metronomes": 0,
+    "cases-storage": 15,
+    "total": 16
   },
   "shortfalls": {
-    "rawScreeningPoolAgainst26Each": {
+    "screeningPoolAgainst26Each": {
       "guitar-strings": 22,
       "picks": 26,
       "capos": 26,
       "metronomes": 26,
       "cases-storage": 0
     },
-    "rawScreeningPoolAgainst130Total": 90,
-    "imageQualifiedPoolAgainst26Each": {
-      "guitar-strings": 25,
-      "picks": 26,
-      "capos": 26,
-      "metronomes": 26,
-      "cases-storage": 7
-    },
-    "imageQualifiedPoolAgainst130Total": 110,
+    "screeningPoolAgainst130Total": 90,
     "acceptedAgainstRequiredQuotas": {
-      "guitar-strings": 21,
+      "guitar-strings": 20,
       "picks": 20,
       "capos": 20,
       "metronomes": 20,
-      "cases-storage": 20
+      "cases-storage": 5
     },
-    "acceptedAgainst101Total": 101,
-    "fieldShortfallsAmong20ImageQualifiedRecords": {
-      "currentUsdPrice": 20,
-      "sourceBackedVariant": 20
-    }
+    "acceptedAgainst101Total": 85
   },
-  "blockingConclusion": "Authenticated Open Icecat access is working, but the conservative target pool has only 40 raw records and 20 records with a HighPic of at least 800 pixels. The image-qualified product XML records provide exact titles, suppliers/brands, and models, but none provides a current USD price or an explicit source-backed variant field. No record passes every admission gate, so candidates.json remains empty."
+  "pricingAndInventoryValidation": {
+    "priceRangesMinorUsd": {
+      "guitar-strings": {
+        "min": 899,
+        "max": 3999
+      },
+      "picks": {
+        "min": 499,
+        "max": 1999
+      },
+      "capos": {
+        "min": 1299,
+        "max": 6999
+      },
+      "metronomes": {
+        "min": 1999,
+        "max": 14999
+      },
+      "cases-storage": {
+        "min": 1999,
+        "max": 24999
+      }
+    },
+    "inventoryBands": [
+      {
+        "maximumPriceMinor": 1999,
+        "minimumStock": 40,
+        "maximumStock": 100
+      },
+      {
+        "maximumPriceMinor": 4999,
+        "minimumStock": 25,
+        "maximumStock": 60
+      },
+      {
+        "maximumPriceMinor": 9999,
+        "minimumStock": 15,
+        "maximumStock": 40
+      },
+      {
+        "minimumPriceMinor": 10000,
+        "minimumStock": 10,
+        "maximumStock": 25
+      }
+    ],
+    "candidateRecordsValidated": 16
+  },
+  "blockingConclusion": "The revised local pricing, Standard sale-option, and purchase-plan rules admit 16 genuine, image-qualified Open Icecat products. The full 7,428,003-record index contains no defensible image-qualified picks, capos, or metronomes and only one guitar-string set. The 130-record screening minimum, 26-per-category minimum, and final 101-product quotas remain unmet; no duplicate or generic-image records were added."
 }
