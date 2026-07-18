@@ -91,6 +91,34 @@ describe("Common Chord product images", () => {
     expect(resolveProductImage(imageUrl, "metronomes")).toBe(imageUrl);
   });
 
+  it.each([
+    "foo",
+    "catalog/product.jpg",
+    "//images.example.com/product.jpg",
+    "ftp://images.example.com/product.jpg",
+    "javascript:alert(1)",
+    "data:image/png;base64,abc",
+    "https://",
+    "https:images.example.com/product.jpg",
+    "http:/images.example.com/product.jpg",
+  ])("rejects unsupported product image source %s", (imageUrl) => {
+    expect(resolveProductImage(imageUrl, "capos")).toBeNull();
+  });
+
+  it.each([
+    ["  /catalog/product.jpg  ", "/catalog/product.jpg"],
+    [
+      "  https://images.example.com/catalog/product.jpg  ",
+      "https://images.example.com/catalog/product.jpg",
+    ],
+    [
+      " http://images.example.com/catalog/product.jpg ",
+      "http://images.example.com/catalog/product.jpg",
+    ],
+  ])("normalizes supported product image source %s", (imageUrl, expected) => {
+    expect(resolveProductImage(imageUrl, "capos")).toBe(expected);
+  });
+
   it("does not disguise placeholder or empty sources as category products", () => {
     expect(
       resolveProductImage(

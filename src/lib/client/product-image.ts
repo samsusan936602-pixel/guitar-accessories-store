@@ -15,9 +15,23 @@ export function resolveProductImage(
   imageUrl: string,
   _categorySlug: string,
 ): string | null {
-  if (!isPlaceholderProductImage(imageUrl)) {
-    return imageUrl;
+  const source = imageUrl.trim();
+  if (!source || source.startsWith("//")) {
+    return null;
   }
 
-  return null;
+  if (source.startsWith("/")) {
+    return source;
+  }
+
+  if (!source.startsWith("http://") && !source.startsWith("https://")) {
+    return null;
+  }
+
+  try {
+    const url = new URL(source);
+    return url.hostname === "placehold.co" ? null : source;
+  } catch {
+    return null;
+  }
 }
