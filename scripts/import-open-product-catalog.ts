@@ -1,17 +1,17 @@
 /**
- * Finalize and validate the Commons ecommerce-image source-set audit.
+ * Validate the frozen Commons ecommerce-image source-set audit.
  *
  * This script does not qualify individual product candidates and performs no
  * network requests. The retained Commons records are discovery-only contact
  * sheet indexes. Five human-authored sheet decisions determine that this
  * source set is unsuitable for ecommerce primary imagery.
  *
- * Usage:
- *   node scripts/import-open-product-catalog.ts finalize-source-set-audit
- *   node scripts/import-open-product-catalog.ts validate
+ * The acquisition/finalization implementation was removed after the audit was
+ * frozen. Its evidence remains in the review manifest and contact sheets.
+ *
+ * Usage: node scripts/import-open-product-catalog.ts validate
  */
-import { readFile, stat, writeFile } from "node:fs/promises";
-import { execFileSync } from "node:child_process";
+import { readFile, stat } from "node:fs/promises";
 import { resolve } from "node:path";
 
 type CategorySlug =
@@ -28,7 +28,7 @@ const AUDIT_PATH = resolve(CATALOG_DIR, "source-audit.json");
 const REVIEW_DIR = resolve(CATALOG_DIR, "review");
 const MANIFEST_PATH = resolve(REVIEW_DIR, "review-manifest.json");
 const DECISIONS_PATH = resolve(REVIEW_DIR, "visual-decisions.json");
-const REQUIRED_PER_CATEGORY = 26;
+const VALIDATE_COMMAND = "node scripts/import-open-product-catalog.ts validate";
 
 const categories: CategorySlug[] = [
   "guitar-strings",
@@ -50,181 +50,6 @@ async function readJson<T>(path: string): Promise<T> {
   return JSON.parse(await readFile(path, "utf8")) as T;
 }
 
-function committedDiscoveryRecords(): any[] {
-  const text = execFileSync(
-    "git",
-    ["show", "HEAD:data/raw/product-catalog/candidates.json"],
-    { cwd: ROOT, encoding: "utf8" },
-  );
-  return JSON.parse(text) as any[];
-}
-
-function countByCategory(records: any[]): Record<CategorySlug, number> {
-  return Object.fromEntries(
-    categories.map((categorySlug) => [
-      categorySlug,
-      records.filter((record) => record.categorySlug === categorySlug).length,
-    ]),
-  ) as Record<CategorySlug, number>;
-}
-
-async function finalizeSourceSetAudit(): Promise<void> {
-  const candidates: any[] = [];
-  const audit = await readJson<any>(AUDIT_PATH);
-  const manifest = await readJson<any>(MANIFEST_PATH);
-  const decisions = await readJson<any>(DECISIONS_PATH);
-  const discovery = committedDiscoveryRecords();
-  const discoveryById = new Map(discovery.map((record) => [record.candidateId, record]));
-  const duplicateId = "guitar-strings-031";
-  const duplicateOf = "picks-017";
-  const duplicateRecord = discoveryById.get(duplicateOf);
-
-  if (decisions.decisions?.length !== categories.length) {
-    throw new Error(`Expected ${categories.length} sheet decisions`);
-  }
-  if (manifest.sheets?.length !== categories.length) {
-    throw new Error(`Expected ${categories.length} contact sheets`);
-  }
-
-  for (const sheet of manifest.sheets) {
-    sheet.reviewOnly = true;
-    sheet.qualificationStatus = "discovery-only-not-candidate";
-    sheet.candidates = sheet.candidates.map((entry: any) => {
-      const record = discoveryById.get(entry.candidateId);
-      if (record) {
-        return {
-          candidateId: entry.candidateId,
-          landingUrl: record.landingUrl,
-          sourceTitle: record.sourceTitle,
-          sheetSequence: Number.parseInt(entry.candidateId.split("-").at(-1), 10),
-          reviewImageBasis: entry.reviewImageBasis,
-          qualificationStatus: "discovery-only-not-candidate",
-          categoryMatch: "not-individually-reviewed",
-          metadataGate: "not-evaluated-for-candidate-admission",
-          photoAuthenticity: "unverified-discovery-metadata",
-        };
-      }
-      if (entry.candidateId === duplicateId && duplicateRecord) {
-        return {
-          candidateId: duplicateId,
-          landingUrl: duplicateRecord.landingUrl,
-          sourceTitle: duplicateRecord.sourceTitle,
-          sheetSequence: 31,
-          reviewImageBasis: entry.reviewImageBasis,
-          qualificationStatus: "discovery-only-not-candidate",
-          categoryMatch: "not-individually-reviewed",
-          metadataGate: "not-evaluated-for-candidate-admission",
-          photoAuthenticity: "unverified-discovery-metadata",
-          removedFromRetainedDiscovery: true,
-          removalReason: "duplicate-landing-url-and-wrong-category",
-          duplicateOf,
-        };
-      }
-      throw new Error(`Manifest entry has no discovery record: ${entry.candidateId}`);
-    });
-  }
-
-  const rawManifestEntries = manifest.sheets.reduce(
-    (sum: number, sheet: any) => sum + sheet.candidates.length,
-    0,
-  );
-  const retainedEntries = manifest.sheets.flatMap((sheet: any) =>
-    sheet.candidates.filter((entry: any) => !entry.removedFromRetainedDiscovery),
-  );
-  const retainedCounts = countByCategory(discovery);
-  manifest.schemaVersion = "2.0.0";
-  manifest.poolType = "metadata-discovery-only";
-  manifest.candidateQualificationPerformed = false;
-  manifest.discoveryEntryCount = rawManifestEntries;
-  manifest.retainedUniqueDiscoveryCount = retainedEntries.length;
-  manifest.removedDuplicateCount = rawManifestEntries - retainedEntries.length;
-  manifest.decisionsFile = "review/visual-decisions.json";
-  manifest.visualReview = {
-    scope: decisions.reviewScope,
-    reviewer: decisions.reviewer,
-    reviewedAt: decisions.reviewedAt,
-    decisionCount: decisions.decisions.length,
-    decisions: decisions.decisions.map((decision: any) => ({
-      categorySlug: decision.categorySlug,
-      decision: decision.decision,
-      sheetPath: decision.sheetPath,
-    })),
-    itemByItemQualificationPerformed: false,
-  };
-
-  const previousLicenseDistribution =
-    audit.discoveryLicenseDistribution ?? audit.licenseDistribution ?? {};
-  audit.schemaVersion = "3.0.0";
-  audit.status = "BLOCKED";
-  audit.scope =
-    "Wikimedia Commons metadata discovery and category-level contact-sheet suitability audit; no accepted product-image candidates";
-  audit.acceptedCounts = {
-    ...Object.fromEntries(categories.map((categorySlug) => [categorySlug, 0])),
-    total: 0,
-  };
-  audit.selectedCounts = audit.acceptedCounts;
-  audit.sourceDistribution = {};
-  audit.licenseDistribution = {};
-  audit.discoveryCounts = {
-    rawContactSheetEntries: rawManifestEntries,
-    retainedUniqueEntries: retainedEntries.length,
-    byCategory: retainedCounts,
-    removedDuplicates: [
-      {
-        id: duplicateId,
-        duplicateOf,
-        reason: "same landing URL appeared in strings and picks; retained only in its discovery category",
-      },
-    ],
-  };
-  audit.discoverySourceDistribution = {
-    "commons.wikimedia.org": retainedEntries.length,
-  };
-  audit.discoveryLicenseDistribution = previousLicenseDistribution;
-  audit.candidateQualification = {
-    performed: false,
-    reason:
-      "Category-level contact-sheet review rejected Commons as a source set before item-level candidate qualification.",
-    P31OrAuthenticityClaimsPromotedToCandidateEvidence: false,
-  };
-  audit.visualReview = {
-    scope: decisions.reviewScope,
-    sheetDecisionCount: decisions.decisions.length,
-    itemByItemQualificationPerformed: false,
-    acceptedForNormalization: 0,
-    passCounts: Object.fromEntries(categories.map((categorySlug) => [categorySlug, 0])),
-    shortfalls: Object.fromEntries(
-      categories.map((categorySlug) => [categorySlug, REQUIRED_PER_CATEGORY]),
-    ),
-    decisionsFile: "review/visual-decisions.json",
-    contactSheets: categories.map((categorySlug) => sheetByCategory[categorySlug]),
-    blockingConclusion:
-      "The Commons discovery pool is not suitable for ecommerce primary imagery; no individual record is promoted to candidate status.",
-  };
-  if (audit.sources?.[0]) {
-    audit.sources[0].selected = 0;
-    audit.sources[0].acceptedCandidates = 0;
-    audit.sources[0].retainedDiscoveryRecords = retainedEntries.length;
-  }
-
-  await writeFile(CANDIDATES_PATH, "[]\n", "utf8");
-  await writeFile(MANIFEST_PATH, `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
-  await writeFile(AUDIT_PATH, `${JSON.stringify(audit, null, 2)}\n`, "utf8");
-  console.log(
-    JSON.stringify(
-      {
-        acceptedCandidates: candidates.length,
-        rawManifestEntries,
-        retainedDiscoveryEntries: retainedEntries.length,
-        sheetDecisions: decisions.decisions.length,
-        status: audit.status,
-      },
-      null,
-      2,
-    ),
-  );
-}
-
 async function validate(): Promise<void> {
   const errors: string[] = [];
   const candidates = await readJson<any[]>(CANDIDATES_PATH);
@@ -233,6 +58,36 @@ async function validate(): Promise<void> {
   const decisions = await readJson<any>(DECISIONS_PATH);
 
   if (candidates.length !== 0) errors.push(`candidates must be empty, found ${candidates.length}`);
+  if (
+    audit.reproducibility?.command !== VALIDATE_COMMAND ||
+    audit.reproducibility?.validationCommand !== VALIDATE_COMMAND ||
+    !Array.isArray(audit.reproducibility?.supportedCommands) ||
+    audit.reproducibility.supportedCommands.length !== 1 ||
+    audit.reproducibility.supportedCommands[0] !== VALIDATE_COMMAND
+  ) {
+    errors.push("source audit must declare validate as its only supported command");
+  }
+  const serializedAudit = JSON.stringify(audit);
+  const staleCandidateEvidenceClaims = [
+    "Each candidate records",
+    "candidate records the embedded",
+    "node scripts/import-open-product-catalog.ts acquire",
+    "finalize-source-set-audit",
+  ];
+  for (const claim of staleCandidateEvidenceClaims) {
+    if (serializedAudit.includes(claim)) {
+      errors.push(`source audit contains stale claim: ${claim}`);
+    }
+  }
+  const licenseEvidenceStatement = audit.sources?.[0]?.itemLevelLicenseEvidence ?? "";
+  if (
+    !licenseEvidenceStatement.includes("unqualified discovery indexes") ||
+    !licenseEvidenceStatement.includes("not individually authenticated") ||
+    !licenseEvidenceStatement.includes("not") ||
+    !licenseEvidenceStatement.includes("candidate evidence")
+  ) {
+    errors.push("source audit must describe item metadata as unqualified discovery evidence");
+  }
   if (decisions.decisions?.length !== categories.length) {
     errors.push(`expected ${categories.length} sheet decisions`);
   }
@@ -256,6 +111,12 @@ async function validate(): Promise<void> {
   }
 
   if (manifest.sheets?.length !== categories.length) errors.push("manifest must contain five sheets");
+  if (
+    manifest.poolType !== "metadata-discovery-only" ||
+    manifest.candidateQualificationPerformed !== false
+  ) {
+    errors.push("manifest must be frozen as discovery-only with no candidate qualification");
+  }
   const entries = (manifest.sheets ?? []).flatMap((sheet: any) => sheet.candidates ?? []);
   const removed = entries.filter((entry: any) => entry.removedFromRetainedDiscovery);
   const retained = entries.filter((entry: any) => !entry.removedFromRetainedDiscovery);
@@ -269,6 +130,16 @@ async function validate(): Promise<void> {
     errors.push("manifest duplicate explanation is invalid");
   }
   const landingUrls = new Set<string>();
+  for (const entry of entries) {
+    if (
+      entry.qualificationStatus !== "discovery-only-not-candidate" ||
+      entry.categoryMatch !== "not-individually-reviewed" ||
+      entry.metadataGate !== "not-evaluated-for-candidate-admission" ||
+      entry.photoAuthenticity !== "unverified-discovery-metadata"
+    ) {
+      errors.push(`manifest entry is not discovery-only ${entry.candidateId}`);
+    }
+  }
   for (const entry of retained) {
     if (
       entry.qualificationStatus !== "discovery-only-not-candidate" ||
@@ -313,7 +184,9 @@ async function validate(): Promise<void> {
     audit.discoverySourceDistribution?.["commons.wikimedia.org"] !== 176 ||
     discoveryLicenseTotal !== 176 ||
     audit.visualReview?.sheetDecisionCount !== 5 ||
-    audit.visualReview?.acceptedForNormalization !== 0
+    audit.visualReview?.acceptedForNormalization !== 0 ||
+    audit.candidateQualification?.performed !== false ||
+    audit.candidateQualification?.P31OrAuthenticityClaimsPromotedToCandidateEvidence !== false
   ) {
     errors.push("source audit totals/distributions are inconsistent");
   }
@@ -343,6 +216,5 @@ async function validate(): Promise<void> {
 }
 
 const command = process.argv[2] ?? "validate";
-if (command === "finalize-source-set-audit") await finalizeSourceSetAudit();
-else if (command === "validate") await validate();
+if (command === "validate") await validate();
 else throw new Error(`Unknown command: ${command}`);

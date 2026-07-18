@@ -47,7 +47,7 @@
       "disallowedPathsAvoided": true,
       "termsUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
       "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
-      "itemLevelLicenseEvidence": "Each candidate records the embedded schema.org ImageObject contentUrl, license, dimensions, and encodingFormat from its /wiki/File: landing page.",
+      "itemLevelLicenseEvidence": "The review manifest retains unqualified discovery indexes and item landing-page URLs for traceability. These records were not individually authenticated or admitted as candidate evidence.",
       "requestDelayMs": 1000,
       "accountRequired": false,
       "accessMethod": "Low-rate HTML requests to /wiki/Category: discovery pages and item-level /wiki/File: pages; no search-result thumbnails, proxy, or anti-bot bypass",
@@ -129,7 +129,11 @@
     }
   ],
   "reproducibility": {
-    "command": "node scripts/import-open-product-catalog.ts acquire",
+    "command": "node scripts/import-open-product-catalog.ts validate",
+    "supportedCommands": [
+      "node scripts/import-open-product-catalog.ts validate"
+    ],
+    "auditLifecycle": "The acquisition implementation was removed after this audit was frozen. Discovery evidence is retained in review/review-manifest.json and the five contact sheets; the remaining script validates the frozen evidence only.",
     "validationCommand": "node scripts/import-open-product-catalog.ts validate",
     "storesImageBinaries": false
   },
