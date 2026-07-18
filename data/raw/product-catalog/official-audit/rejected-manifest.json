@@ -1,0 +1,2424 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-18T19:54:23.605Z",
+  "candidates": [
+    {
+      "auditId": "jade-001-crossfire-strap-style-classical-guitar-capo",
+      "category": "capos",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Strap-Style Classical Guitar Capo",
+      "modelOrSku": "CFC-SC",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-strap-style-classical-guitar-capo",
+        "availability": true,
+        "priceCents": 995,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Strap-Style-Classical-Guitar-Capo-CFC-SC_2fb39465-c3db-48b6-b8e8-fb45b0dd9f3c.jpg?v=1680243826",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 46316,
+        "sha256": "0a09e9c44a8b9735e9adbe5429f99ab1d04501eb97cdd5ec2b3a6eb494d12be0",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical metal/wood parts with irregular specular reflections, material texture, joint depth, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/capos-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-001-crossfire-strap-style-classical-guitar-capo.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-003-crossfire-k-trigger-style-acoustic-guitar-capo-black",
+      "category": "capos",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire K-Trigger Style Acoustic Guitar Capo (Black)",
+      "modelOrSku": "CFC-KA",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-k-style-trigger-acoustic-guitar-capo-black",
+        "availability": true,
+        "priceCents": 2795,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-K-Trigger-Style-Acoustic-Guitar-Capo-Black-CFC-KA_03f37e1a-0fcf-48c7-a69d-4ad29b6503a4.jpg?v=1680243809",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 61161,
+        "sha256": "2393528048664bd8ab23620a92030ad21c6c309a04912c78d583d22209f5f8c0",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical metal/wood parts with irregular specular reflections, material texture, joint depth, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/capos-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-003-crossfire-k-trigger-style-acoustic-guitar-capo-black.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted",
+        "same-source-image-reused-for-multiple-distinct-skus"
+      ]
+    },
+    {
+      "auditId": "jade-004-crossfire-k-trigger-style-classical-guitar-capo-black",
+      "category": "capos",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire K-Trigger Style Classical Guitar Capo (Black)",
+      "modelOrSku": "CFC-KC",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-k-style-trigger-classical-guitar-capo-black",
+        "availability": true,
+        "priceCents": 2795,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-K-Trigger-Style-Classical-Guitar-Capo-Black-CFC-KC_cb51dabb-63ac-4586-bab1-fa6b02b8dd6a.jpg?v=1680243814",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 61161,
+        "sha256": "2393528048664bd8ab23620a92030ad21c6c309a04912c78d583d22209f5f8c0",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical metal/wood parts with irregular specular reflections, material texture, joint depth, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/capos-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-004-crossfire-k-trigger-style-classical-guitar-capo-black.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted",
+        "same-source-image-reused-for-multiple-distinct-skus"
+      ]
+    },
+    {
+      "auditId": "jade-005-crossfire-multi-function-acoustic-and-electric-guitar-capo-chrome",
+      "category": "capos",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Multi-Function Acoustic and Electric Guitar Capo (Chrome)",
+      "modelOrSku": "CFC-M",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-multi-function-acoustic-electric-guitar-capo-chrome",
+        "availability": true,
+        "priceCents": 2495,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/CrossfireMultiCapoAcoustic_Electric_Chrome_0d42ab51-ce9d-45cb-b7bc-0591def3442f.jpg?v=1779139661",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 125687,
+        "sha256": "d9d2e4dd95239abdf5a862187066911969217e3157e6bcd4a1a6042a874a5cef",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical metal/wood parts with irregular specular reflections, material texture, joint depth, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/capos-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-005-crossfire-multi-function-acoustic-and-electric-guitar-capo-chrome.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-007-crossfire-trigger-style-acoustic-guitar-capo-nickel",
+      "category": "capos",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Trigger-Style Acoustic Guitar Capo (Nickel)",
+      "modelOrSku": "CFC-TA",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-trigger-style-acoustic-guitar-capo-nickel",
+        "availability": true,
+        "priceCents": 2795,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Trigger-Style-Acoustic-Guitar-Capo-Nickel-CFC-TA_53dbeb44-d794-49a4-8cff-f162f555d202.jpg?v=1680243856",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 235497,
+        "sha256": "148da3ab2540a4dc7460b26a3130bff7cf38ff863635efcfb0e01f65da0c77a9",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical metal/wood parts with irregular specular reflections, material texture, joint depth, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/capos-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-007-crossfire-trigger-style-acoustic-guitar-capo-nickel.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-008-crossfire-trigger-style-classical-guitar-capo-nickel",
+      "category": "capos",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Trigger-Style Classical Guitar Capo (Nickel)",
+      "modelOrSku": "CFC-TC",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-trigger-style-classical-guitar-capo-nickel",
+        "availability": true,
+        "priceCents": 2795,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Trigger-Style-Classical-Guitar-Capo-Nickel-CFC-TC_afa79346-5ba1-4c6f-bb74-cc437290c265.jpg?v=1680243844",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 163917,
+        "sha256": "477ac78119fa2fffe06444134d64d356fba513c13c4c419b2f3cb3d91ff764c0",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical metal/wood parts with irregular specular reflections, material texture, joint depth, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/capos-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-008-crossfire-trigger-style-classical-guitar-capo-nickel.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-009-crossfire-trigger-style-acoustic-guitar-capo-with-chromatic-tuner-nickel",
+      "category": "capos",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Trigger-Style Acoustic Guitar Capo with Chromatic Tuner (Nickel)",
+      "modelOrSku": "CFC-WTA",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-trigger-style-acoustic-guitar-capo-chromatic-tuner-nickel",
+        "availability": true,
+        "priceCents": 3495,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Trigger-Style-Acoustic-Guitar-Capo-with-Chromatic-Tuner-Nickel-CFC-WTA_9f38e0d7-884a-4ffb-b1a8-882a9f011343.jpg?v=1680243809",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 152510,
+        "sha256": "3a7260e36e9b8c1c580179214c6c2cbd8bea40e3239d50868b1891552a6e17ed",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical metal/wood parts with irregular specular reflections, material texture, joint depth, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/capos-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-009-crossfire-trigger-style-acoustic-guitar-capo-with-chromatic-tuner-nickel.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-010-crossfire-trigger-style-classical-guitar-capo-with-chromatic-tuner-nickel",
+      "category": "capos",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Trigger-Style Classical Guitar Capo with Chromatic Tuner (Nickel)",
+      "modelOrSku": "CFC-WTC",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-trigger-style-classical-guitar-capo-chromatic-tuner-nickel",
+        "availability": true,
+        "priceCents": 3495,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Trigger-Style-Classical-Guitar-Capo-with-Chromatic-Tuner-Nickel-CFC-WTC_20086aef-9c14-4360-aa20-fd7bc40aaa4a.jpg?v=1680243809",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 176518,
+        "sha256": "293a02170ee5661cc7b612cdc8cafa81aa7224b0e38c403dbb715a2884e5d3ae",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical metal/wood parts with irregular specular reflections, material texture, joint depth, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/capos-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-010-crossfire-trigger-style-classical-guitar-capo-with-chromatic-tuner-nickel.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-011-crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47",
+      "category": "guitar-strings",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Light 80/20 Bronze 12-String Acoustic Guitar Strings (10-47)",
+      "modelOrSku": "CS-A82-12L",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47",
+        "availability": true,
+        "priceCents": 1795,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-8020-Bronze-12-String-Acoustic-Guitar-Strings-10-47-CS-A82-12L_6f2e32b6-fe2f-4e3a-9989-8efd340f1318.jpg?v=1680243791",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 168117,
+        "sha256": "11b4a5c2ad2c8134b51a5d34f8149f98092d660089d11c3d66016ce172d0ae83",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows photographed flexible packaging with irregular film creases, specular highlights, and physical pack overlap; these are not flat artwork exports.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-011-crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-012-crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53",
+      "category": "guitar-strings",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Medium 80/20 Bronze Acoustic Guitar Strings (12-53)",
+      "modelOrSku": "CS-A82-M",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53",
+        "availability": true,
+        "priceCents": 1195,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Medium-8020-Bronze-Acoustic-Guitar-Strings-12-53-CS-A82-M_71be4ecf-2fbf-456b-9b27-3d0ca77409ed.jpg?v=1680243797",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 164883,
+        "sha256": "f6aa26ee19cc2588dad4e28efb33b7bfdd55cb6eb22fae4e06fc9f7758a78ae4",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows photographed flexible packaging with irregular film creases, specular highlights, and physical pack overlap; these are not flat artwork exports.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-012-crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-013-crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47",
+      "category": "guitar-strings",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Light 80/20 Bronze Acoustic Guitar Strings (10-47)",
+      "modelOrSku": "CS-A82-L",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47",
+        "availability": true,
+        "priceCents": 1195,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-8020-Bronze-Acoustic-Guitar-Strings-10-47-CS-A82-L_3ea1bc09-8e74-42e7-97a9-038c6cecc1b6.jpg?v=1680243797",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 151139,
+        "sha256": "2b90c00644b8a613660bb5d3721a58f3267bdcee840000011cddac38e3ef6717",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows photographed flexible packaging with irregular film creases, specular highlights, and physical pack overlap; these are not flat artwork exports.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-013-crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-014-crossfire-regular-light-bass-guitar-strings-45-100",
+      "category": "guitar-strings",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Regular Light Bass Guitar Strings (45-100)",
+      "modelOrSku": "CS-BX-R",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-regular-light-bass-guitar-strings-45-100",
+        "availability": true,
+        "priceCents": 2695,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Regular-Light-Bass-Guitar-Strings-45-100-CS-BX-R_83ccd6ac-fb13-4a09-9541-c954d5ff6c8e.jpg?v=1680243797",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 189520,
+        "sha256": "7bbe69631d1efd192b006b2a0e2ef7fe7f8f9fb3142019a73854111c21671e0b",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows photographed flexible packaging with irregular film creases, specular highlights, and physical pack overlap; these are not flat artwork exports.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-014-crossfire-regular-light-bass-guitar-strings-45-100.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-015-crossfire-super-light-electric-guitar-strings-9-42",
+      "category": "guitar-strings",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Super Light Electric Guitar Strings (9-42)",
+      "modelOrSku": "CS-EX-EL",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-super-light-electric-guitar-strings-9-42",
+        "availability": true,
+        "priceCents": 1095,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Super-Light-Electric-Guitar-Strings-9-42-CS-EX-EL_bc1374f7-235b-4812-bf24-75752ab253a0.jpg?v=1680243791",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 205274,
+        "sha256": "d0bbf12c759405db03eef8b2ae0bf131009e4498af339fc0e63dc83a54945e9c",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows photographed flexible packaging with irregular film creases, specular highlights, and physical pack overlap; these are not flat artwork exports.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-015-crossfire-super-light-electric-guitar-strings-9-42.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-016-crossfire-light-top-heavy-bottom-electric-guitar-strings-10-52",
+      "category": "guitar-strings",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Light Top/Heavy Bottom Electric Guitar Strings (10-52)",
+      "modelOrSku": "CS-EX-LH",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-light-top-heavy-bottom-electric-guitar-strings-10-52",
+        "availability": true,
+        "priceCents": 1095,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-TopHeavy-Bottom-Electric-Guitar-Strings-10-52-CS-EX-LH_66586571-c808-4f41-a901-34b8105d01a9.jpg?v=1680243780",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 213401,
+        "sha256": "7ea7cf35186f6a94d41d5bcae26d0fa09379900425a5b31b1d35e2d312281f2e",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows photographed flexible packaging with irregular film creases, specular highlights, and physical pack overlap; these are not flat artwork exports.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-016-crossfire-light-top-heavy-bottom-electric-guitar-strings-10-52.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-017-crossfire-light-electric-guitar-strings-10-46",
+      "category": "guitar-strings",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Light Electric Guitar Strings (10-46)",
+      "modelOrSku": "CS-EX-SL",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-light-electric-guitar-strings-10-46",
+        "availability": true,
+        "priceCents": 1095,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-Electric-Guitar-Strings-10-46-CS-EX-SL_da3bdbe3-2410-4d1c-97a5-e0abfdbcd0ba.jpg?v=1680243787",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 212120,
+        "sha256": "cb3a95308a2f82de0695d4f9fc452151f8cdf0153f9668ba29099cce904797f8",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows photographed flexible packaging with irregular film creases, specular highlights, and physical pack overlap; these are not flat artwork exports.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-017-crossfire-light-electric-guitar-strings-10-46.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-031-crossfire-chromatic-tuner-and-digital-metronome-black",
+      "category": "metronomes",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Chromatic Tuner and Digital Metronome (Black)",
+      "modelOrSku": "CMT-100-BLK",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-digital-metronome-chromatic-tuner-black",
+        "availability": true,
+        "priceCents": 2495,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Chromatic-Tuner-and-Digital-Metronome-Black-CMT-100-BLK_9e11b736-5d91-4bf2-9118-879cf26256f0.jpg?v=1680243757",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 145372,
+        "sha256": "30bfd492187ba40b85f61f2eb54ddadde3378bb72798d2b8338d35ec5dcb8887",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical assemblies with photographed metal reflections, clear plastic depth, mechanical gaps, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/metronomes-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-031-crossfire-chromatic-tuner-and-digital-metronome-black.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-032-crossfire-chromatic-tuner-and-digital-metronome-white",
+      "category": "metronomes",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Chromatic Tuner and Digital Metronome (White)",
+      "modelOrSku": "CMT-100-WHT",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-digital-metronome-chromatic-tuner-white",
+        "availability": true,
+        "priceCents": 2495,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Chromatic-Tuner-and-Digital-Metronome-White-CMT-100-WHT_fb541089-4151-4d8c-8bbc-487ab75b8852.jpg?v=1680243757",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 76792,
+        "sha256": "2ff1bf3f186d44476247ea6c64af06e8804193f63fe6faef3835d2d1ee27ee9a",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical assemblies with photographed metal reflections, clear plastic depth, mechanical gaps, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/metronomes-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-032-crossfire-chromatic-tuner-and-digital-metronome-white.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-050-crown-traditional-metronome-red",
+      "category": "metronomes",
+      "supplier": "Jade MC Australia",
+      "brand": "Crown",
+      "productName": "Crown Traditional Metronome (Red)",
+      "modelOrSku": "CM-18-RED",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crown-traditional-metronome-red",
+        "availability": true,
+        "priceCents": 5995,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Red-CM-18-RED_a0fce37d-7bfd-49ca-a7eb-99b17fac661f.jpg?v=1680242839",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 60844,
+        "sha256": "4b8cb07cf85d54964ba8f3851221ed0d3f4b17b3f4341bc120e3c653b2dc7f06",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical assemblies with photographed metal reflections, clear plastic depth, mechanical gaps, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/metronomes-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-050-crown-traditional-metronome-red.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-051-crown-traditional-metronome-white",
+      "category": "metronomes",
+      "supplier": "Jade MC Australia",
+      "brand": "Crown",
+      "productName": "Crown Traditional Metronome (White)",
+      "modelOrSku": "CM-18-WHT",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crown-traditional-metronome-white",
+        "availability": true,
+        "priceCents": 5995,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-White-CM-18-WHT_f1c9509b-adf5-463a-bbcd-adab663518cb.jpg?v=1680242833",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 51396,
+        "sha256": "885b8251f6516000bbda316a6056dafe16166c2f6598799250b4b427d62de248",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical assemblies with photographed metal reflections, clear plastic depth, mechanical gaps, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/metronomes-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-051-crown-traditional-metronome-white.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-052-crown-traditional-metronome-light-teak-wood-look-finish",
+      "category": "metronomes",
+      "supplier": "Jade MC Australia",
+      "brand": "Crown",
+      "productName": "Crown Traditional Metronome (Light Teak Wood Look Finish)",
+      "modelOrSku": "CM-28-LTK",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crown-traditional-metronome-light-teak-wood-look-finish",
+        "availability": true,
+        "priceCents": 6495,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Light-Teak-Wood-Look-Finish-CM-28-LTK_2db80e8b-65f8-4706-8f48-2b8dc249b4d0.jpg?v=1680242888",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 128818,
+        "sha256": "14bd76b430fdb39f2d315b5fbb877a63583a2ed01b8125ddca0c1251d1d09f5c",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical assemblies with photographed metal reflections, clear plastic depth, mechanical gaps, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/metronomes-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-052-crown-traditional-metronome-light-teak-wood-look-finish.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-056-crown-traditional-metronome-transparent-pink",
+      "category": "metronomes",
+      "supplier": "Jade MC Australia",
+      "brand": "Crown",
+      "productName": "Crown Traditional Metronome (Transparent Pink)",
+      "modelOrSku": "CMT-19-LPK",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crown-traditional-metronome-transparent-pink",
+        "availability": true,
+        "priceCents": 5995,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Transparent-Pink-CMT-19-LPK_b56d1756-5225-410c-bf1c-4c7d55b2b924.jpg?v=1680242883",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 100791,
+        "sha256": "afe22d4fa9ac23614cd27837c9b615f2abb1bf040a1682fa1bb49f8cb4134fff",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical assemblies with photographed metal reflections, clear plastic depth, mechanical gaps, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/metronomes-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-056-crown-traditional-metronome-transparent-pink.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-057-crown-traditional-metronome-transparent-purple",
+      "category": "metronomes",
+      "supplier": "Jade MC Australia",
+      "brand": "Crown",
+      "productName": "Crown Traditional Metronome (Transparent Purple)",
+      "modelOrSku": "CMT-19-LPU",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crown-traditional-metronome-transparent-purple",
+        "availability": true,
+        "priceCents": 5995,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Transparent-Purple-CMT-19-LPU_997a3842-0124-49ca-afac-cb83dfa50876.jpg?v=1680242846",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 98328,
+        "sha256": "a5eb7be881114833f01ae9a51c93c4b1c640a61d3af747e65d5ac42bac6e133b",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical assemblies with photographed metal reflections, clear plastic depth, mechanical gaps, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/metronomes-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-057-crown-traditional-metronome-transparent-purple.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-063-fretz-long-swivel-head-slatwall-guitar-hanger-black",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz Long Swivel Head Slatwall Guitar Hanger (Black)",
+      "modelOrSku": "FGH-038-BLK",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/fretz-adjustable-swivel-head-slat-wall-guitar-hanger-black",
+        "availability": true,
+        "priceCents": 1595,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image.",
+        "skuEnrichedAt": "2026-07-18T19:45:49.970Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Long-Swivel-Head-Slatwall-Guitar-Hanger-Black-FGH-038-BLK_359038dd-2d2a-457d-818f-c38cae6b3584.jpg?v=1680242858",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 37613,
+        "sha256": "8c58e0a068375f00bec182333fa826da888b41c73be7fb1c68631c69870f73fb",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-063-fretz-long-swivel-head-slatwall-guitar-hanger-black.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-065-fretz-shaped-classical-guitar-polyfoam-case-black",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz Shaped Classical Guitar Polyfoam Case (Black)",
+      "modelOrSku": "GC-C14P-BLK",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/fretz-shaped-classical-guitar-polyfoam-case-black",
+        "availability": true,
+        "priceCents": 14995,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image.",
+        "skuEnrichedAt": "2026-07-18T19:45:54.681Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Shaped-Classical-Guitar-Polyfoam-Case-Black-GC-C14P-BLK_af767ec0-e52a-4f8d-a84b-ce11f57d7abe.jpg?v=1680243109",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 103459,
+        "sha256": "1b6f9b0c3cac60139e05bdd1dd5454fca0e390d2ca8fee9eba59d8b2dab119b3",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "human-reviewed-real-photo",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-065-fretz-shaped-classical-guitar-polyfoam-case-black.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "same-source-image-reused-for-multiple-distinct-skus"
+      ]
+    },
+    {
+      "auditId": "jade-072-fretz-pro-lite-compact-acoustic-and-electric-folding-guitar-stand-black",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz Pro-Lite Compact Acoustic and Electric Folding Guitar Stand (Black)",
+      "modelOrSku": "GS-PL4-BLK",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/fretz-pro-lite-compact-acoustic-and-electric-folding-guitar-stand-black",
+        "availability": true,
+        "priceCents": 1595,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/fretz-pro-lite-compact-acoustic-and-electric-folding-guitar-stand-black-gs-pl4-blk-australia.jpg?v=1541569173",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 42722,
+        "sha256": "caf4d35263fb83f34722ccae70f5fc7846e89abf8e71b527bc70ab1467d755e3",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-072-fretz-pro-lite-compact-acoustic-and-electric-folding-guitar-stand-black.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-094-timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47",
+      "category": "guitar-strings",
+      "supplier": "Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge Light Phosphor Bronze Acoustic Guitar Strings (10-47)",
+      "modelOrSku": "TS-APB-L",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47",
+        "availability": true,
+        "priceCents": 1595,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-Acoustic-Guitar-Strings-10-47-TS-APB-L_60e1ff03-4a77-4bbb-b87a-a905e52f3265.jpg?v=1680242742",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 213412,
+        "sha256": "54df1546ac1c93e45aefb679b55741c501a72f6a985593d06a6ad3ab914cf3c6",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows photographed flexible packaging with irregular film creases, specular highlights, and physical pack overlap; these are not flat artwork exports.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-094-timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-095-timberidge-classical-guitar-strings-normal-tension",
+      "category": "guitar-strings",
+      "supplier": "Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge Classical Guitar Strings (Normal Tension)",
+      "modelOrSku": "TS-MC-M",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/timberidge-classical-guitar-strings-normal-tension",
+        "availability": true,
+        "priceCents": 1695,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Classical-Guitar-Strings-Normal-Tension-TS-MC-M_44d9dc35-48cc-41d1-b85b-0ae55fa134f0.jpg?v=1680242748",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 175907,
+        "sha256": "8864e8671d84e1b68ed62de8fd7a503ef917bcbdd3e570b564da0419acb38975",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows photographed flexible packaging with irregular film creases, specular highlights, and physical pack overlap; these are not flat artwork exports.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-095-timberidge-classical-guitar-strings-normal-tension.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-096-timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52",
+      "category": "guitar-strings",
+      "supplier": "Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge Custom Light Phosphor Bronze Acoustic Guitar Strings (11-52)",
+      "modelOrSku": "TS-APB-CL",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52",
+        "availability": true,
+        "priceCents": 1595,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Custom-Light-Phosphor-Bronze-Acoustic-Guitar-Strings-11-52-TS-APB-CL_1e717bf1-837f-41d0-bfc1-5f14d78f32ce.jpg?v=1680242742",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 216117,
+        "sha256": "8e3cc1f50f34f352a72d13af8f4d4849626e917860df5846891c4a53654b8855",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows photographed flexible packaging with irregular film creases, specular highlights, and physical pack overlap; these are not flat artwork exports.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-096-timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-097-timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53",
+      "category": "guitar-strings",
+      "supplier": "Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge Medium Phosphor Bronze Acoustic Guitar Strings (12-53)",
+      "modelOrSku": "TS-APB-M",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53",
+        "availability": true,
+        "priceCents": 1595,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Medium-Phosphor-Bronze-Acoustic-Guitar-Strings-12-53-TS-APB-M_d2ebf246-52ca-45e7-8f83-84d7604fc0e7.jpg?v=1680242729",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 210403,
+        "sha256": "742fdf18da5e46818918295661701ea7e5c6951e70c906cc2a1a47b09b54270e",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows photographed flexible packaging with irregular film creases, specular highlights, and physical pack overlap; these are not flat artwork exports.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-097-timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-098-timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47",
+      "category": "guitar-strings",
+      "supplier": "Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge Light Phosphor Bronze 12-String Acoustic Guitar Strings (10-47)",
+      "modelOrSku": "TS-APB-12L",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47",
+        "availability": true,
+        "priceCents": 2495,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-12-String-Acoustic-Guitar-Strings-10-47-TS-APB-12L_8ebdf6cd-5c89-4f8a-8644-d4d2249a5b82.jpg?v=1680242723",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 214622,
+        "sha256": "fae22e6be7e668e919ae67279de405f0d98d37b4d3a21786709a9667b3499629",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows photographed flexible packaging with irregular film creases, specular highlights, and physical pack overlap; these are not flat artwork exports.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-098-timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-099-fretz-4-4-full-size-classical-guitar-gig-bag-black",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz 4/4 Full Size Classical Guitar Gig Bag (Black)",
+      "modelOrSku": "FGBX-C44-BLK",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/sanchez-full-size-4-4-classical-guitar-gig-bag",
+        "availability": true,
+        "priceCents": 2495,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image.",
+        "skuEnrichedAt": "2026-07-18T19:46:01.764Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-44-Full-Size-Classical-Guitar-Gig-Bag-Black-FGBX-C44-BLK_46d69eee-738e-4b3c-a727-b130a61e0c90.jpg?v=1680242925",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 41110,
+        "sha256": "f6817bf2fcc6ce6a3a2d015261fad24b14c658ed66f3fb2587fdab1c2b14b42c",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-099-fretz-4-4-full-size-classical-guitar-gig-bag-black.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-100-fretz-1-4-size-classical-guitar-gig-bag-black",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz 1/4 Size Classical Guitar Gig Bag (Black)",
+      "modelOrSku": "FGBX-C14-BLK",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/sanchez-quarter-1-4-size-classical-guitar-gig-bag",
+        "availability": true,
+        "priceCents": 1995,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-14-Size-Classical-Guitar-Gig-Bag-Black-FGBX-C14-BLK_7c4333c2-7c53-4c0b-b36f-f670d60cde76.jpg?v=1680242906",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 45173,
+        "sha256": "ad48e17b9c0a3c7f137e97d9fbdf3d8a8f23e9f353a38fddcc9531eb6d4e8db4",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-100-fretz-1-4-size-classical-guitar-gig-bag-black.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-110-timberidge-4-series-cedar-solid-top-acoustic-electric-bass-travel-guitar-with-gig-bag-natu",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge '4 Series' Cedar Solid Top Acoustic-Electric Bass Travel Guitar with Gig Bag (Natural Satin)",
+      "modelOrSku": "TR-TB4-NST",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/timberidge-4-series-cedar-solid-top-acoustic-electric-bass-travel-guitar-with-gig-bag-natural-satin",
+        "availability": true,
+        "priceCents": 82900,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-4-Series-Cedar-Solid-Top-Acoustic-Electric-Bass-Travel-Guitar-with-Gig-Bag-Natural-Satin-TR-TB4-NST_b1e52ac9-0e04-4647-bd8a-42b5422511bb.jpg?v=1680242361",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 65808,
+        "sha256": "5ae351bd690e7217eddaabfed99bf8ac5b7321744f0a5ef4597f75b7f637de3b",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-110-timberidge-4-series-cedar-solid-top-acoustic-electric-bass-travel-guitar-with-gig-bag-natu.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted",
+        "category-mismatch-not-storage-product"
+      ]
+    },
+    {
+      "auditId": "jade-135-belcat-charisma-wireless-acoustic-guitar-preamp-with-uhf-reciever-and-carry-case",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Belcat",
+      "productName": "Belcat 'Charisma' Wireless Acoustic Guitar Preamp with UHF Reciever and Carry Case",
+      "modelOrSku": "BEL-CHARISMA",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/belcat-charisma-wireless-acoustic-guitar-outboard-preamp-with-uhf-receiver",
+        "availability": true,
+        "priceCents": 29900,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Belcat-Charisma-Wireless-Acoustic-Guitar-Preamp-with-UHF-Reciever-and-Carry-Case-BEL-CHARISMA_ec445196-dd81-4a21-89c4-76538bb910e3.jpg?v=1680235786",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 167201,
+        "sha256": "2158e774cd9334408eba593f12cac68945471bc7aa615c36512baecc37cb494d",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-135-belcat-charisma-wireless-acoustic-guitar-preamp-with-uhf-reciever-and-carry-case.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "category-mismatch-not-storage-product"
+      ]
+    },
+    {
+      "auditId": "jade-152-crossfire-trigger-style-skull-acoustic-guitar-capo-bronze",
+      "category": "capos",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Trigger-Style 'Skull' Acoustic Guitar Capo (Bronze)",
+      "modelOrSku": "CFSC-AG-BR",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-trigger-style-skull-acoustic-guitar-capo-bronze",
+        "availability": true,
+        "priceCents": 2995,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image.",
+        "skuEnrichedAt": "2026-07-18T19:46:18.244Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Trigger-Style-Skull-Acoustic-Guitar-Capo-Bronze-CFSC-AG-BR.png?v=1680233341",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "png",
+        "bytes": 605370,
+        "sha256": "888290265a133eb7aa48694b4a20106a63fca6e2a489f8e649e7693d741afae1",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical metal/wood parts with irregular specular reflections, material texture, joint depth, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/capos-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-152-crossfire-trigger-style-skull-acoustic-guitar-capo-bronze.png",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-153-crossfire-trigger-style-skull-acoustic-guitar-capo-chrome",
+      "category": "capos",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Trigger-Style 'Skull' Acoustic Guitar Capo (Chrome)",
+      "modelOrSku": "CFSC-AG-PC",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-trigger-style-skull-acoustic-guitar-capo-chrome",
+        "availability": true,
+        "priceCents": 2995,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Trigger-Style-Skull-Acoustic-Guitar-Capo-Chrome-CFSC-AG-PC.png?v=1680233319",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "png",
+        "bytes": 562199,
+        "sha256": "3e996b4dd92d2a86d34e36120d79c83e0fcded37038c046863d81b4eccd1ae57",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical metal/wood parts with irregular specular reflections, material texture, joint depth, and soft cast shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/capos-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-153-crossfire-trigger-style-skull-acoustic-guitar-capo-chrome.png",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "jade-155-fretz-shaped-3-4-classical-guitar-polyfoam-case-black",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz Shaped 3/4 Classical Guitar Polyfoam Case (Black)",
+      "modelOrSku": "GC-3/4C14P-BLK",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/fretz-shaped-3-4-classical-guitar-polyfoam-case-black",
+        "availability": true,
+        "priceCents": 14995,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Shaped-34-Classical-Guitar-Polyfoam-Case-Black-GC-34C14P-BLK.jpg?v=1680233207",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 103459,
+        "sha256": "1b6f9b0c3cac60139e05bdd1dd5454fca0e390d2ca8fee9eba59d8b2dab119b3",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "human-reviewed-real-photo",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-155-fretz-shaped-3-4-classical-guitar-polyfoam-case-black.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "same-source-image-reused-for-multiple-distinct-skus"
+      ]
+    },
+    {
+      "auditId": "jade-157-martinez-deluxe-acoustic-bass-hard-case-ivory",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Martinez",
+      "productName": "Martinez Deluxe Acoustic Bass Hard Case (Ivory)",
+      "modelOrSku": "MGC-ABSS-IVRY",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/martinez-deluxe-acoustic-bass-hard-case-ivory",
+        "availability": true,
+        "priceCents": 24900,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Martinez-Deluxe-Acoustic-Bass-Hard-Case-Ivory-MGC-ABSS-IVRY.png?v=1680233003",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 973,
+        "height": 969,
+        "longestEdge": 973,
+        "format": "png",
+        "bytes": 408159,
+        "sha256": "cdd7e89134fd54a41859423ee0a23f13618e8d30af293e057587337aef4032df",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-157-martinez-deluxe-acoustic-bass-hard-case-ivory.png",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "source-longest-edge-below-1200"
+      ]
+    },
+    {
+      "auditId": "jade-158-sanchez-full-size-size-student-classical-guitar-with-gig-bag-acacia",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Sanchez",
+      "productName": "Sanchez Full-size Size Student Classical Guitar with Gig Bag (Acacia)",
+      "modelOrSku": "SS-C39-ACA",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/sanchez-full-size-size-student-classical-guitar-with-gig-bag",
+        "availability": true,
+        "priceCents": 19900,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/Sanchez-Full-size-Size-Student-Classical-Guitar-with-Gig-Bag-Acacia.jpg?v=1706552185",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 105958,
+        "sha256": "e75054310ab90c4008f38ff3094a64171ce70c0b3ed785d8ebf6189bd2a23c4a",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-158-sanchez-full-size-size-student-classical-guitar-with-gig-bag-acacia.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "category-mismatch-not-storage-product"
+      ]
+    },
+    {
+      "auditId": "jade-159-sanchez-3-4-student-acoustic-electric-classical-guitar-with-gig-bag-and-pickup-rosewood",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Sanchez",
+      "productName": "Sanchez 3/4 Student Acoustic-Electric Classical Guitar with Gig Bag and Pickup (Rosewood)",
+      "modelOrSku": "SS-C36ET-RWD",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/sanchez-3-4-student-acoustic-electric-classical-guitar-with-gig-bag",
+        "availability": true,
+        "priceCents": 24900,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Sanchez-34-Student-Acoustic-Electric-Classical-Guitar-with-Gig-Bag-and-Pickup-Rosewood-SS-C36ET-RWD.png?v=1680232607",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1500,
+        "height": 1500,
+        "longestEdge": 1500,
+        "format": "png",
+        "bytes": 851540,
+        "sha256": "d182387302298be5b6fce74e4ae6027645b31be27cebb0e9e437f9d2f53f5eaa",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-159-sanchez-3-4-student-acoustic-electric-classical-guitar-with-gig-bag-and-pickup-rosewood.png",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted",
+        "category-mismatch-not-storage-product"
+      ]
+    },
+    {
+      "auditId": "jade-160-sanchez-full-size-student-acoustic-electric-classical-guitar-with-pickup-and-gig-bag-rosew",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Sanchez",
+      "productName": "Sanchez Full Size Student Acoustic-Electric Classical Guitar with Pickup and Gig Bag (Rosewood)",
+      "modelOrSku": "SS-C39ET-RWD",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/sanchez-full-size-student-acoustic-electric-classical-guitar-with-pickup-and-gig-bag",
+        "availability": true,
+        "priceCents": 26900,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Sanchez-Full-Size-Student-Acoustic-Electric-Classical-Guitar-with-Pickup-and-Gig-Bag-Rosewood-SS-C39ET-RWD.jpg?v=1680232571",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1500,
+        "height": 1500,
+        "longestEdge": 1500,
+        "format": "jpeg",
+        "bytes": 111682,
+        "sha256": "5f185164b661d47e66314e32e94ef9b7f6e777600081de6056079078a0d3dc64",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-160-sanchez-full-size-student-acoustic-electric-classical-guitar-with-pickup-and-gig-bag-rosew.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted",
+        "category-mismatch-not-storage-product"
+      ]
+    },
+    {
+      "auditId": "jade-161-sanchez-full-size-student-acoustic-electric-classical-guitar-with-pickup-and-gig-bag-koa",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Sanchez",
+      "productName": "Sanchez Full Size Student Acoustic-Electric Classical Guitar with Pickup and Gig Bag (Koa)",
+      "modelOrSku": "SS-C39ET-KOA",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/sanchez-full-size-student-acoustic-electric-classical-guitar-with-pickup-and-gig-bag-koa",
+        "availability": true,
+        "priceCents": 26900,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Sanchez-Full-Size-Student-Acoustic-Electric-Classical-Guitar-with-Pickup-and-Gig-Bag-Koa-SS-C39ET-KOA.png?v=1680246028",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1500,
+        "height": 1500,
+        "longestEdge": 1500,
+        "format": "png",
+        "bytes": 805767,
+        "sha256": "b94e33b623bc7f14b25902d2f9bf91b75f19484dc4b909e3d5419da6d2b9ff45",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-161-sanchez-full-size-student-acoustic-electric-classical-guitar-with-pickup-and-gig-bag-koa.png",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted",
+        "category-mismatch-not-storage-product"
+      ]
+    },
+    {
+      "auditId": "jade-162-sanchez-3-4-student-acoustic-electric-classical-guitar-with-gig-bag-acacia",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Sanchez",
+      "productName": "Sanchez 3/4 Student Acoustic-Electric Classical Guitar with Gig Bag (Acacia)",
+      "modelOrSku": "SS-C36ET-ACA",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/sanchez-3-4-student-acoustic-electric-classical-guitar-with-gig-bag-acacia",
+        "availability": true,
+        "priceCents": 24900,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Sanchez-34-Student-Acoustic-Electric-Classical-Guitar-with-Gig-Bag-Acacia-SS-C36ET-ACA.jpg?v=1680232351",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1500,
+        "height": 1500,
+        "longestEdge": 1500,
+        "format": "jpeg",
+        "bytes": 104145,
+        "sha256": "ca878a1d50b3748a73ed75787e88e19bc0457f1c9a6d7e7b0a7320055fddf591",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-162-sanchez-3-4-student-acoustic-electric-classical-guitar-with-gig-bag-acacia.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted",
+        "category-mismatch-not-storage-product"
+      ]
+    },
+    {
+      "auditId": "jade-163-sanchez-3-4-student-acoustic-electric-classical-guitar-with-gig-bag-koa",
+      "category": "cases-storage",
+      "supplier": "Jade MC Australia",
+      "brand": "Sanchez",
+      "productName": "Sanchez 3/4 Student Acoustic-Electric Classical Guitar with Gig Bag (Koa)",
+      "modelOrSku": "SS-C36ET-KOA",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/sanchez-3-4-student-acoustic-electric-classical-guitar-with-gig-bag-koa",
+        "availability": true,
+        "priceCents": 24900,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Sanchez-34-Student-Acoustic-Electric-Classical-Guitar-with-Gig-Bag-Koa-SS-C36ET-KOA.jpg?v=1680232344",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1500,
+        "height": 1500,
+        "longestEdge": 1500,
+        "format": "jpeg",
+        "bytes": 112038,
+        "sha256": "2dab9caae216a852dd226735f6380f5c1bf49ab3282304cccf1960b32e97f942",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-163-sanchez-3-4-student-acoustic-electric-classical-guitar-with-gig-bag-koa.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted",
+        "category-mismatch-not-storage-product"
+      ]
+    },
+    {
+      "auditId": "jade-164-crossfire-premium-classical-guitar-strings-medium-tension-ball-end",
+      "category": "guitar-strings",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Premium Classical Guitar Strings (Medium Tension - Ball End)",
+      "modelOrSku": "CS-CLBE-M",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-premium-classical-guitar-strings-medium-tension-ball-end",
+        "availability": true,
+        "priceCents": 1995,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/Crossfire-Premium-Classical-Guitar-Strings-Medium-Tension-Ball-End-CS-CLBE-M.jpg?v=1715706234",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1000,
+        "height": 1000,
+        "longestEdge": 1000,
+        "format": "jpeg",
+        "bytes": 196174,
+        "sha256": "4a176e51eb44873a511637a99e9e8cc6fc070f480827e4932f47e86e8bb7d0b2",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows photographed flexible packaging with irregular film creases, specular highlights, and physical pack overlap; these are not flat artwork exports.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-164-crossfire-premium-classical-guitar-strings-medium-tension-ball-end.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "source-longest-edge-below-1200"
+      ]
+    },
+    {
+      "auditId": "jade-165-crossfire-non-slip-guitar-picks-10-pack",
+      "category": "picks",
+      "supplier": "Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Non Slip Guitar Picks (10 Pack)",
+      "modelOrSku": "CPP-NS10",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+        "availability": true,
+        "priceCents": 995,
+        "currency": "AUD",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "evidence": "Official public product JSON supplies product title, SKU/variant, availability, price, and image."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/de00a257-e13a-e057-1472-a9ff450a32ac-1.jpg?v=1779140240",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 189407,
+        "sha256": "a6d115a09af28d3d3b015fb81664b2ce0464f34cdd671988b527c66772b9692f",
+        "animated": false
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "exactQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+        "assessment": "Commercial retailer catalog syndication language is explicit for the high-quality product images."
+      },
+      "robotsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "productPathAllowed": true,
+        "note": "Only public sitemap, product HTML/JSON, and CDN image paths were read; no checkout, account, token, or disallowed internal endpoint was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T19:54:23.605Z",
+        "reviewer": "Product agent and Site Controller parallel contact-sheet review",
+        "note": "Human review of the official-image contact sheet shows physical picks with soft cast shadows, surface reflections, edge thickness, or photographed blister-pack glare.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/picks-contact-sheet.jpg"
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/evidence-images/jade-165-crossfire-non-slip-guitar-picks-10-pack.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "official-image-1200-1599-concern-not-accepted"
+      ]
+    },
+    {
+      "auditId": "commons-boss-tu-80",
+      "category": "metronomes",
+      "brand": "BOSS",
+      "productName": "TU-80 Tuner & Metronome",
+      "modelOrSku": "TU-80",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg#Licensing",
+      "exactLicenseQuote": "I, the copyright holder of this work, release this work into the public domain. This applies worldwide.",
+      "author": "Tired time",
+      "photoEvidence": "Own-work file page identifies the pictured BOSS TU-80 Tuner & Metronome and supplies a full-resolution JPEG photograph.",
+      "procurementUrl": "https://www.boss.info/us/products/tu-80/",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.boss.info/us/products/tu-80/",
+        "httpStatus": 200,
+        "modelPresent": true,
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "evidence": "Official BOSS TU-80 page remains online, but current purchase availability is not established."
+      },
+      "forceReject": "current-procurement-not-established",
+      "supplier": "Wikimedia Commons exact-SKU file + current brand procurement page",
+      "capturedAt": "2026-07-18T19:44:12.089Z",
+      "imageEvidence": {
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Tuner%26Metronome.jpg",
+        "filePageUrl": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "width": 2940,
+        "height": 1884,
+        "longestEdge": 2940,
+        "format": "jpeg",
+        "bytes": 735239,
+        "sha256": "9326230d040faadc90d1e5cbb801ef56ae32979604513b9b99cdec3bd5ebf6da"
+      },
+      "rightsEvidence": {
+        "url": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg#Licensing",
+        "exactQuote": "I, the copyright holder of this work, release this work into the public domain. This applies worldwide.",
+        "author": "Tired time",
+        "capturedAt": "2026-07-18T19:44:12.089Z"
+      },
+      "robotsEvidence": {
+        "url": "https://commons.wikimedia.org/robots.txt",
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "httpStatus": 200,
+        "fileHtmlAllowed": true,
+        "exactPathUsed": "/wiki/File:Tuner%26Metronome.jpg",
+        "note": "Only public /wiki/File HTML and the page-linked original image were read; no /w/ API endpoint was used."
+      },
+      "realPhotoEvidence": {
+        "status": "file-page-and-exif-confirmed-photograph",
+        "note": "Own-work file page identifies the pictured BOSS TU-80 Tuner & Metronome and supplies a full-resolution JPEG photograph."
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/commons-directed/evidence-images/commons-boss-tu-80.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "current-procurement-not-established"
+      ]
+    }
+  ]
+}

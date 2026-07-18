@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "auditedAt": "2026-07-19T03:52:00+08:00",
+  "status": "EXHAUSTED_BLOCKED",
+  "commonsAccessPolicy": {
+    "allowed": [
+      "/wiki/File:* HTML",
+      "/wiki/Category:* HTML",
+      "page-linked original image"
+    ],
+    "prohibitedAndNotUsed": [
+      "/w/ API",
+      "Special pages",
+      "token or login",
+      "rate-limit bypass"
+    ],
+    "lastRateLimit": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/EJ43.jpg",
+      "httpStatus": 429,
+      "retryAfterSeconds": 600,
+      "action": "Stopped retrying; unresolved source bytes were not accepted and no alternate endpoint was used."
+    }
+  },
+  "qualifiedButNotAcceptedWithoutFreshSourceBytes": [
+    {
+      "category": "guitar-strings",
+      "modelOrSku": "EJ43",
+      "filePage": "https://commons.wikimedia.org/wiki/File:EJ43.jpg",
+      "sourceDimensionsFromFilePage": "2487x2536",
+      "procurementUrl": "https://www.daddario.com/products/ej43-pro-arte-nylon-classical-guitar-strings-light-tension",
+      "reason": "Original image rate-limited before a fresh SHA-256 could be computed."
+    },
+    {
+      "category": "guitar-strings",
+      "modelOrSku": "P02836",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Ernie_Ball_5-string_regular_slinky_bass_strings_45-130_(cropped).jpg",
+      "sourceDimensionsFromFilePage": "3056x3525",
+      "procurementUrl": "https://www.ernieball.com/guitar-strings/bass-guitar-strings/slinky-nickel-wound-electric-bass-strings/5-strings",
+      "reason": "Original image not fetched after the server issued a 600-second Retry-After."
+    },
+    {
+      "category": "guitar-strings",
+      "modelOrSku": "RWN1046",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Struny_do_gitary_elektrycznej_RWN1046_Electric_Reverend_Willy%27s_10-46_firmy_Dunlop.jpg",
+      "sourceDimensionsFromFilePage": "2366x2063",
+      "procurementUrl": "https://www.jimdunlop.com/rev-willys-electric-guitar-strings-10-46/",
+      "reason": "Original image not fetched after the server issued a 600-second Retry-After."
+    },
+    {
+      "category": "picks",
+      "modelOrSku": "417-096",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Dunlop_Gator.jpg",
+      "sourceDimensionsFromFilePage": "2048x1536",
+      "procurementUrl": "https://www.jimdunlop.com/gator-grip-pick-96mm/",
+      "reason": "Original image not fetched after the server issued a 600-second Retry-After."
+    },
+    {
+      "category": "metronomes",
+      "modelOrSku": "SPM320B",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Metronom_SPM320B_firmy_Seiko.jpg",
+      "sourceDimensionsFromFilePage": "1396x2656",
+      "procurementUrl": "https://music.sii.co.jp/products/metronome/spm320/",
+      "reason": "Original image not fetched after the server issued a 600-second Retry-After."
+    },
+    {
+      "category": "metronomes",
+      "modelOrSku": "836",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Metronome_Wittner_Taktell.jpg",
+      "sourceDimensionsFromFilePage": "1741x3262",
+      "procurementUrl": "https://wittner-gmbh.de/wittner_metronome_piccolo.html",
+      "reason": "Original image not fetched after the server issued a 600-second Retry-After."
+    }
+  ],
+  "directedRejections": [
+    {
+      "model": "Dunlop Big Stubby",
+      "reason": "The Commons photo depicts multiple separately sold gauge SKUs and is not proven to be one exact pack SKU."
+    },
+    {
+      "model": "Dunlop Jimi Hendrix Pick Tin",
+      "reason": "Commons description does not prove which current tin variant/SKU is pictured."
+    },
+    {
+      "model": "Pick Heaven Bulletproof Pick",
+      "reason": "Current exact product is absent from the live Pick Heaven catalog."
+    },
+    {
+      "model": "Korg MA-30",
+      "reason": "Current Korg page is the successor MA-2; exact current new/in-stock procurement was not established."
+    },
+    {
+      "model": "Seiko DM-20",
+      "reason": "DM-20 is absent from Seiko's current official metronome lineup."
+    },
+    {
+      "model": "BOSS TU-80",
+      "reason": "Official archive page exists, but exact current new/in-stock procurement was not established."
+    },
+    {
+      "model": "Qwik Time QT-7",
+      "reason": "Commons photo includes several unrelated products and exact current new/in-stock procurement was not established."
+    },
+    {
+      "model": "Dunlop Guitar & Bass strings",
+      "reason": "Photo contains multiple distinct products and cannot be mapped to one exact SKU."
+    },
+    {
+      "model": "Ernie Ball Pure Nickel Wrap Guitar String Set",
+      "reason": "The file description does not establish an exact current gauge/SKU."
+    }
+  ],
+  "bestCaseRemainingGapEvenIfEveryRateLimitedLeadLaterPasses": {
+    "guitar-strings": 7,
+    "picks": 3,
+    "capos": 0,
+    "metronomes": 13,
+    "cases-storage": 0
+  },
+  "conclusion": "The identified rate-limited leads cannot close the category quotas even in the best case. After 29 supplier/brand audits, at least eight sources per category, exact-SKU Commons category screening, and official licensed-media screening, the import gate remains unattainable without new licensed source inventory or new authorization."
+}

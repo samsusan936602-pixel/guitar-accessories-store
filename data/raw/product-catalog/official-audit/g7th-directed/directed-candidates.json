@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-18T19:49:04.345Z",
+  "candidates": [
+    {
+      "auditId": "g7th-heritage-71111",
+      "category": "capos",
+      "supplier": "G7th",
+      "brand": "G7th",
+      "productName": "Heritage Guitar Capo (wide neck width)",
+      "modelOrSku": "71111",
+      "capturedAt": "2026-07-18T19:49:04.345Z",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.g7th.com/heritage-guitar-wide-neck-width",
+        "mediaPageUrl": "https://www.g7th.com/heritage-guitar-wide-width-images",
+        "productHttpStatus": 200,
+        "mediaHttpStatus": 200,
+        "evidence": "Official current product page lists Heritage Guitar wide neck width; official media page labels the downloadable product shot SKU 71111; official Buy Online page lists it at £149 with BUY NOW."
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://www.g7th.com/Images/uploaded/DEALER_SITE/PRODUCT_IMAGES/HERITAGE/GUITAR/Heritage_wide.jpg",
+        "width": 3679,
+        "height": 4496,
+        "longestEdge": 4496,
+        "format": "jpeg",
+        "bytes": 2591004,
+        "sha256": "8676c5b85367770667e262fce14be3d12dd27018f7f6ad179baa70cd345bd7d7",
+        "capturedAt": "2026-07-18T19:49:04.345Z"
+      },
+      "rightsEvidence": {
+        "url": "https://www.g7th.com/introduction",
+        "exactQuote": "Most of these have clipping paths to make the transfer to your own catalogues and websites simple.",
+        "capturedAt": "2026-07-18T19:49:04.345Z",
+        "assessment": "Public dealer knowledge base explicitly provides downloadable product photography for transfer to catalogues and websites."
+      },
+      "robotsEvidence": {
+        "url": "https://www.g7th.com/robots.txt",
+        "productPathAllowed": true,
+        "capturedAt": "2026-07-18T19:49:04.345Z",
+        "httpStatus": 200,
+        "note": "Public product, knowledge-base, and image paths are not disallowed; no transactional or internal path was accessed."
+      },
+      "realPhotoEvidence": {
+        "status": "embedded-metadata-and-human-reviewed-real-photo",
+        "note": "Official 3679×4496 JPEG contains EXIF and XMP create date/history derived from an original photographic document; human review shows irregular metal reflections, engraving depth, and soft physical shadow."
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/g7th-directed/evidence-images/g7th-heritage-71111.jpg",
+      "decision": "accepted",
+      "rejectionReasons": []
+    }
+  ]
+}

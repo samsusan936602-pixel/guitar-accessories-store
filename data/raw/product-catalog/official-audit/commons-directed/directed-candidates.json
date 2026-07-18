@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-18T19:44:12.089Z",
+  "policy": "Exact recognizable SKU, explicit CC/PD, longest edge >=1600, file-page/EXIF photograph evidence, and a current official procurement page are all mandatory.",
+  "candidates": [
+    {
+      "auditId": "commons-daddario-exl110-7",
+      "category": "guitar-strings",
+      "brand": "D'Addario",
+      "productName": "EXL110-7 XL Nickel Wound 7-String Regular Light 10-59",
+      "modelOrSku": "EXL110-7",
+      "filePage": "https://commons.wikimedia.org/wiki/File:D%27Addario_EXL110-7_(9897215333).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "exactLicenseQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 2.0 Generic license.",
+      "author": "Mekkjp from Japan",
+      "photoEvidence": "File page states instance of photograph and records Apple iPhone 5 EXIF, exposure 1/20 sec, f/2.4, ISO 100.",
+      "procurementUrl": "https://www.daddario.com/products/exl110-7-xl-nickel-wound-electric-guitar-strings-7-string-regular-light-10-59",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.daddario.com/products/exl110-7-xl-nickel-wound-electric-guitar-strings-7-string-regular-light-10-59",
+        "httpStatus": 200,
+        "modelPresent": true,
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "evidence": "Current official D'Addario product page identifies EXL110-7 and the 10-59 seven-string set."
+      },
+      "supplier": "Wikimedia Commons exact-SKU file + current brand procurement page",
+      "capturedAt": "2026-07-18T19:44:12.089Z",
+      "imageEvidence": {
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/D%27Addario_EXL110-7_%289897215333%29.jpg",
+        "filePageUrl": "https://commons.wikimedia.org/wiki/File:D%27Addario_EXL110-7_(9897215333).jpg",
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "width": 3264,
+        "height": 2448,
+        "longestEdge": 3264,
+        "format": "jpeg",
+        "bytes": 1541074,
+        "sha256": "42f8033aa7696de28646c0dc137b33593a75a103d4151f4777780e8521b3f539"
+      },
+      "rightsEvidence": {
+        "url": "https://commons.wikimedia.org/wiki/File:D%27Addario_EXL110-7_(9897215333).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "exactQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 2.0 Generic license.",
+        "author": "Mekkjp from Japan",
+        "capturedAt": "2026-07-18T19:44:12.089Z"
+      },
+      "robotsEvidence": {
+        "url": "https://commons.wikimedia.org/robots.txt",
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "httpStatus": 200,
+        "fileHtmlAllowed": true,
+        "exactPathUsed": "/wiki/File:D%27Addario_EXL110-7_(9897215333).jpg",
+        "note": "Only public /wiki/File HTML and the page-linked original image were read; no /w/ API endpoint was used."
+      },
+      "realPhotoEvidence": {
+        "status": "file-page-and-exif-confirmed-photograph",
+        "note": "File page states instance of photograph and records Apple iPhone 5 EXIF, exposure 1/20 sec, f/2.4, ISO 100."
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/commons-directed/evidence-images/commons-daddario-exl110-7.jpg",
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "commons-ernie-ball-p02221",
+      "category": "guitar-strings",
+      "brand": "Ernie Ball",
+      "productName": "Regular Slinky Nickel Wound Electric Guitar Strings 10-46 Gauge",
+      "modelOrSku": "P02221",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "exactLicenseQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
+      "author": "Skimel",
+      "photoEvidence": "Own-work file page records image/jpeg plus camera EXIF including ISO 1061, 0.04-second exposure, f/2, and 3.4 mm focal length.",
+      "procurementUrl": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/6-string",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/6-string",
+        "httpStatus": 200,
+        "modelPresent": true,
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "evidence": "Current official Ernie Ball shop page lists Regular Slinky 10-46, SKU P02221, price, and Shop Now."
+      },
+      "supplier": "Wikimedia Commons exact-SKU file + current brand procurement page",
+      "capturedAt": "2026-07-18T19:44:12.089Z",
+      "imageEvidence": {
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
+        "filePageUrl": "https://commons.wikimedia.org/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "width": 3456,
+        "height": 4608,
+        "longestEdge": 4608,
+        "format": "jpeg",
+        "bytes": 4810283,
+        "sha256": "7cb949fbb197cda893acd56f06f03f4ac93aeb690678764d44b0c698544f15fe"
+      },
+      "rightsEvidence": {
+        "url": "https://commons.wikimedia.org/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "exactQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
+        "author": "Skimel",
+        "capturedAt": "2026-07-18T19:44:12.089Z"
+      },
+      "robotsEvidence": {
+        "url": "https://commons.wikimedia.org/robots.txt",
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "httpStatus": 200,
+        "fileHtmlAllowed": true,
+        "exactPathUsed": "/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
+        "note": "Only public /wiki/File HTML and the page-linked original image were read; no /w/ API endpoint was used."
+      },
+      "realPhotoEvidence": {
+        "status": "file-page-and-exif-confirmed-photograph",
+        "note": "Own-work file page records image/jpeg plus camera EXIF including ISO 1061, 0.04-second exposure, f/2, and 3.4 mm focal length."
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/commons-directed/evidence-images/commons-ernie-ball-p02221.jpg",
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "commons-korg-ma-2",
+      "category": "metronomes",
+      "brand": "Korg",
+      "productName": "MA-2 Digital Metronome",
+      "modelOrSku": "MA-2",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Korg_MA-2_Digital_Metronome_(Front_and_Side).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "exactLicenseQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
+      "author": "Multicherry",
+      "photoEvidence": "Own-work file page records original camera timestamps and structured data depicting a Korg metronome.",
+      "procurementUrl": "https://www.korg.com/us/products/tuners/ma_2/",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.korg.com/us/products/tuners/ma_2/",
+        "httpStatus": 200,
+        "modelPresent": true,
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "evidence": "Current official Korg product page identifies the MA-2 metronome."
+      },
+      "supplier": "Wikimedia Commons exact-SKU file + current brand procurement page",
+      "capturedAt": "2026-07-18T19:44:12.089Z",
+      "imageEvidence": {
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Korg_MA-2_Digital_Metronome_%28Front_and_Side%29.jpg",
+        "filePageUrl": "https://commons.wikimedia.org/wiki/File:Korg_MA-2_Digital_Metronome_(Front_and_Side).jpg",
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "width": 2100,
+        "height": 1575,
+        "longestEdge": 2100,
+        "format": "jpeg",
+        "bytes": 1024567,
+        "sha256": "98832a9d4626cd3b3c5144f1e476ea19422c095b30068fcf4e61bad6a10ddd25"
+      },
+      "rightsEvidence": {
+        "url": "https://commons.wikimedia.org/wiki/File:Korg_MA-2_Digital_Metronome_(Front_and_Side).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "exactQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
+        "author": "Multicherry",
+        "capturedAt": "2026-07-18T19:44:12.089Z"
+      },
+      "robotsEvidence": {
+        "url": "https://commons.wikimedia.org/robots.txt",
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "httpStatus": 200,
+        "fileHtmlAllowed": true,
+        "exactPathUsed": "/wiki/File:Korg_MA-2_Digital_Metronome_(Front_and_Side).jpg",
+        "note": "Only public /wiki/File HTML and the page-linked original image were read; no /w/ API endpoint was used."
+      },
+      "realPhotoEvidence": {
+        "status": "file-page-and-exif-confirmed-photograph",
+        "note": "Own-work file page records original camera timestamps and structured data depicting a Korg metronome."
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/commons-directed/evidence-images/commons-korg-ma-2.jpg",
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "commons-boss-db-90",
+      "category": "metronomes",
+      "brand": "BOSS",
+      "productName": "Dr. Beat DB-90 Metronome",
+      "modelOrSku": "DB-90",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Bossmetronome.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "exactLicenseQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license.",
+      "author": "Dhscommtech",
+      "photoEvidence": "File description calls it a photograph of a BOSS Dr. Beat DB-90; EXIF records Canon EOS Digital Rebel, exposure 1/6 sec, f/10, ISO 400, 50 mm.",
+      "procurementUrl": "https://www.boss.info/us/products/db-90/",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.boss.info/us/products/db-90/",
+        "httpStatus": 200,
+        "modelPresent": true,
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "evidence": "Current official BOSS product page identifies the DB-90 Dr. Beat metronome."
+      },
+      "supplier": "Wikimedia Commons exact-SKU file + current brand procurement page",
+      "capturedAt": "2026-07-18T19:44:12.089Z",
+      "imageEvidence": {
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bossmetronome.jpg",
+        "filePageUrl": "https://commons.wikimedia.org/wiki/File:Bossmetronome.jpg",
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "width": 1928,
+        "height": 2164,
+        "longestEdge": 2164,
+        "format": "jpeg",
+        "bytes": 2347876,
+        "sha256": "a65f2be02e7fb22989e4f7a7c748e3fab4e8224c4fe27bdc12fb77999def2b6d"
+      },
+      "rightsEvidence": {
+        "url": "https://commons.wikimedia.org/wiki/File:Bossmetronome.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "exactQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license.",
+        "author": "Dhscommtech",
+        "capturedAt": "2026-07-18T19:44:12.089Z"
+      },
+      "robotsEvidence": {
+        "url": "https://commons.wikimedia.org/robots.txt",
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "httpStatus": 200,
+        "fileHtmlAllowed": true,
+        "exactPathUsed": "/wiki/File:Bossmetronome.jpg",
+        "note": "Only public /wiki/File HTML and the page-linked original image were read; no /w/ API endpoint was used."
+      },
+      "realPhotoEvidence": {
+        "status": "file-page-and-exif-confirmed-photograph",
+        "note": "File description calls it a photograph of a BOSS Dr. Beat DB-90; EXIF records Canon EOS Digital Rebel, exposure 1/6 sec, f/10, ISO 400, 50 mm."
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/commons-directed/evidence-images/commons-boss-db-90.jpg",
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "commons-boss-tu-80",
+      "category": "metronomes",
+      "brand": "BOSS",
+      "productName": "TU-80 Tuner & Metronome",
+      "modelOrSku": "TU-80",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg#Licensing",
+      "exactLicenseQuote": "I, the copyright holder of this work, release this work into the public domain. This applies worldwide.",
+      "author": "Tired time",
+      "photoEvidence": "Own-work file page identifies the pictured BOSS TU-80 Tuner & Metronome and supplies a full-resolution JPEG photograph.",
+      "procurementUrl": "https://www.boss.info/us/products/tu-80/",
+      "procurementEvidence": {
+        "officialProductUrl": "https://www.boss.info/us/products/tu-80/",
+        "httpStatus": 200,
+        "modelPresent": true,
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "evidence": "Official BOSS TU-80 page remains online, but current purchase availability is not established."
+      },
+      "forceReject": "current-procurement-not-established",
+      "supplier": "Wikimedia Commons exact-SKU file + current brand procurement page",
+      "capturedAt": "2026-07-18T19:44:12.089Z",
+      "imageEvidence": {
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Tuner%26Metronome.jpg",
+        "filePageUrl": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "width": 2940,
+        "height": 1884,
+        "longestEdge": 2940,
+        "format": "jpeg",
+        "bytes": 735239,
+        "sha256": "9326230d040faadc90d1e5cbb801ef56ae32979604513b9b99cdec3bd5ebf6da"
+      },
+      "rightsEvidence": {
+        "url": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg#Licensing",
+        "exactQuote": "I, the copyright holder of this work, release this work into the public domain. This applies worldwide.",
+        "author": "Tired time",
+        "capturedAt": "2026-07-18T19:44:12.089Z"
+      },
+      "robotsEvidence": {
+        "url": "https://commons.wikimedia.org/robots.txt",
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "httpStatus": 200,
+        "fileHtmlAllowed": true,
+        "exactPathUsed": "/wiki/File:Tuner%26Metronome.jpg",
+        "note": "Only public /wiki/File HTML and the page-linked original image were read; no /w/ API endpoint was used."
+      },
+      "realPhotoEvidence": {
+        "status": "file-page-and-exif-confirmed-photograph",
+        "note": "Own-work file page identifies the pictured BOSS TU-80 Tuner & Metronome and supplies a full-resolution JPEG photograph."
+      },
+      "localEvidenceImage": "data/raw/product-catalog/official-audit/commons-directed/evidence-images/commons-boss-tu-80.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "current-procurement-not-established"
+      ]
+    }
+  ]
+}

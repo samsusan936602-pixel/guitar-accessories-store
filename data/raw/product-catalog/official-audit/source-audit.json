@@ -1,0 +1,664 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-18T19:34:53.489Z",
+  "sources": [
+    {
+      "id": "jade-mc-australia",
+      "supplier": "Jade MC Australia",
+      "categories": [
+        "guitar-strings",
+        "picks",
+        "capos",
+        "metronomes",
+        "cases-storage"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "This page will be a great resource for retailers of Jade MC Australia's products. We want to make it easy for you to sell our products online. Each item below has: High quality images (right click on the image and select 'save image as') ... current RRP & SKU.",
+      "status": "candidate-license",
+      "rationale": "Public retailer media page expressly supplies high-quality images and catalog data to help retailers sell products online.",
+      "robotsUrl": "https://www.jademcaustralia.com.au/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.jademcaustralia.com.au/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "4de1e758cd566e004824f41a6261adcc7a514b0be48e68c36e346759aaa81723",
+        "productPathAllowed": true,
+        "note": "Public product/page HTML is not disallowed; transactional and internal paths remain out of scope.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "g7th",
+      "supplier": "G7th",
+      "categories": [
+        "capos",
+        "cases-storage"
+      ],
+      "rightsUrl": "https://www.g7th.com/introduction",
+      "rightsQuote": "Most of these have clipping paths to make the transfer to your own catalogues and websites simple.",
+      "status": "candidate-license",
+      "rationale": "Public dealer knowledge base expressly describes transferring downloadable product images into catalogues and websites.",
+      "robotsUrl": "https://www.g7th.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.g7th.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "9f9e5ef00d2356f1b0dfd435e284423f0058373b26eedd8942354d8324de1175",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "roland-boss",
+      "supplier": "Roland / BOSS",
+      "categories": [
+        "metronomes"
+      ],
+      "rightsUrl": "https://www.roland.com/jp/company/press_releases/lisence_agreement/lisence_agreement/",
+      "rightsQuote": "当社製品を紹介する目的で、ウェブサイト、SNS、出版物等に掲載することができます。",
+      "status": "candidate-license",
+      "rationale": "Japanese press-image agreement allows supplied images to be published for the purpose of introducing Roland products; individual download assets still require audit.",
+      "robotsUrl": "https://www.roland.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.roland.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "5604d62551baefabcbf0aa9be5a81b66968c39de85b3f7d086d38caafe17b688",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "daddario",
+      "supplier": "D'Addario",
+      "categories": [
+        "guitar-strings",
+        "picks",
+        "capos"
+      ],
+      "rightsUrl": "https://www.daddario.com/en-eu/policies/terms-of-service",
+      "rightsQuote": "You may not use any Company Content for any commercial purpose that has not been approved by Company.",
+      "status": "rejected-rights",
+      "rationale": "Public terms do not grant anonymous commercial reuse.",
+      "robotsUrl": "https://www.daddario.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.daddario.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "4f6f8b7f2db448aba722f0308c011dd4c2ad0382e91491060f6e22851dadc641",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "dr-strings",
+      "supplier": "DR Strings",
+      "categories": [
+        "guitar-strings"
+      ],
+      "rightsUrl": "https://www.drstrings.com/terms-of-use",
+      "rightsQuote": "The Site and the Content are provided solely for personal, noncommercial use.",
+      "status": "rejected-rights",
+      "rationale": "Personal/noncommercial limitation conflicts with catalog use.",
+      "robotsUrl": "https://www.drstrings.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.drstrings.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "a4cc9e62a43383a10df7e85d7561c153a0485e3301a41b1d2f89c70b825f215c",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "elixir",
+      "supplier": "Elixir Strings",
+      "categories": [
+        "guitar-strings"
+      ],
+      "rightsUrl": "https://elixirstrings.com/terms-of-use",
+      "rightsQuote": "Any photo usage should be approved by Elixir Brand Team.",
+      "status": "needs-auth",
+      "rationale": "Photo use requires brand-team approval.",
+      "robotsUrl": "https://elixirstrings.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://elixirstrings.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "162dcc051c8841e904d34b1166221526547a02a5fb2719217b18a4fc34df9bdf",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "jim-dunlop",
+      "supplier": "Jim Dunlop",
+      "categories": [
+        "guitar-strings",
+        "picks",
+        "capos"
+      ],
+      "rightsUrl": "https://www.jimdunlop.com/legal/",
+      "rightsQuote": "The content of this site is provided for personal and noncommercial use only.",
+      "status": "rejected-rights",
+      "rationale": "Personal/noncommercial limitation conflicts with catalog use.",
+      "robotsUrl": "https://www.jimdunlop.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.jimdunlop.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "d031f71ccc1a5833502b5fed41f76a7392c76c7ffafe8d58884dd93c275311d7",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "martin",
+      "supplier": "C. F. Martin",
+      "categories": [
+        "guitar-strings",
+        "picks",
+        "capos",
+        "cases-storage"
+      ],
+      "rightsUrl": "https://www.martinguitar.com/customer-service-2/website-policies.html",
+      "rightsQuote": "No material from this website may be copied, reproduced, republished, uploaded, posted, transmitted, or distributed in any way without our express written permission.",
+      "status": "rejected-rights",
+      "rationale": "Express written permission is required.",
+      "robotsUrl": "https://www.martinguitar.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.martinguitar.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "a8ab793f52f6bfb84f237f3a744c94e627ec3d714c874e7d47d0892eb4a2719a",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "ritter",
+      "supplier": "Ritter",
+      "categories": [
+        "cases-storage"
+      ],
+      "rightsUrl": "https://www.ritter-bags.com/privacy-policy/",
+      "rightsQuote": "The content and works created by the site operators on these pages are subject to copyright.",
+      "status": "rejected-rights",
+      "rationale": "No anonymous commercial image-use grant was found.",
+      "robotsUrl": "https://www.ritter-bags.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.ritter-bags.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "36a55b168305e7699f661773e5d06b2660bef5f4fe4107619bb8fada99810c97",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "gator",
+      "supplier": "Gator Cases",
+      "categories": [
+        "cases-storage"
+      ],
+      "rightsUrl": "https://shop.gatorco.com/terms-conditions/",
+      "rightsQuote": "Materials on this website may not be copied, reproduced, modified, published, uploaded, posted, transmitted, or distributed without prior written permission.",
+      "status": "needs-auth",
+      "rationale": "A public download page exists, but the terms retain a prior-written-permission requirement.",
+      "robotsUrl": "https://gatorco.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://gatorco.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "cdaa4499e713ce87c8808d9f9a32f2821530a533e06b9573d4a5b5380972c3e5",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "korg",
+      "supplier": "Korg",
+      "categories": [
+        "metronomes"
+      ],
+      "rightsUrl": "https://static.korgusa.com/terms-of-use.html",
+      "rightsQuote": "Korg grants you permission to view this website and to print individual pages from this website for your own personal, noncommercial use.",
+      "status": "rejected-rights",
+      "rationale": "Personal/noncommercial limitation conflicts with catalog use.",
+      "robotsUrl": "https://www.korg.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.korg.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 404,
+        "sha256": "ee1fea5e180c36dc6edb700635d3f1ebe33cd1a049b547a88856d52fd3c8767d",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "adam-hall-gravity",
+      "supplier": "Adam Hall / Gravity",
+      "categories": [
+        "cases-storage"
+      ],
+      "rightsUrl": "https://cdn-shop.adamhall.com/media/pdf/Nutzungsrechtserkla-rung_DE.pdf",
+      "rightsQuote": "The supplied data may be used for internal production and advertising purposes.",
+      "status": "needs-auth",
+      "rationale": "The usage declaration is a counterparty form requiring execution; it is not an anonymous public grant.",
+      "robotsUrl": "https://www.adamhall.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.adamhall.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "25fda78634c533446c55759ce5fd418cee1def9ef8ee80d18d2a3ee0c36129a5",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "seiko",
+      "supplier": "Seiko Instruments",
+      "categories": [
+        "metronomes"
+      ],
+      "rightsUrl": "https://music.sii.co.jp/en/",
+      "rightsQuote": null,
+      "status": "rejected-no-grant",
+      "rationale": "Official product pages were found, but no explicit commercial product-image reuse grant was found.",
+      "robotsUrl": "https://music.sii.co.jp/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://music.sii.co.jp/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "39852408528df1f05e64ab05488dbfa3b1b53bc3c15ce2b74bb65ed7d784eb69",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "ernie-ball",
+      "supplier": "Ernie Ball",
+      "categories": [
+        "guitar-strings",
+        "picks",
+        "capos"
+      ],
+      "rightsUrl": "https://www.ernieball.com/terms",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "No anonymous public commercial product-image grant was found.",
+      "robotsUrl": "https://www.ernieball.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.ernieball.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "bc77637e1b31e102bd195e5e7a358f41ea9760c127937fe3da171b1514741bbc",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "rombo",
+      "supplier": "Rombo Picks",
+      "categories": [
+        "picks"
+      ],
+      "rightsUrl": "https://rombopicks.com/pages/about-us",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "Public product photography is visible, but no explicit commercial syndication grant was found.",
+      "robotsUrl": "https://rombopicks.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://rombopicks.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "b7d02f50eb43ccbd138d4b075f6a052ffdca3e55dc740515f052543ed2ccd84b",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "gravity-picks",
+      "supplier": "Gravity Picks",
+      "categories": [
+        "picks"
+      ],
+      "rightsUrl": "https://www.gravitypicks.com/",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "Public product photography is visible, but no explicit commercial syndication grant was found.",
+      "robotsUrl": "https://www.gravitypicks.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.gravitypicks.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "247769a50853677219098a0fe662e636182449c97505f6f2772027af3aff0f02",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "shubb",
+      "supplier": "Shubb",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://shubb.com/",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "Official products are public, but no explicit commercial product-image reuse grant was found.",
+      "robotsUrl": "https://shubb.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://shubb.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "1dce0f3ce3cd13a9b1910e81265ad420f4cc84e547ca4e1bf923e5fdc2a0d3ef",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "kyser",
+      "supplier": "Kyser",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://kysermusical.com/",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "Official products are public, but no explicit commercial product-image reuse grant was found.",
+      "robotsUrl": "https://kysermusical.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://kysermusical.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "98775486df06bf0477b365b3ea4120b8c2932791663129b6a174d9fb731fabc0",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "fender",
+      "supplier": "Fender",
+      "categories": [
+        "guitar-strings",
+        "picks",
+        "capos",
+        "cases-storage"
+      ],
+      "rightsUrl": "https://www.fender.com/en-US/terms-of-use.html",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "Dealer/supplier provisions depend on a separate agreement and do not establish anonymous reuse rights.",
+      "robotsUrl": "https://www.fender.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.fender.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "e5c2cb73f0b8e7e8ee14899f1f07d60353404fa70ec7cee625f2eafb5eceacd5",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "kidsviolins",
+      "supplier": "KidsViolins",
+      "categories": [
+        "metronomes",
+        "cases-storage"
+      ],
+      "rightsUrl": "https://www.kidsviolins.com/dealer/",
+      "rightsQuote": "A valid Tax ID is required to participate in our dealer program.",
+      "status": "needs-auth",
+      "rationale": "Dealer resources are conditional on qualification and participation.",
+      "robotsUrl": "https://www.kidsviolins.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.kidsviolins.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "ef833b7836d1f80d394c7fb49ecd563810d10211ba69801677b7f1caf13023f7",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "on-stage",
+      "supplier": "On-Stage",
+      "categories": [
+        "capos",
+        "metronomes",
+        "cases-storage"
+      ],
+      "rightsUrl": "https://on-stage.com/",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "No explicit anonymous commercial product-image reuse grant was found.",
+      "robotsUrl": "https://on-stage.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://on-stage.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "144af9f42107a9cb658994af4038b2c5558f16fb067d0ec912f7a5c81d8c759c",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "tkl",
+      "supplier": "TKL",
+      "categories": [
+        "cases-storage"
+      ],
+      "rightsUrl": "https://www.tkl.com/",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "No explicit anonymous commercial product-image reuse grant was found.",
+      "robotsUrl": "https://www.tkl.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.tkl.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "fdf9f73d1a95418cc0c279deea6cd4866190480706942710e50a97d4328f27f1",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "levys",
+      "supplier": "Levy's Leathers",
+      "categories": [
+        "cases-storage"
+      ],
+      "rightsUrl": "https://levysleathers.com/",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "No explicit anonymous commercial product-image reuse grant was found.",
+      "robotsUrl": "https://levysleathers.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://levysleathers.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "879a1cd9a66e3f1dc6e14e3f0cc45c65a320f94e3af46bf6d19e87e7d4d75567",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "mono",
+      "supplier": "MONO",
+      "categories": [
+        "cases-storage"
+      ],
+      "rightsUrl": "https://monocreators.com/pages/terms-conditions",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "No explicit anonymous commercial product-image reuse grant was found.",
+      "robotsUrl": "https://monocreators.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://monocreators.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "22ab113f52e46b91bf8d4e3510eee13c2258c0d6d334b4dfd377126cb518fbb4",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "hercules",
+      "supplier": "Hercules Stands",
+      "categories": [
+        "cases-storage"
+      ],
+      "rightsUrl": "https://herculesstands.com/",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "No explicit anonymous commercial product-image reuse grant was found.",
+      "robotsUrl": "https://herculesstands.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://herculesstands.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "8d33c8a469efc7ab7b4504013f0c88479992e677c9201ec8d7007d7c25c42620",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "grover-allman",
+      "supplier": "Grover Allman",
+      "categories": [
+        "picks"
+      ],
+      "rightsUrl": "https://www.groverallman.com.au/",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "No explicit anonymous commercial product-image reuse grant was found.",
+      "robotsUrl": "https://www.groverallman.com.au/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.groverallman.com.au/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "16514492de73efef751cdb046af827ed4e75bcbdd8568110b4e0372de03c1ca3",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "clayton",
+      "supplier": "Steve Clayton",
+      "categories": [
+        "picks"
+      ],
+      "rightsUrl": "https://steveclayton.com/",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "No explicit anonymous commercial product-image reuse grant was found.",
+      "robotsUrl": "https://steveclayton.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://steveclayton.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 200,
+        "sha256": "11a49f760184ebfb6ed3bebcbf7b650e6807f14b22cc29f6e2b6bbfb7d36c84b",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "wittner",
+      "supplier": "Wittner",
+      "categories": [
+        "metronomes"
+      ],
+      "rightsUrl": "https://wittner-gmbh.de/",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "No explicit anonymous commercial product-image reuse grant was found.",
+      "robotsUrl": "https://wittner-gmbh.de/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://wittner-gmbh.de/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 404,
+        "sha256": "e3a1783fe697f2b13807e497d9f91dcf017c479031d9b49bbc47a5ae546974a6",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    },
+    {
+      "id": "tama",
+      "supplier": "TAMA",
+      "categories": [
+        "metronomes"
+      ],
+      "rightsUrl": "https://www.tama.com/",
+      "rightsQuote": null,
+      "status": "needs-auth",
+      "rationale": "No explicit anonymous commercial product-image reuse grant was found.",
+      "robotsUrl": "https://www.tama.com/robots.txt",
+      "auditedAt": "2026-07-18T19:34:53.489Z",
+      "robots": {
+        "url": "https://www.tama.com/robots.txt",
+        "fetchedAt": "2026-07-18T19:34:53.489Z",
+        "httpStatus": 404,
+        "sha256": "38c792cd0568a66ab9fc2ad7225155b20935000853726b08629a4c7c1cc5a7b7",
+        "productPathAllowed": null,
+        "note": "Recorded for source screening only; no product crawl was performed for this source.",
+        "fetchError": null
+      }
+    }
+  ]
+}

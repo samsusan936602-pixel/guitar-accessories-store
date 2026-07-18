@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-18T19:54:23.605Z",
+  "status": "BLOCKED",
+  "policy": {
+    "minimumAcceptedTotal": 101,
+    "minimumAcceptedPerCategory": 20,
+    "minimumSourceLongestEdge": 1600,
+    "official1200To1599": "concern-not-accepted",
+    "realPhotoOnly": true,
+    "prohibited": "AI, render, illustration, placeholder, watermark removal, and one-image-multiple-products",
+    "transformLimit": "mechanical orientation, resize, pad, and format conversion only"
+  },
+  "acquisition": {
+    "officialSourcesAudited": 29,
+    "jadeOfficialProductsInSitemap": 186,
+    "candidatesAudited": 173,
+    "accepted": 126,
+    "rejected": 47,
+    "categorySummary": {
+      "guitar-strings": {
+        "auditedCandidates": 23,
+        "sourceLongestEdgeAtLeast1600": 10,
+        "accepted": 10,
+        "rejected": 13,
+        "distinctAuditedSources": 8,
+        "acceptedShortfallFrom20": 10
+      },
+      "picks": {
+        "auditedCandidates": 17,
+        "sourceLongestEdgeAtLeast1600": 16,
+        "accepted": 16,
+        "rejected": 1,
+        "distinctAuditedSources": 10,
+        "acceptedShortfallFrom20": 4
+      },
+      "capos": {
+        "auditedCandidates": 30,
+        "sourceLongestEdgeAtLeast1600": 20,
+        "accepted": 20,
+        "rejected": 10,
+        "distinctAuditedSources": 10,
+        "acceptedShortfallFrom20": 0
+      },
+      "metronomes": {
+        "auditedCandidates": 13,
+        "sourceLongestEdgeAtLeast1600": 6,
+        "accepted": 5,
+        "rejected": 8,
+        "distinctAuditedSources": 8,
+        "acceptedShortfallFrom20": 15
+      },
+      "cases-storage": {
+        "auditedCandidates": 90,
+        "sourceLongestEdgeAtLeast1600": 79,
+        "accepted": 75,
+        "rejected": 15,
+        "distinctAuditedSources": 13,
+        "acceptedShortfallFrom20": 0
+      }
+    }
+  },
+  "blocker": "The total may meet 101, but one or more required categories have fewer than 20 strictly qualified official real-photo candidates. products.json and the import path remain untouched.",
+  "contactSheets": {
+    "guitar-strings": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg",
+    "picks": "data/raw/product-catalog/official-audit/review/picks-contact-sheet.jpg",
+    "capos": "data/raw/product-catalog/official-audit/review/capos-contact-sheet.jpg",
+    "metronomes": "data/raw/product-catalog/official-audit/review/metronomes-contact-sheet.jpg",
+    "cases-storage": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
+  },
+  "catalogReady": false,
+  "unlockCondition": "Obtain a new supplier, affiliate, dealer, or press feed whose agreement explicitly grants commercial catalog-image reuse and which supplies enough exact-SKU real photographs at >=1600 px to close every category gap; alternatively obtain written authorization for an already-audited needs-auth source."
+}
