@@ -10,7 +10,8 @@
       "url": "https://data.icecat.biz/export/freexml/refs/CategoriesList.xml.gz",
       "httpStatus": 200,
       "compressedBytes": 31026969,
-      "storage": "OS temporary directory only"
+      "storage": "OS temporary directory only",
+      "sha256": "67868630E3A9638814673AECD10376798EAD19C7EA222FE219F0D5D47502DE0B"
     },
     "filesIndex": {
       "url": "https://data.icecat.biz/export/freexml/EN/files.index.xml.gz",
@@ -18,12 +19,22 @@
       "compressedBytes": 272982009,
       "generated": "20260717062001",
       "recordsScanned": 7428003,
-      "storage": "OS temporary directory only"
+      "storage": "OS temporary directory only",
+      "sha256": "C7DCD519C0D3E259650D23D73503471E62DD04965460ABFA5870FC83B72435D1"
     },
     "reuseBasis": {
-      "type": "Open Icecat authenticated product feed subject to the applicable Open Content License and fair-use policy",
-      "requestDocumentation": "https://iceclog.com/manual-for-icecat-json-product-requests/",
-      "fairUsePolicy": "https://iceclog.com/open-icecat-fair-use-policy/"
+      "licenseName": "Open Content License",
+      "licenseUrl": "https://iceclog.com/open-content-license/",
+      "version": "1.4",
+      "versionDate": "2026-02-11",
+      "fairUsePolicyUrl": "https://iceclog.com/open-icecat-fair-use-policy/",
+      "asIsDisclaimerUrl": "https://icecat.biz/en/menu/disclaimer",
+      "displayRequirements": [
+        "Publish a conspicuous copyright notice and disclaimer of warranty on each exact copy.",
+        "Keep intact all license and no-warranty notices and provide recipients a copy of the license.",
+        "For modified content, publish prominent notices describing the exact changes and their dates.",
+        "Explicitly display the Open Icecat AS IS disclaimer and use the most recent Open Icecat content."
+      ]
     }
   },
   "admissionRules": {
@@ -119,12 +130,12 @@
     ]
   },
   "accepted": {
-    "guitar-strings": 1,
+    "guitar-strings": 0,
     "picks": 0,
     "capos": 0,
     "metronomes": 0,
-    "cases-storage": 15,
-    "total": 16
+    "cases-storage": 0,
+    "total": 0
   },
   "shortfalls": {
     "screeningPoolAgainst26Each": {
@@ -136,13 +147,13 @@
     },
     "screeningPoolAgainst130Total": 90,
     "acceptedAgainstRequiredQuotas": {
-      "guitar-strings": 20,
+      "guitar-strings": 21,
       "picks": 20,
       "capos": 20,
       "metronomes": 20,
-      "cases-storage": 5
+      "cases-storage": 20
     },
-    "acceptedAgainst101Total": 85
+    "acceptedAgainst101Total": 101
   },
   "pricingAndInventoryValidation": {
     "priceRangesMinorUsd": {
@@ -191,5 +202,264 @@
     ],
     "candidateRecordsValidated": 16
   },
-  "blockingConclusion": "The revised local pricing, Standard sale-option, and purchase-plan rules admit 16 genuine, image-qualified Open Icecat products. The full 7,428,003-record index contains no defensible image-qualified picks, capos, or metronomes and only one guitar-string set. The 130-record screening minimum, 26-per-category minimum, and final 101-product quotas remain unmet; no duplicate or generic-image records were added."
+  "blockingConclusion": "Sixteen records pass the identity, exact-image, and >=800-pixel gates, but all 16 fail the reuse-right gate. Open Content License v1.4 section 10 is incompatible with this generative-AI-assisted downstream commercial catalog unless Icecat supplies written authorization or an applicable commercial license. Therefore licensingRejected is 16, accepted is 0, candidates.json is empty, and the final shortfall is 101.",
+  "scanEvidence": {
+    "artifacts": [
+      {
+        "name": "CategoriesList.xml.gz",
+        "compressedBytes": 31026969,
+        "sha256": "67868630E3A9638814673AECD10376798EAD19C7EA222FE219F0D5D47502DE0B"
+      },
+      {
+        "name": "files.index.xml.gz",
+        "compressedBytes": 272982009,
+        "generated": "20260717062001",
+        "sha256": "C7DCD519C0D3E259650D23D73503471E62DD04965460ABFA5870FC83B72435D1"
+      }
+    ],
+    "hashCommand": "Get-FileHash <OS-temp-file> -Algorithm SHA256",
+    "scanPseudocode": [
+      "Stream-parse the English category reference and map category ID to exact English name.",
+      "Stream-parse all 7,428,003 index file elements once.",
+      "Match conservative category/title/model terms for the five site categories; require max(HighPicWidth, HighPicHeight) >= 800.",
+      "Fetch each surviving authenticated product XML and verify product identity, supplier/brand, model, category/description, and exact HighPic.",
+      "Deduplicate by Icecat product ID; reject ambiguous or non-guitar identities."
+    ],
+    "credentialsInEvidence": false
+  },
+  "identityAndImageQualified": [
+    {
+      "icecatProductId": "81683688",
+      "sourceTitle": "Yamaha CN 10 Classical 10 pc(s) Nylon Guitar",
+      "categorySlug": "guitar-strings",
+      "icecatCategory": {
+        "id": 2742,
+        "name": "Musical Instrument Strings"
+      },
+      "image": {
+        "width": 900,
+        "height": 878,
+        "originalUrl": "https://images.icecat.biz/img/gallery/81683688_6913685627.jpg"
+      }
+    },
+    {
+      "icecatProductId": "22222717",
+      "sourceTitle": "Hercules GS455B guitar holder",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 487,
+        "height": 900,
+        "originalUrl": "https://images.icecat.biz/img/norm/high/22222717-8163.jpg"
+      }
+    },
+    {
+      "icecatProductId": "22222822",
+      "sourceTitle": "Hercules GSP38WB guitar holder",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 1258,
+        "height": 755,
+        "originalUrl": "https://images.icecat.biz/img/gallery/a943cfe920c36c7f8b65695c7ba89f93.jpg"
+      }
+    },
+    {
+      "icecatProductId": "22242610",
+      "sourceTitle": "Hercules GS402BB guitar holder",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 905,
+        "height": 916,
+        "originalUrl": "https://images.icecat.biz/img/norm/high/22242610-808.jpg"
+      }
+    },
+    {
+      "icecatProductId": "22244874",
+      "sourceTitle": "Hercules GSP39WBN guitar holder",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 1228,
+        "height": 584,
+        "originalUrl": "https://images.icecat.biz/img/gallery/22244874_1887885252.jpg"
+      }
+    },
+    {
+      "icecatProductId": "65811060",
+      "sourceTitle": "Hercules HA206 guitar holder Floor Black",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 999,
+        "height": 1000,
+        "originalUrl": "https://images.icecat.biz/img/gallery/476b11c94fb1e358507e9df1ced728d2a8317bd5.jpg"
+      }
+    },
+    {
+      "icecatProductId": "107001006",
+      "sourceTitle": "Hercules GSP40SBPLUS guitar holder Wall Black",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 1000,
+        "height": 418,
+        "originalUrl": "https://images.icecat.biz/img/gallery/5b38a6eaf8ba059cdec46f2db598dc86ea43e5ee.jpg"
+      }
+    },
+    {
+      "icecatProductId": "107016453",
+      "sourceTitle": "Hercules GSP50HBPLUS guitar holder Wall Black",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 1000,
+        "height": 365,
+        "originalUrl": "https://images.icecat.biz/img/gallery/14602a0b7d38faf60425d2ce0751823d442abe98.jpg"
+      }
+    },
+    {
+      "icecatProductId": "107019911",
+      "sourceTitle": "Hercules HA700 guitar holder Pole Black",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 3364,
+        "height": 2035,
+        "originalUrl": "https://images.icecat.biz/img/gallery/f030a89b0ba68fdbb59382bf84ac350508ffce21.jpg"
+      }
+    },
+    {
+      "icecatProductId": "110558982",
+      "sourceTitle": "Hercules GSP40HB PLUS guitar holder Wall Black",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 1000,
+        "height": 477,
+        "originalUrl": "https://images.icecat.biz/img/gallery/7a34686f5a760d698cb3c76c03a067432bae24f3.jpg"
+      }
+    },
+    {
+      "icecatProductId": "110559537",
+      "sourceTitle": "Hercules GSP40B PLUS guitar holder Wall Black",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 1000,
+        "height": 326,
+        "originalUrl": "https://images.icecat.biz/img/gallery/552078a6a67735c041a8c9ed35a5a765979def51.jpg"
+      }
+    },
+    {
+      "icecatProductId": "110584798",
+      "sourceTitle": "Hercules GSP38WBKPLUS guitar holder Wall Black",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 1000,
+        "height": 745,
+        "originalUrl": "https://images.icecat.biz/img/gallery/9c6ea57090594fb34955bf06d652fd1f21449fb8.jpg"
+      }
+    },
+    {
+      "icecatProductId": "110584800",
+      "sourceTitle": "Hercules GSP39WBPLUS guitar holder Wall Black",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 231,
+        "height": 1000,
+        "originalUrl": "https://images.icecat.biz/img/gallery/461318c6f44222a570f09dddd3fc8844d562f944.jpg"
+      }
+    },
+    {
+      "icecatProductId": "110584801",
+      "sourceTitle": "Hercules GSP40WBPLUS guitar holder Wall Black",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 1000,
+        "height": 321,
+        "originalUrl": "https://images.icecat.biz/img/gallery/ba06dd7ed7fe276362479a85e6e903ab71340009.jpg"
+      }
+    },
+    {
+      "icecatProductId": "110584805",
+      "sourceTitle": "Hercules GSP38WBPLUS guitar holder Wall Black",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 1000,
+        "height": 874,
+        "originalUrl": "https://images.icecat.biz/img/gallery/0631fc62d3c695913ca57bc299c4770be8b1cf15.jpg"
+      }
+    },
+    {
+      "icecatProductId": "110584820",
+      "sourceTitle": "Hercules GSP39SBPLUS guitar holder Wall Black",
+      "categorySlug": "cases-storage",
+      "icecatCategory": {
+        "id": 7954,
+        "name": "Guitar Holders"
+      },
+      "image": {
+        "width": 1000,
+        "height": 739,
+        "originalUrl": "https://images.icecat.biz/img/gallery/39069f1e7704a90ce8f82cac78487566693ca2ff.jpg"
+      }
+    }
+  ],
+  "licenseDecision": {
+    "gate": "commercial-compatible image and content reuse in this generative-AI-assisted project",
+    "result": "rejected",
+    "licensingRejected": 16,
+    "section10": "Open Content License v1.4 section 10 makes copying, redistribution, or modification conditional on OIC not being used for machine-learning training, algorithmic model generation, or automated synthetic content creation, and states that downstream commercial use inside a generative AI framework voids the license.",
+    "projectContext": "A generative-AI agent processed the Open Icecat index and product data for a downstream commercial catalog.",
+    "writtenOrCommercialAuthorizationPresent": false,
+    "requiredResolution": "Obtain written authorization or an applicable commercial Icecat license before any of these records may pass the reuse gate."
+  }
 }
