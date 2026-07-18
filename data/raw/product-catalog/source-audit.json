@@ -1,465 +1,254 @@
 {
-  "auditedAt": "2026-07-18T13:26:52+08:00",
+  "auditedAt": "2026-07-18T16:00:00+08:00",
   "status": "BLOCKED",
-  "source": {
-    "name": "Open Icecat",
-    "domain": "data.icecat.biz",
-    "access": "authenticated",
-    "credentialsPersisted": false,
-    "categoriesList": {
-      "url": "https://data.icecat.biz/export/freexml/refs/CategoriesList.xml.gz",
-      "httpStatus": 200,
-      "compressedBytes": 31026969,
-      "storage": "OS temporary directory only",
-      "sha256": "67868630E3A9638814673AECD10376798EAD19C7EA222FE219F0D5D47502DE0B"
-    },
-    "filesIndex": {
-      "url": "https://data.icecat.biz/export/freexml/EN/files.index.xml.gz",
-      "httpStatus": 200,
-      "compressedBytes": 272982009,
-      "generated": "20260717062001",
-      "recordsScanned": 7428003,
-      "storage": "OS temporary directory only",
-      "sha256": "C7DCD519C0D3E259650D23D73503471E62DD04965460ABFA5870FC83B72435D1"
-    },
-    "reuseBasis": {
-      "licenseName": "Open Content License",
-      "licenseUrl": "https://iceclog.com/open-content-license/",
-      "version": "1.4",
-      "versionDate": "2026-02-11",
-      "fairUsePolicyUrl": "https://iceclog.com/open-icecat-fair-use-policy/",
-      "asIsDisclaimerUrl": "https://icecat.biz/en/menu/disclaimer",
-      "displayRequirements": [
-        "Publish a conspicuous copyright notice and disclaimer of warranty on each exact copy.",
-        "Keep intact all license and no-warranty notices and provide recipients a copy of the license.",
-        "For modified content, publish prominent notices describing the exact changes and their dates.",
-        "Explicitly display the Open Icecat AS IS disclaimer and use the most recent Open Icecat content."
-      ]
-    }
-  },
+  "scope": "Alternative publicly reusable image sources and official affiliate feeds for five Common Chord accessory categories",
   "admissionRules": {
-    "required": [
-      "real product identity proven by authenticated Icecat title, model, category, or description",
-      "exact matching Icecat product image",
-      "Open Icecat reuse basis",
-      "HighPic with max(width, height) at least 800 pixels"
-    ],
+    "identity": "Exact real purchasable product title plus brand and model or product code",
+    "image": "Exact corresponding image with at least one dimension >=800px",
+    "rights": "Per-image terms must explicitly allow commercial reuse and must not prohibit this AI-assisted catalog preparation",
     "localMerchandising": {
-      "price": "estimatedPriceMinor in USD using pricingBasis local-procurement-estimate",
-      "variant": "Standard sale option permitted using variantBasis local-standard-option",
-      "inventory": "plannedStock using inventoryBasis local-purchase-plan"
+      "pricingBasis": "local-procurement-estimate",
+      "variantBasis": "local-standard-option",
+      "inventoryBasis": "local-purchase-plan"
     },
-    "screeningMinimum": {
-      "total": 130,
-      "perCategory": 26
-    },
-    "requiredAcceptedTotal": 101,
     "requiredAcceptedCategoryQuotas": {
       "guitar-strings": 21,
       "picks": 20,
       "capos": 20,
       "metronomes": 20,
       "cases-storage": 20
-    }
+    },
+    "requiredAcceptedTotal": 101
   },
-  "fullIndexKeywordInspection": {
-    "method": "Conservative case-insensitive inspection of Model_Name, Prod_ID, and exact English category name across the complete index. Broader records required explicit guitar, bass guitar, acoustic guitar, electric guitar, classical guitar, plectrum, capo, metronome, or guitar storage terminology, followed by product XML verification.",
-    "rawMatches": {
-      "guitar-strings": 0,
-      "picks": 0,
-      "capos": 1,
-      "metronomes": 0,
-      "cases-storage": 35
-    },
-    "highImageAtLeast800": {
-      "guitar-strings": 0,
-      "picks": 0,
-      "capos": 0,
-      "metronomes": 0,
-      "cases-storage": 18
-    },
-    "notes": [
-      "The single capo keyword match was in Food Lids & Covers and was rejected as a false positive.",
-      "All 35 cases-storage keyword matches were in the exact Guitar Holders category.",
-      "The Yamaha CN 10 string set was recovered through the exact relevant Musical Instrument Strings category and authenticated XML because its index model name alone did not state guitar."
-    ]
-  },
-  "relevantCategoryInspection": {
-    "rawPossibleRecords": {
-      "guitar-strings": 4,
-      "picks": 0,
-      "capos": 0,
-      "metronomes": 0,
-      "cases-storage": 36,
-      "total": 40
-    },
-    "highImageAtLeast800": {
-      "guitar-strings": 1,
-      "picks": 0,
-      "capos": 0,
-      "metronomes": 0,
-      "cases-storage": 19,
-      "total": 20
-    },
-    "authenticatedProductXml": {
-      "requested": 20,
-      "http200": 20,
-      "identityAndExactImageVerified": 16
-    },
-    "identityRejections": [
-      {
-        "icecatProductId": "65985486",
-        "model": "HA100",
-        "reason": "XML description proves it is a brass-instrument mute holder, despite the index category/title."
-      },
-      {
-        "icecatProductId": "106514460",
-        "model": "USP10WB",
-        "reason": "XML description proves it is a folk-instrument hanger for ukuleles, mandolins, and banjos, not a guitar product."
-      },
-      {
-        "icecatProductId": "106515927",
-        "model": "USP20CB",
-        "reason": "XML description proves it is a ukulele clamp."
-      },
-      {
-        "icecatProductId": "114768316",
-        "model": "GSB001",
-        "reason": "XML proves a generic Hercules carrying bag but does not prove that it is a guitar case or bag."
-      }
-    ]
-  },
-  "accepted": {
-    "guitar-strings": 0,
-    "picks": 0,
-    "capos": 0,
-    "metronomes": 0,
-    "cases-storage": 0,
-    "total": 0
-  },
-  "shortfalls": {
-    "screeningPoolAgainst26Each": {
-      "guitar-strings": 22,
-      "picks": 26,
-      "capos": 26,
-      "metronomes": 26,
-      "cases-storage": 0
-    },
-    "screeningPoolAgainst130Total": 90,
-    "acceptedAgainstRequiredQuotas": {
-      "guitar-strings": 21,
-      "picks": 20,
-      "capos": 20,
-      "metronomes": 20,
-      "cases-storage": 20
-    },
-    "acceptedAgainst101Total": 101
-  },
-  "pricingAndInventoryValidation": {
-    "priceRangesMinorUsd": {
-      "guitar-strings": {
-        "min": 899,
-        "max": 3999
-      },
-      "picks": {
-        "min": 499,
-        "max": 1999
-      },
-      "capos": {
-        "min": 1299,
-        "max": 6999
-      },
-      "metronomes": {
-        "min": 1999,
-        "max": 14999
-      },
-      "cases-storage": {
-        "min": 1999,
-        "max": 24999
-      }
-    },
-    "inventoryBands": [
-      {
-        "maximumPriceMinor": 1999,
-        "minimumStock": 40,
-        "maximumStock": 100
-      },
-      {
-        "maximumPriceMinor": 4999,
-        "minimumStock": 25,
-        "maximumStock": 60
-      },
-      {
-        "maximumPriceMinor": 9999,
-        "minimumStock": 15,
-        "maximumStock": 40
-      },
-      {
-        "minimumPriceMinor": 10000,
-        "minimumStock": 10,
-        "maximumStock": 25
-      }
-    ],
-    "candidateRecordsValidated": 16
-  },
-  "blockingConclusion": "Sixteen records pass the identity, exact-image, and >=800-pixel gates, but all 16 fail the reuse-right gate. Open Content License v1.4 section 10 is incompatible with this generative-AI-assisted downstream commercial catalog unless Icecat supplies written authorization or an applicable commercial license. Therefore licensingRejected is 16, accepted is 0, candidates.json is empty, and the final shortfall is 101.",
-  "scanEvidence": {
-    "artifacts": [
-      {
-        "name": "CategoriesList.xml.gz",
-        "compressedBytes": 31026969,
-        "sha256": "67868630E3A9638814673AECD10376798EAD19C7EA222FE219F0D5D47502DE0B"
-      },
-      {
-        "name": "files.index.xml.gz",
-        "compressedBytes": 272982009,
-        "generated": "20260717062001",
-        "sha256": "C7DCD519C0D3E259650D23D73503471E62DD04965460ABFA5870FC83B72435D1"
-      }
-    ],
-    "hashCommand": "Get-FileHash <OS-temp-file> -Algorithm SHA256",
-    "scanPseudocode": [
-      "Stream-parse the English category reference and map category ID to exact English name.",
-      "Stream-parse all 7,428,003 index file elements once.",
-      "Match conservative category/title/model terms for the five site categories; require max(HighPicWidth, HighPicHeight) >= 800.",
-      "Fetch each surviving authenticated product XML and verify product identity, supplier/brand, model, category/description, and exact HighPic.",
-      "Deduplicate by Icecat product ID; reject ambiguous or non-guitar identities."
-    ],
-    "credentialsInEvidence": false
-  },
-  "identityAndImageQualified": [
+  "sources": [
     {
-      "icecatProductId": "81683688",
-      "sourceTitle": "Yamaha CN 10 Classical 10 pc(s) Nylon Guitar",
-      "categorySlug": "guitar-strings",
-      "icecatCategory": {
-        "id": 2742,
-        "name": "Musical Instrument Strings"
+      "name": "Wikimedia Commons",
+      "domain": "commons.wikimedia.org",
+      "robotsUrl": "https://commons.wikimedia.org/robots.txt",
+      "robotsHttpStatus": 200,
+      "crawlPolicy": "Used only public /wiki/Category, /wiki/File and low-rate MediaWiki API requests; no search thumbnails or proxies",
+      "termsUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "licenseDecision": "Per-file CC0, public-domain, CC BY, and CC BY-SA files can permit commercial reuse; attribution and ShareAlike are retained where applicable",
+      "aiRestriction": "No source term found prohibiting AI-assisted metadata preparation; every file remains governed by its own description-page license",
+      "accountRequired": false,
+      "crawlStats": {
+        "categoryFilesInspected": {
+          "Guitar strings": 125,
+          "Guitar picks": 110,
+          "Plectrum": 24,
+          "Korg metronomes": 6,
+          "Capos": 200,
+          "Guitar cases": 332,
+          "Guitar stands": 36
+        },
+        "fileMetadataFinalReviewed": 27,
+        "accepted": 18
       },
-      "image": {
-        "width": 900,
-        "height": 878,
-        "originalUrl": "https://images.icecat.biz/img/gallery/81683688_6913685627.jpg"
-      }
+      "primaryRejections": ["generic or multi-product scene", "brand but no exact model", "antique or non-procurable item", "image below 800px", "modified/custom item", "official procurement identity not closed"]
     },
     {
-      "icecatProductId": "22222717",
-      "sourceTitle": "Hercules GS455B guitar holder",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 487,
-        "height": 900,
-        "originalUrl": "https://images.icecat.biz/img/norm/high/22222717-8163.jpg"
-      }
+      "name": "Open Music Academy",
+      "domain": "openmusic.academy",
+      "robotsUrl": "https://openmusic.academy/robots.txt",
+      "robotsHttpStatus": 200,
+      "termsUrl": "https://openmusic.academy/docs/k4jratKfdKgRpQRtUkuU5S/free-media",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseDecision": "Public CC0 educational media are commercially reusable",
+      "aiRestriction": "No specific AI reuse prohibition found in reviewed CC0 statement",
+      "accountRequired": false,
+      "crawlStats": {"pagesInspected": 2, "accepted": 0},
+      "primaryRejections": ["educational/generic media did not prove exact purchasable brand and model"]
     },
     {
-      "icecatProductId": "22222822",
-      "sourceTitle": "Hercules GSP38WB guitar holder",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 1258,
-        "height": 755,
-        "originalUrl": "https://images.icecat.biz/img/gallery/a943cfe920c36c7f8b65695c7ba89f93.jpg"
-      }
+      "name": "StockSnap",
+      "domain": "stocksnap.io",
+      "robotsUrl": "https://stocksnap.io/robots.txt",
+      "robotsHttpStatus": 200,
+      "termsUrl": "https://stocksnap.io/terms",
+      "licenseUrl": "https://stocksnap.io/license",
+      "licenseDecision": "Site states photos are CC0 and may be edited and used commercially; trademark, model, and property rights remain the reuser's responsibility",
+      "aiRestriction": "No reviewed term prohibited this AI-assisted catalog preparation",
+      "accountRequired": false,
+      "crawlStats": {"licensePagesInspected": 2, "accepted": 0},
+      "primaryRejections": ["stock imagery did not establish an exact product model and procurement identity"]
     },
     {
-      "icecatProductId": "22242610",
-      "sourceTitle": "Hercules GS402BB guitar holder",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 905,
-        "height": 916,
-        "originalUrl": "https://images.icecat.biz/img/norm/high/22242610-808.jpg"
-      }
+      "name": "ISO Republic",
+      "domain": "isorepublic.com",
+      "robotsUrl": "https://isorepublic.com/robots.txt",
+      "robotsHttpStatus": 200,
+      "termsUrl": "https://isorepublic.com/license/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseDecision": "License page states downloads are CC0, editable, and available for commercial use",
+      "aiRestriction": "No reviewed term prohibited this AI-assisted catalog preparation",
+      "accountRequired": false,
+      "crawlStats": {"licensePagesInspected": 1, "accepted": 0},
+      "primaryRejections": ["no exact model-level purchasable accessory evidence in reviewed material"]
     },
     {
-      "icecatProductId": "22244874",
-      "sourceTitle": "Hercules GSP39WBN guitar holder",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 1228,
-        "height": 584,
-        "originalUrl": "https://images.icecat.biz/img/gallery/22244874_1887885252.jpg"
-      }
+      "name": "Public Domain Pictures",
+      "domain": "publicdomainpictures.net",
+      "robotsUrl": "https://www.publicdomainpictures.net/robots.txt",
+      "robotsHttpStatus": 200,
+      "termsUrl": "https://www.publicdomainpictures.net/en/terms-of-service.php",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseDecision": "Terms say images are generally CC0 and usable commercially, but original high resolution can require Premium and releases remain the reuser's responsibility",
+      "aiRestriction": "No reviewed term prohibited catalog metadata preparation",
+      "accountRequired": "not for browsing; Premium may be required for original high resolution",
+      "crawlStats": {"termsPagesInspected": 1, "accepted": 0},
+      "primaryRejections": ["generally-CC0 wording requires per-image confirmation", "model identity not proven", "original resolution may be gated"]
     },
     {
-      "icecatProductId": "65811060",
-      "sourceTitle": "Hercules HA206 guitar holder Floor Black",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 999,
-        "height": 1000,
-        "originalUrl": "https://images.icecat.biz/img/gallery/476b11c94fb1e358507e9df1ced728d2a8317bd5.jpg"
-      }
+      "name": "Pixy",
+      "domain": "pixy.org",
+      "robotsUrl": "https://pixy.org/robots.txt",
+      "robotsHttpStatus": 200,
+      "termsUrl": "https://pixy.org/licence.php",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseDecision": "Terms state images are CC0 and may be adapted for commercial purposes",
+      "aiRestriction": "No reviewed term prohibited this AI-assisted catalog preparation",
+      "accountRequired": false,
+      "crawlStats": {"termsPagesInspected": 1, "accepted": 0},
+      "primaryRejections": ["no exact product model and procurement identity closed"]
     },
     {
-      "icecatProductId": "107001006",
-      "sourceTitle": "Hercules GSP40SBPLUS guitar holder Wall Black",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 1000,
-        "height": 418,
-        "originalUrl": "https://images.icecat.biz/img/gallery/5b38a6eaf8ba059cdec46f2db598dc86ea43e5ee.jpg"
-      }
+      "name": "Open Icecat",
+      "domain": "data.icecat.biz",
+      "robotsUrl": "https://data.icecat.biz/robots.txt",
+      "robotsHttpStatus": "previous authenticated audit retained",
+      "termsUrl": "https://iceclog.com/open-content-license/",
+      "licenseUrl": "https://iceclog.com/open-content-license/",
+      "licenseDecision": "Rejected for this project",
+      "aiRestriction": "Open Content License v1.4 section 10 makes downstream commercial use inside a generative-AI framework incompatible absent written or commercial authorization",
+      "accountRequired": true,
+      "crawlStats": {"recordsScannedPreviously": 7428003, "identityAndImageQualifiedPreviously": 16, "accepted": 0},
+      "primaryRejections": ["all 16 identity/image-qualified records failed the AI-assisted commercial reuse gate"],
+      "retainedConclusion": "Authenticated index and product XML access were verified; no Icecat record may enter candidates without separate written/commercial authorization."
     },
     {
-      "icecatProductId": "107016453",
-      "sourceTitle": "Hercules GSP50HBPLUS guitar holder Wall Black",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 1000,
-        "height": 365,
-        "originalUrl": "https://images.icecat.biz/img/gallery/14602a0b7d38faf60425d2ce0751823d442abe98.jpg"
-      }
+      "name": "Donner affiliate program",
+      "domain": "eu.donnermusic.com",
+      "network": "Impact",
+      "robotsUrl": "https://eu.donnermusic.com/robots.txt",
+      "robotsHttpStatus": 200,
+      "termsUrl": "https://eu.donnermusic.com/pages/affiliate-program",
+      "licenseDecision": "No anonymous product-feed reuse authorization",
+      "aiRestriction": "Must be evaluated under the approved partner contract",
+      "accountRequired": true,
+      "approvalRequired": true,
+      "crawlStats": {"publicProgramPagesInspected": 1, "feedRowsFetched": 0, "accepted": 0},
+      "primaryRejections": ["Impact registration and Donner approval required before feed/creative terms are available"]
     },
     {
-      "icecatProductId": "107019911",
-      "sourceTitle": "Hercules HA700 guitar holder Pole Black",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 3364,
-        "height": 2035,
-        "originalUrl": "https://images.icecat.biz/img/gallery/f030a89b0ba68fdbb59382bf84ac350508ffce21.jpg"
-      }
+      "name": "Gear4music affiliate program",
+      "domain": "gear4music.com",
+      "network": "Awin",
+      "robotsUrl": "https://www.gear4music.com/robots.txt",
+      "robotsHttpStatus": 200,
+      "termsUrl": "https://www.gear4music.com/information/affiliates-program",
+      "licenseDecision": "No anonymous feed license; official page says apply via Awin and onboard after approval",
+      "aiRestriction": "Must be evaluated under the approved publisher contract",
+      "accountRequired": true,
+      "approvalRequired": true,
+      "crawlStats": {"publicProgramPagesInspected": 2, "feedRowsFetched": 0, "accepted": 0},
+      "primaryRejections": ["Awin login and merchant approval required"]
     },
     {
-      "icecatProductId": "110558982",
-      "sourceTitle": "Hercules GSP40HB PLUS guitar holder Wall Black",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 1000,
-        "height": 477,
-        "originalUrl": "https://images.icecat.biz/img/gallery/7a34686f5a760d698cb3c76c03a067432bae24f3.jpg"
-      }
+      "name": "Same Day Music affiliate feed",
+      "domain": "samedaymusic.com",
+      "network": "Awin",
+      "robotsUrl": "https://www.samedaymusic.com/robots.txt",
+      "robotsHttpStatus": 200,
+      "termsUrl": "https://www.samedaymusic.com/",
+      "licenseDecision": "Retail pages are public but no anonymous commercial content/image reuse license or feed endpoint was verified",
+      "aiRestriction": "Partner contract unavailable anonymously",
+      "accountRequired": true,
+      "approvalRequired": true,
+      "crawlStats": {"publicPagesInspected": 1, "feedRowsFetched": 0, "accepted": 0},
+      "primaryRejections": ["Awin publisher access and merchant approval required"]
     },
     {
-      "icecatProductId": "110559537",
-      "sourceTitle": "Hercules GSP40B PLUS guitar holder Wall Black",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 1000,
-        "height": 326,
-        "originalUrl": "https://images.icecat.biz/img/gallery/552078a6a67735c041a8c9ed35a5a765979def51.jpg"
-      }
+      "name": "Sam Ash affiliate program",
+      "domain": "samash.com",
+      "network": "Rakuten",
+      "robotsUrl": "https://www.samash.com/robots.txt",
+      "robotsHttpStatus": 200,
+      "termsUrl": "https://www.samash.com/help-center/sam-ash-affiliate-program",
+      "licenseDecision": "Official page directs users to register with Rakuten before obtaining special links; no anonymous feed reuse grant",
+      "aiRestriction": "Must be evaluated under the approved Rakuten advertiser terms",
+      "accountRequired": true,
+      "approvalRequired": true,
+      "crawlStats": {"publicProgramPagesInspected": 1, "feedRowsFetched": 0, "accepted": 0},
+      "primaryRejections": ["Rakuten registration and program acceptance required"]
     },
     {
-      "icecatProductId": "110584798",
-      "sourceTitle": "Hercules GSP38WBKPLUS guitar holder Wall Black",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 1000,
-        "height": 745,
-        "originalUrl": "https://images.icecat.biz/img/gallery/9c6ea57090594fb34955bf06d652fd1f21449fb8.jpg"
-      }
+      "name": "Reverb affiliate feed",
+      "domain": "reverb.com",
+      "network": "Awin",
+      "robotsUrl": "https://reverb.com/robots.txt",
+      "robotsHttpStatus": 200,
+      "termsUrl": "https://reverb.com/",
+      "licenseDecision": "Public marketplace pages used only as procurement references; no anonymous feed/image reuse authorization verified",
+      "aiRestriction": "Partner feed terms unavailable without account",
+      "accountRequired": true,
+      "approvalRequired": true,
+      "crawlStats": {"publicPagesInspected": 1, "feedRowsFetched": 0, "accepted": 0},
+      "primaryRejections": ["Awin login and merchant approval required for feed use"]
     },
     {
-      "icecatProductId": "110584800",
-      "sourceTitle": "Hercules GSP39WBPLUS guitar holder Wall Black",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 231,
-        "height": 1000,
-        "originalUrl": "https://images.icecat.biz/img/gallery/461318c6f44222a570f09dddd3fc8844d562f944.jpg"
-      }
+      "name": "The Music Stand affiliate feed",
+      "domain": "themusicstand.ca",
+      "network": "Awin",
+      "robotsUrl": "https://www.themusicstand.ca/robots.txt",
+      "robotsHttpStatus": 200,
+      "termsUrl": "https://www.themusicstand.ca/",
+      "licenseDecision": "No anonymous product-feed or commercial catalog-image reuse authorization verified",
+      "aiRestriction": "Partner terms unavailable anonymously",
+      "accountRequired": true,
+      "approvalRequired": true,
+      "crawlStats": {"feedRowsFetched": 0, "accepted": 0},
+      "primaryRejections": ["Awin publisher login and merchant approval required"]
     },
     {
-      "icecatProductId": "110584801",
-      "sourceTitle": "Hercules GSP40WBPLUS guitar holder Wall Black",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 1000,
-        "height": 321,
-        "originalUrl": "https://images.icecat.biz/img/gallery/ba06dd7ed7fe276362479a85e6e903ab71340009.jpg"
-      }
-    },
-    {
-      "icecatProductId": "110584805",
-      "sourceTitle": "Hercules GSP38WBPLUS guitar holder Wall Black",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 1000,
-        "height": 874,
-        "originalUrl": "https://images.icecat.biz/img/gallery/0631fc62d3c695913ca57bc299c4770be8b1cf15.jpg"
-      }
-    },
-    {
-      "icecatProductId": "110584820",
-      "sourceTitle": "Hercules GSP39SBPLUS guitar holder Wall Black",
-      "categorySlug": "cases-storage",
-      "icecatCategory": {
-        "id": 7954,
-        "name": "Guitar Holders"
-      },
-      "image": {
-        "width": 1000,
-        "height": 739,
-        "originalUrl": "https://images.icecat.biz/img/gallery/39069f1e7704a90ce8f82cac78487566693ca2ff.jpg"
-      }
+      "name": "Music Factory Direct affiliate program",
+      "domain": "musicfactorydirect.com",
+      "network": "direct",
+      "robotsUrl": "https://www.musicfactorydirect.com/robots.txt",
+      "robotsHttpStatus": 200,
+      "termsUrl": "https://www.musicfactorydirect.com/t-affiliatenew.html",
+      "licenseDecision": "Public page advertises an affiliate program, but product feed and creative reuse terms require an approved account",
+      "aiRestriction": "Must be evaluated under the approved affiliate agreement",
+      "accountRequired": true,
+      "approvalRequired": true,
+      "crawlStats": {"publicProgramPagesInspected": 1, "feedRowsFetched": 0, "accepted": 0},
+      "primaryRejections": ["application/approval required before product data and creatives can be used"]
     }
   ],
-  "licenseDecision": {
-    "gate": "commercial-compatible image and content reuse in this generative-AI-assisted project",
-    "result": "rejected",
-    "licensingRejected": 16,
-    "section10": "Open Content License v1.4 section 10 makes copying, redistribution, or modification conditional on OIC not being used for machine-learning training, algorithmic model generation, or automated synthetic content creation, and states that downstream commercial use inside a generative AI framework voids the license.",
-    "projectContext": "A generative-AI agent processed the Open Icecat index and product data for a downstream commercial catalog.",
-    "writtenOrCommercialAuthorizationPresent": false,
-    "requiredResolution": "Obtain written authorization or an applicable commercial Icecat license before any of these records may pass the reuse gate."
-  }
+  "accepted": {
+    "guitar-strings": 6,
+    "picks": 2,
+    "capos": 3,
+    "metronomes": 7,
+    "cases-storage": 0,
+    "total": 18
+  },
+  "shortfalls": {
+    "guitar-strings": 15,
+    "picks": 18,
+    "capos": 17,
+    "metronomes": 13,
+    "cases-storage": 20,
+    "total": 83
+  },
+  "affiliateSourcesRequiringUserRegistration": [
+    "Donner / Impact",
+    "Gear4music / Awin",
+    "Same Day Music / Awin",
+    "Sam Ash / Rakuten",
+    "Reverb / Awin",
+    "The Music Stand / Awin",
+    "Music Factory Direct"
+  ],
+  "blockingConclusion": "Only 18 records pass the identity, exact-image, >=800px, commercial-reuse, and procurement-reference gates. The catalog remains 83 products short of the required 101, including a complete 20-product cases-storage gap. All seven requested affiliate feeds require user registration and merchant approval or contract access, so they cannot be anonymously harvested or treated as licensed feeds."
 }
