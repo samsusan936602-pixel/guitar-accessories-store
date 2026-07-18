@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "2.0.0",
+  "reviewedAt": "2026-07-19T02:28:00+08:00",
+  "reviewScope": "Category-level source-set suitability review using five generated contact sheets; not an item-by-item candidate qualification.",
+  "reviewer": "Product Agent",
+  "criteria": "Mature ecommerce primary image: camera photograph, exact isolated product, clean white or near-white background, complete product, no unrelated props or promotional text, no watermark or prominent unresolved third-party mark, and approximately 72-88% subject occupancy.",
+  "decisions": [
+    {
+      "categorySlug": "guitar-strings",
+      "decision": "reject-source-set",
+      "sheetPath": "review/guitar-strings-contact-sheet.jpg",
+      "observation": "The sheet is dominated by installed-string guitar details, restringing hands and rooms, shallow-focus close-ups, branded packets, and multi-product retail displays. It does not provide a repeatable pool of isolated generic string products on clean white backgrounds.",
+      "representativeIds": ["guitar-strings-004", "guitar-strings-017", "guitar-strings-030", "guitar-strings-039"],
+      "reasonCodes": ["lifestyle-or-installation-scenes", "visible-third-party-branding", "not-isolated-products", "background-not-ecommerce-grade"]
+    },
+    {
+      "categorySlug": "picks",
+      "decision": "reject-source-set",
+      "sheetPath": "review/picks-contact-sheet.jpg",
+      "observation": "The sheet contains branded or autographed picks, hands and instruments, performance scenes, crowded collections, product bundles and textured backgrounds. Even cleaner examples contain embossed branding/text or fail the required subject scale.",
+      "representativeIds": ["picks-001", "picks-005", "picks-014", "picks-024"],
+      "reasonCodes": ["visible-third-party-branding", "lifestyle-scenes", "multiple-products", "subject-scale-or-background-failure"]
+    },
+    {
+      "categorySlug": "capos",
+      "decision": "reject-source-set",
+      "sheetPath": "review/capos-contact-sheet.jpg",
+      "observation": "Only the first few frames visibly depict capos; one has a prominent Kyser mark and the others are installed on guitars or photographed too small on grey/patterned backgrounds. The remaining sheet is overwhelmingly musician and concert photography where the accessory is not a usable product subject.",
+      "representativeIds": ["capos-001", "capos-004", "capos-007", "capos-030"],
+      "reasonCodes": ["visible-third-party-branding", "accessory-not-isolated", "accessory-not-clearly-visible", "lifestyle-performance-scenes"]
+    },
+    {
+      "categorySlug": "metronomes",
+      "decision": "reject-source-set",
+      "sheetPath": "review/metronomes-contact-sheet.jpg",
+      "observation": "The sheet mixes branded digital units, mechanism fragments, instruments and shop scenes, antique objects, people holding devices, and several views of the same physical metronome. The few clean-background views do not form unique generic SKUs and still expose labels, marks or incomplete angles.",
+      "representativeIds": ["metronomes-005", "metronomes-014", "metronomes-022", "metronomes-027"],
+      "reasonCodes": ["visible-third-party-branding", "incomplete-mechanism-or-angle", "duplicate-physical-product-views", "lifestyle-or-cluttered-scenes"]
+    },
+    {
+      "categorySlug": "cases-storage",
+      "decision": "reject-source-set",
+      "sheetPath": "review/cases-storage-contact-sheet.jpg",
+      "observation": "The sheet primarily shows branded guitars inside cases, room-mounted instruments, case-logo close-ups, museum/street scenes and multiple objects. Cases and stands are rarely isolated, complete and empty on a clean white background, so the source set cannot support generic ecommerce main images.",
+      "representativeIds": ["cases-storage-001", "cases-storage-013", "cases-storage-030", "cases-storage-040"],
+      "reasonCodes": ["product-not-isolated", "visible-third-party-branding", "multiple-products-or-props", "background-not-ecommerce-grade"]
+    }
+  ]
+}

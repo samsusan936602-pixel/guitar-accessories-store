@@ -13,484 +13,450 @@
       "candidates": [
         {
           "candidateId": "guitar-strings-001",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Acoustic_guitar_strings.jpg",
+          "sourceTitle": "Acoustic guitar strings",
+          "sheetSequence": 1,
           "reviewImageBasis": "previously cached verified original",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-002",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Alter_Satz_Stahlsaiten.jpg",
+          "sourceTitle": "Alter Satz Stahlsaiten",
+          "sheetSequence": 2,
           "reviewImageBasis": "previously cached verified original",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-003",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Bronze_strings_Taylor_Acoustic_(14619649315).jpg",
+          "sourceTitle": "Bronze strings Taylor Acoustic (14619649315)",
+          "sheetSequence": 3,
           "reviewImageBasis": "previously cached verified original",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-004",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Cambio_corde_-_verso_l'alto.jpg",
+          "sourceTitle": "Cambio corde - verso l'alto",
+          "sheetSequence": 4,
           "reviewImageBasis": "previously cached verified original",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-005",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Cambio_corde-_altra_lassit%C3%A0_della_corda.jpg",
+          "sourceTitle": "Cambio corde- altra lassità della corda",
+          "sheetSequence": 5,
           "reviewImageBasis": "previously cached verified original",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-006",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Cambio_corde-_buco_piolo_frontale.jpg",
+          "sourceTitle": "Cambio corde- buco piolo frontale",
+          "sheetSequence": 6,
           "reviewImageBasis": "previously cached verified original",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-007",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Cambio_corde-_girare_in_avanti_la_meccanica.jpg",
+          "sourceTitle": "Cambio corde- girare in avanti la meccanica",
+          "sheetSequence": 7,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-008",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Cambio_corde-_lassit%C3%A0_della_corda.jpg",
+          "sourceTitle": "Cambio corde- lassità della corda",
+          "sheetSequence": 8,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-009",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Chitarra_corde_pioli.jpg",
+          "sourceTitle": "Chitarra corde pioli",
+          "sheetSequence": 9,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-010",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Come_avvolgere_corde_chitarra_1.jpg",
+          "sourceTitle": "Come avvolgere corde chitarra 1",
+          "sheetSequence": 10,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-011",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Come_avvolgere_corde_chitarra_2.jpg",
+          "sourceTitle": "Come avvolgere corde chitarra 2",
+          "sheetSequence": 11,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-012",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Come_avvolgere_corde_chitarra_3.jpg",
+          "sourceTitle": "Come avvolgere corde chitarra 3",
+          "sheetSequence": 12,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-013",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Corde_chitarra_nodo_guitar_strings_knot.jpg",
+          "sourceTitle": "Corde chitarra nodo guitar strings knot",
+          "sheetSequence": 13,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-014",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Cuerdas_1_(22790435).jpeg",
+          "sourceTitle": "Cuerdas 1 (22790435)",
+          "sheetSequence": 14,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-015",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Cuerdas_2_(22790437).jpeg",
+          "sourceTitle": "Cuerdas 2 (22790437)",
+          "sheetSequence": 15,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-016",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Guitar_strings_-_corde_chitarra_piolo.jpg",
+          "sourceTitle": "Guitar strings - corde chitarra piolo",
+          "sheetSequence": 16,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-017",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Satz_Stahlsaiten_Akustikgitarre_Light.jpg",
+          "sourceTitle": "Satz Stahlsaiten Akustikgitarre Light",
+          "sheetSequence": 17,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-018",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Tiefe_und_hohe_E-Saite_Westerngitarre.jpg",
+          "sourceTitle": "Tiefe und hohe E-Saite Westerngitarre",
+          "sheetSequence": 18,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-019",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Close-up_view_of_guitar_strings_showcasing_details.jpg",
+          "sourceTitle": "Close-up view of guitar strings showcasing details",
+          "sheetSequence": 19,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-020",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1959_Gretsch_6124_%22Single%22_Anniversary_Sunburst_with_OHSC_(SN_30003)_-_Filter'Tron_pickup_on_the_neck_side%2C_strings_on_the_middle_of_body_(2016-03-23_12.38.05_by_Freebird).jpg",
+          "sourceTitle": "1959 Gretsch 6124 \"Single\" Anniversary Sunburst with OHSC (SN 30003) - Filter'Tron pickup on the neck side, strings on the middle of body (2016-03-23 12.38.05 by Freebird)",
+          "sheetSequence": 20,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-021",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Aria_Diamond_series_Model_5120_by_Matsumoku_(SN_0728021)_(1970-1974)_hollow-body_bass_guitar_-_string_height_on_fretboard_tail_(2013-01-16_17.30.10_by_basstpm).jpg",
+          "sourceTitle": "Aria Diamond series Model 5120 by Matsumoku (SN 0728021) (1970-1974) hollow-body bass guitar - string height on fretboard tail (2013-01-16 17.30.10 by basstpm)",
+          "sheetSequence": 21,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-022",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Aria_Pro_II_LS-700_BK_(SN_012082)_-_fretboard_%26_position_markers_(2013-04-13_19.35.59_by_Daniil_Ulanov).jpg",
+          "sourceTitle": "Aria Pro II LS-700 BK (SN 012082) - fretboard & position markers (2013-04-13 19.35.59 by Daniil Ulanov)",
+          "sheetSequence": 22,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-023",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Aria_Pro_II_LS-700_BK_(SN_012082)_-_fretboard_from_bottom_(2013-04-13_19.35.52_by_Daniil_Ulanov).jpg",
+          "sourceTitle": "Aria Pro II LS-700 BK (SN 012082) - fretboard from bottom (2013-04-13 19.35.52 by Daniil Ulanov)",
+          "sheetSequence": 23,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-024",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Black_Les_Paul_2_(126845195).jpeg",
+          "sourceTitle": "Black Les Paul 2 (126845195)",
+          "sheetSequence": 24,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-025",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Broken_String_on_an_acoustic_guitar_while_strumming_(26394385701).jpg",
+          "sourceTitle": "Broken String on an acoustic guitar while strumming (26394385701)",
+          "sheetSequence": 25,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-026",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:C._F._Martin_D-41_(with_a_string-envelope)_(2014-12-09_21.59.04_by_sbaimo).jpg",
+          "sourceTitle": "C. F. Martin D-41 (with a string-envelope) (2014-12-09 21.59.04 by sbaimo)",
+          "sheetSequence": 26,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-027",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:C._F._Martin_D-41_headstock_%26_neck_(with_a_string-envelope)_(2014-12-09_21.59.15_by_sbaimo).jpg",
+          "sourceTitle": "C. F. Martin D-41 headstock & neck (with a string-envelope) (2014-12-09 21.59.15 by sbaimo)",
+          "sheetSequence": 27,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-028",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Close-up_Acoustic_Guitar.jpg",
+          "sourceTitle": "Close-up Acoustic Guitar",
+          "sheetSequence": 28,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-029",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_guitar.jpg",
+          "sourceTitle": "Close-up of a guitar",
+          "sheetSequence": 29,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-030",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:D'Addario_EXL110-7_(9897215333).jpg",
+          "sourceTitle": "D'Addario EXL110-7 (9897215333)",
+          "sheetSequence": 30,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-031",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Dunlop's_guitar_pick_exhibit_-_2014_NAMM_Show.jpg",
+          "sourceTitle": "Dunlop's guitar pick exhibit - 2014 NAMM Show",
+          "sheetSequence": 31,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "duplicate-landing-url-and-wrong-category"
-          ],
-          "removedFromCandidates": true
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata",
+          "removedFromRetainedDiscovery": true,
+          "removalReason": "duplicate-landing-url-and-wrong-category",
+          "duplicateOf": "picks-017"
         },
         {
           "candidateId": "guitar-strings-032",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:EJ43.jpg",
+          "sourceTitle": "EJ43",
+          "sheetSequence": 32,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-033",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
+          "sourceTitle": "Ernie Ball Regular Slinky 10-46 nickel wound electric guitar strings",
+          "sheetSequence": 33,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-034",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Esto_no_se_fue_algo_cautivador.jpg",
+          "sourceTitle": "Esto no se fue algo cautivador",
+          "sheetSequence": 34,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-035",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Fender_Acoustic_Guitar_(3077573225).jpg",
+          "sourceTitle": "Fender Acoustic Guitar (3077573225)",
+          "sheetSequence": 35,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-036",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Fender_Acoustic_Guitar_(3077574029).jpg",
+          "sourceTitle": "Fender Acoustic Guitar (3077574029)",
+          "sheetSequence": 36,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-037",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Guitar_electric_close_up.jpg",
+          "sourceTitle": "Guitar electric close up",
+          "sheetSequence": 37,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-038",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Guitarron_MIM_Museum_Phoenix_AZ_122623_(40263491942).jpg",
+          "sourceTitle": "Guitarron MIM Museum Phoenix AZ 122623 (40263491942)",
+          "sheetSequence": 38,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-039",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:HK_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_%E5%BA%B7%E5%9F%8E_LOHAS_Park_shopping_mall_shop_%E6%9F%8F%E6%96%AF%E7%90%B4%E8%A1%8C_Parsons_Music_November_2021_SS2_10.jpg",
+          "sourceTitle": "HK TKO 將軍澳 Tseung Kwan O 康城 LOHAS Park shopping mall shop 柏斯琴行 Parsons Music November 2021 SS2 10",
+          "sheetSequence": 39,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "guitar-strings-040",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:HK_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_%E5%BA%B7%E5%9F%8E_LOHAS_Park_shopping_mall_shop_%E6%9F%8F%E6%96%AF%E7%90%B4%E8%A1%8C_Parsons_Music_November_2021_SS2_11.jpg",
+          "sourceTitle": "HK TKO 將軍澳 Tseung Kwan O 康城 LOHAS Park shopping mall shop 柏斯琴行 Parsons Music November 2021 SS2 11",
+          "sheetSequence": 40,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         }
-      ]
+      ],
+      "reviewOnly": true,
+      "qualificationStatus": "discovery-only-not-candidate"
     },
     {
       "categorySlug": "picks",
@@ -499,365 +465,337 @@
       "candidates": [
         {
           "candidateId": "picks-001",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:17_Assorted_Guitar_Picks.jpg",
+          "sourceTitle": "17 Assorted Guitar Picks",
+          "sheetSequence": 1,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-002",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:26_Assorted_Guitar_Picks.jpg",
+          "sourceTitle": "26 Assorted Guitar Picks",
+          "sheetSequence": 2,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-003",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Big_Stubby_Guitar_Picks.jpg",
+          "sourceTitle": "Big Stubby Guitar Picks",
+          "sheetSequence": 3,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-004",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Custom_guitar_picks_made_from_polystyrene.jpg",
+          "sourceTitle": "Custom guitar picks made from polystyrene",
+          "sheetSequence": 4,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-005",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Guitar_Craft_pick.JPG",
+          "sourceTitle": "Guitar Craft pick",
+          "sheetSequence": 5,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-006",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Leverage_the_synergies_guitar_and_bass_picks_(33339371755).jpg",
+          "sourceTitle": "Leverage the synergies guitar and bass picks (33339371755)",
+          "sheetSequence": 6,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-007",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Leverage_The_Synergies_Guitar_Picks_(33592628556).jpg",
+          "sourceTitle": "Leverage The Synergies Guitar Picks (33592628556)",
+          "sheetSequence": 7,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-008",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Picks.JPG",
+          "sourceTitle": "Picks",
+          "sheetSequence": 8,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-009",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Red_colored_guitar_pick_(3757144451).jpg",
+          "sourceTitle": "Red colored guitar pick (3757144451)",
+          "sheetSequence": 9,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-010",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Red_Pick_or_Blue_Pick%3F_(3801825546).jpg",
+          "sourceTitle": "Red Pick or Blue Pick? (3801825546)",
+          "sheetSequence": 10,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-011",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:%E6%92%A5%E7%89%87%E8%88%87%E7%90%B4%E6%A9%8B_Plectrum_%26_Bridge.jpg",
+          "sourceTitle": "撥片與琴橋 Plectrum & Bridge",
+          "sheetSequence": 11,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-012",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:V-Pick_Group.JPG",
+          "sourceTitle": "V-Pick Group",
+          "sheetSequence": 12,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-013",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:2013_Steve_Vai_guitar_pick.jpg",
+          "sourceTitle": "2013 Steve Vai guitar pick",
+          "sheetSequence": 13,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-014",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:2016191213532_2016-07-09_La_Ola_Mannheim_-_Sven_-_1D_X_II_-_1534_-_AK8I5503_mod.jpg",
+          "sourceTitle": "2016191213532 2016-07-09 La Ola Mannheim - Sven - 1D X II - 1534 - AK8I5503 mod",
+          "sheetSequence": 14,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-015",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Alan_Jackson_-DSC_9831-8.24.12_(7855048292).jpg",
+          "sourceTitle": "Alan Jackson -DSC 9831-8.24.12 (7855048292)",
+          "sheetSequence": 15,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-016",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Dunlop_pik.jpg",
+          "sourceTitle": "Dunlop pik",
+          "sheetSequence": 16,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-017",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Dunlop's_guitar_pick_exhibit_-_2014_NAMM_Show.jpg",
+          "sourceTitle": "Dunlop's guitar pick exhibit - 2014 NAMM Show",
+          "sheetSequence": 17,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-018",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Jim_Hall's_guitar_picks.jpg",
+          "sourceTitle": "Jim Hall's guitar picks",
+          "sheetSequence": 18,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-019",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Mark_Gallagher's_Pick_(10193819674).jpg",
+          "sourceTitle": "Mark Gallagher's Pick (10193819674)",
+          "sheetSequence": 19,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-020",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:MIM_SW04.jpg",
+          "sourceTitle": "MIM SW04",
+          "sheetSequence": 20,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-021",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Min-ETune_with_pickholder_behind_the_Les_Paul_headstock_-_I've_added_another_customization_to_my_Les_Paul_-_a_pick_holder._(2014-01-03_by_Mike_Prosser).jpg",
+          "sourceTitle": "Min-ETune with pickholder behind the Les Paul headstock - I've added another customization to my Les Paul - a pick holder. (2014-01-03 by Mike Prosser)",
+          "sheetSequence": 21,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-022",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Plektrum_Gitarrist_Doro.jpg",
+          "sourceTitle": "Plektrum Gitarrist Doro",
+          "sheetSequence": 22,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-023",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:P%C3%BAa_guitarra_EEUU.jpg",
+          "sourceTitle": "Púa guitarra EEUU",
+          "sheetSequence": 23,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-024",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Trs%C3%A1tko_plast_1.05_SHARP_obr.02.jpg",
+          "sourceTitle": "Trsátko plast 1.05 SHARP obr.02",
+          "sheetSequence": 24,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-025",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Trs%C3%A1tko_plast_1.05_SHARP_obr.03.jpg",
+          "sourceTitle": "Trsátko plast 1.05 SHARP obr.03",
+          "sheetSequence": 25,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-026",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:V-Pick_Traditions.JPG",
+          "sourceTitle": "V-Pick Traditions",
+          "sheetSequence": 26,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-027",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:You_Rock_Guitar_-_003_out_of_the_box.jpg",
+          "sourceTitle": "You Rock Guitar - 003 out of the box",
+          "sheetSequence": 27,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-028",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:You_Rock_Guitar_-_004_out_of_the_box.jpg",
+          "sourceTitle": "You Rock Guitar - 004 out of the box",
+          "sheetSequence": 28,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-029",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Zestaw_10_kostek_gitarowych_1CBK6_10_Joe_Satriani_firmy_Planet_Waves.jpg",
+          "sourceTitle": "Zestaw 10 kostek gitarowych 1CBK6 10 Joe Satriani firmy Planet Waves",
+          "sheetSequence": 29,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "picks-030",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%B4%D0%B8%D0%B0%D1%82%D0%BE%D1%80_%22%D0%98%D0%BD%D0%B4%D0%B8%D0%B3%D0%BE%22_-_panoramio.jpg",
+          "sourceTitle": "Медиатор \"Индиго\" - panoramio",
+          "sheetSequence": 30,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         }
-      ]
+      ],
+      "reviewOnly": true,
+      "qualificationStatus": "discovery-only-not-candidate"
     },
     {
       "categorySlug": "capos",
@@ -866,485 +804,447 @@
       "candidates": [
         {
           "candidateId": "capos-001",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:A9_-_Light_Tent_%E2%80%94_Kyser_capo.jpg",
+          "sourceTitle": "A9 - Light Tent — Kyser capo",
+          "sheetSequence": 1,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-002",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Emergency_capo....jpg",
+          "sourceTitle": "Emergency capo...",
+          "sheetSequence": 2,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-003",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Kapodaster_an_Westerngitarre_--_2015_--_1951.jpg",
+          "sourceTitle": "Kapodaster an Westerngitarre -- 2015 -- 1951",
+          "sheetSequence": 3,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-004",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Orange_guitar_capo.jpg",
+          "sourceTitle": "Orange guitar capo",
+          "sheetSequence": 4,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-005",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%BF%D0%BE%D0%B4%D0%B0%D1%81%D1%82%D1%80_.jpg",
+          "sourceTitle": "Каподастр ",
+          "sheetSequence": 5,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-006",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%BF%D0%BE%D0%B4%D0%B0%D1%81%D1%82%D1%80_2.jpg",
+          "sourceTitle": "Каподастр 2",
+          "sheetSequence": 6,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-007",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:The_Little_Unsaid_(John_Elliott)%2C_at_the_Wrotham_Arms_during_the_2016_Broadstairs_Folk_Week_02.jpg",
+          "sourceTitle": "The Little Unsaid (John Elliott), at the Wrotham Arms during the 2016 Broadstairs Folk Week 02",
+          "sheetSequence": 7,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-008",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:2020_02_17_Flamenco_Dancers_Musicans_Sevilla.jpg",
+          "sourceTitle": "2020 02 17 Flamenco Dancers Musicans Sevilla",
+          "sheetSequence": 8,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-009",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Amy_Grant%2C_James_Taylor%2C_and_Vince_Gill.jpg",
+          "sourceTitle": "Amy Grant, James Taylor, and Vince Gill",
+          "sheetSequence": 9,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-010",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Andy_Thiele_at_Best_Place_Milwaukee_WI_November_2010.jpg",
+          "sourceTitle": "Andy Thiele at Best Place Milwaukee WI November 2010",
+          "sheetSequence": 10,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-011",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Ant%C3%B3n_Jim%C3%A9nez_Cort%C3%A9s_tocando_flamenco_con_una_guitarra_en_el_Palacio_de_Congresos_de_Salamanca.jpg",
+          "sourceTitle": "Antón Jiménez Cortés tocando flamenco con una guitarra en el Palacio de Congresos de Salamanca",
+          "sheetSequence": 11,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-012",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Bailando_la_Bandera.jpg",
+          "sourceTitle": "Bailando la Bandera",
+          "sheetSequence": 12,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-013",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Brigada_Menestr%C3%A8rs_-_Dia_de_la_musica_2018_a_Salias_(07).jpg",
+          "sourceTitle": "Brigada Menestrèrs - Dia de la musica 2018 a Salias (07)",
+          "sheetSequence": 13,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-014",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Carrie_Elkin_High_Noon_Saloon_Madison_WI_August_2010.jpg",
+          "sourceTitle": "Carrie Elkin High Noon Saloon Madison WI August 2010",
+          "sheetSequence": 14,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-015",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Danny_Schmidt_May_2008_USA.jpg",
+          "sourceTitle": "Danny Schmidt May 2008 USA",
+          "sheetSequence": 15,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-016",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Diego_Ayllon.jpg",
+          "sourceTitle": "Diego Ayllon",
+          "sheetSequence": 16,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-017",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Disco_de_Flamenco.jpg",
+          "sourceTitle": "Disco de Flamenco",
+          "sheetSequence": 17,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-018",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Etown_james_and_irma.jpg",
+          "sourceTitle": "Etown james and irma",
+          "sheetSequence": 18,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-019",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Gareth_Owen_%26_Davide_Sampaolo_at_2015_Victoria_Flamenco_Festival_01_(20342576240).jpg",
+          "sourceTitle": "Gareth Owen & Davide Sampaolo at 2015 Victoria Flamenco Festival 01 (20342576240)",
+          "sheetSequence": 19,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-020",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Gareth_Owen_%26_Davide_Sampaolo_at_2015_Victoria_Flamenco_Festival_02_(20537034091).jpg",
+          "sourceTitle": "Gareth Owen & Davide Sampaolo at 2015 Victoria Flamenco Festival 02 (20537034091)",
+          "sheetSequence": 20,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-021",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Gareth_Owen_%26_Davide_Sampaolo_at_2015_Victoria_Flamenco_Festival_03_(19909714733).jpg",
+          "sourceTitle": "Gareth Owen & Davide Sampaolo at 2015 Victoria Flamenco Festival 03 (19909714733)",
+          "sheetSequence": 21,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-022",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Gareth_Owen_at_2015_Victoria_Flamenco_Festival_01_(20342522170).jpg",
+          "sourceTitle": "Gareth Owen at 2015 Victoria Flamenco Festival 01 (20342522170)",
+          "sheetSequence": 22,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-023",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Gareth_Owen_et._al._at_2015_Victoria_Flamenco_Festival_01_(20343878159).jpg",
+          "sourceTitle": "Gareth Owen et. al. at 2015 Victoria Flamenco Festival 01 (20343878159)",
+          "sheetSequence": 23,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-024",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Gareth_Owen_et._al._at_2015_Victoria_Flamenco_Festival_02_(20530590435).jpg",
+          "sourceTitle": "Gareth Owen et. al. at 2015 Victoria Flamenco Festival 02 (20530590435)",
+          "sheetSequence": 24,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-025",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Gareth_Owen_et._al._at_2015_Victoria_Flamenco_Festival_03_(20504304656).jpg",
+          "sourceTitle": "Gareth Owen et. al. at 2015 Victoria Flamenco Festival 03 (20504304656)",
+          "sheetSequence": 25,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-026",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Gareth_Owen_et._al._at_2015_Victoria_Flamenco_Festival_04_(19907869594).jpg",
+          "sourceTitle": "Gareth Owen et. al. at 2015 Victoria Flamenco Festival 04 (19907869594)",
+          "sheetSequence": 26,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-027",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Guitar_and_banjo_The_Steel_Wheels_Little_Grill_Collective_Harrisonburg_VA_February_2009.jpg",
+          "sourceTitle": "Guitar and banjo The Steel Wheels Little Grill Collective Harrisonburg VA February 2009",
+          "sheetSequence": 27,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-028",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Janis_Ian_2013.JPG",
+          "sourceTitle": "Janis Ian 2013",
+          "sheetSequence": 28,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-029",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Jerez-IMG_20250301_003539.jpg",
+          "sourceTitle": "Jerez-IMG 20250301 003539",
+          "sheetSequence": 29,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-030",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Joan_Baez_Ithaca_03.JPG",
+          "sourceTitle": "Joan Baez Ithaca 03",
+          "sheetSequence": 30,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-031",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Joan_Baez_Ithaca_04.JPG",
+          "sourceTitle": "Joan Baez Ithaca 04",
+          "sheetSequence": 31,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-032",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Joan_Baez_Ithaca_05.JPG",
+          "sourceTitle": "Joan Baez Ithaca 05",
+          "sheetSequence": 32,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-033",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Joan_Baez_Ithaca_06.JPG",
+          "sourceTitle": "Joan Baez Ithaca 06",
+          "sheetSequence": 33,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-034",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Joan_Baez_Ithaca_07.JPG",
+          "sourceTitle": "Joan Baez Ithaca 07",
+          "sheetSequence": 34,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-035",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Joan_Baez_Ithaca_08.JPG",
+          "sourceTitle": "Joan Baez Ithaca 08",
+          "sheetSequence": 35,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-036",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:JoanBaezRAH280518-10_(42391429862).jpg",
+          "sourceTitle": "JoanBaezRAH280518-10 (42391429862)",
+          "sheetSequence": 36,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-037",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:JoanBaezRAH280518-11_(42391428762).jpg",
+          "sourceTitle": "JoanBaezRAH280518-11 (42391428762)",
+          "sheetSequence": 37,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-038",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:JoanBaezRAH280518-12_(42391427782).jpg",
+          "sourceTitle": "JoanBaezRAH280518-12 (42391427782)",
+          "sheetSequence": 38,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-039",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:JoanBaezRAH280518-2_(42441958891).jpg",
+          "sourceTitle": "JoanBaezRAH280518-2 (42441958891)",
+          "sheetSequence": 39,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "capos-040",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:JoanBaezRAH280518-21_(28568863028).jpg",
+          "sourceTitle": "JoanBaezRAH280518-21 (28568863028)",
+          "sheetSequence": 40,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "lifestyle-or-performance-scene",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         }
-      ]
+      ],
+      "reviewOnly": true,
+      "qualificationStatus": "discovery-only-not-candidate"
     },
     {
       "categorySlug": "metronomes",
@@ -1353,329 +1253,304 @@
       "candidates": [
         {
           "candidateId": "metronomes-001",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Assembled_into_the_case.jpg",
+          "sourceTitle": "Assembled into the case",
+          "sheetSequence": 1,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-002",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Casio_PT-87%2C_Qwik_Time_QT-7_Quartz_Metronome%2C_Guitar_pedals_(photo_by_Jason_Gessner).jpg",
+          "sourceTitle": "Casio PT-87, Qwik Time QT-7 Quartz Metronome, Guitar pedals (photo by Jason Gessner)",
+          "sheetSequence": 2,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-003",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Complete_with_cover.jpg",
+          "sourceTitle": "Complete with cover",
+          "sheetSequence": 3,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-004",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Franz_metronome.jpg",
+          "sourceTitle": "Franz metronome",
+          "sheetSequence": 4,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-005",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Korg_TM-40_metronome.jpg",
+          "sourceTitle": "Korg TM-40 metronome",
+          "sheetSequence": 5,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-006",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Mechanism_assembled.jpg",
+          "sourceTitle": "Mechanism assembled",
+          "sheetSequence": 6,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-007",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Metronom_SQ50_firmy_Seiko.jpg",
+          "sourceTitle": "Metronom SQ50 firmy Seiko",
+          "sheetSequence": 7,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-008",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Metronome_(pendulum_swinging).jpg",
+          "sourceTitle": "Metronome (pendulum swinging)",
+          "sheetSequence": 8,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-009",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Metronome_1.jpg",
+          "sourceTitle": "Metronome 1",
+          "sheetSequence": 9,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-010",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Metronome_and_guitar.jpg",
+          "sourceTitle": "Metronome and guitar",
+          "sheetSequence": 10,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-011",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Metronome_M%C3%A4lzel_1.jpg",
+          "sourceTitle": "Metronome Mälzel 1",
+          "sheetSequence": 11,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-012",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Metronome_Nikko.jpg",
+          "sourceTitle": "Metronome Nikko",
+          "sheetSequence": 12,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-013",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Metr%C3%B3nomo.jpg",
+          "sourceTitle": "Metrónomo",
+          "sheetSequence": 13,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-014",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A9tronome_-_arri%C3%A8re.jpg",
+          "sourceTitle": "Métronome - arrière",
+          "sheetSequence": 14,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-015",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A9tronome_-_cot%C3%A9_gauche_sans_couvercle.jpg",
+          "sourceTitle": "Métronome - coté gauche sans couvercle",
+          "sheetSequence": 15,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-016",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A9tronome_-_face_avec_couvercle_ferm%C3%A9.jpg",
+          "sourceTitle": "Métronome - face avec couvercle fermé",
+          "sheetSequence": 16,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-017",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A9tronome_-_face_avec_couvercle_ouvert.jpg",
+          "sourceTitle": "Métronome - face avec couvercle ouvert",
+          "sheetSequence": 17,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-018",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A9tronome_-_face_sans_couvercle.jpg",
+          "sourceTitle": "Métronome - face sans couvercle",
+          "sheetSequence": 18,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-019",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A9tronome_-_trois-quart_face_sans_couvercle.jpg",
+          "sourceTitle": "Métronome - trois-quart face sans couvercle",
+          "sheetSequence": 19,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-020",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Taktell_Piccolo_Metronoom.jpg",
+          "sourceTitle": "Taktell Piccolo Metronoom",
+          "sheetSequence": 20,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-021",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Winding_knob.jpg",
+          "sourceTitle": "Winding knob",
+          "sheetSequence": 21,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-022",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:2016_NAMM_Show_-_DSC01288_(24225241339)_(by_Pete_Brown).jpg",
+          "sourceTitle": "2016 NAMM Show - DSC01288 (24225241339) (by Pete Brown)",
+          "sheetSequence": 22,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-023",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:CCRMA_(4)%2C_June_13%2C_2011.jpg",
+          "sourceTitle": "CCRMA (4), June 13, 2011",
+          "sheetSequence": 23,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-024",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Closeup_of_the_escapement.jpg",
+          "sourceTitle": "Closeup of the escapement",
+          "sheetSequence": 24,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-025",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:January_24%2C_2026_%22Modern_Mahjong_Academy%22_in_Kawachi_Town%2C_Ibaraki_Prefecture_IMG_3603.jpg",
+          "sourceTitle": "January 24, 2026 \"Modern Mahjong Academy\" in Kawachi Town, Ibaraki Prefecture IMG 3603",
+          "sheetSequence": 25,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-026",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:January_24%2C_2026_%22Modern_Mahjong_Academy%22_in_Kawachi_Town%2C_Ibaraki_Prefecture_IMG_3608.jpg",
+          "sourceTitle": "January 24, 2026 \"Modern Mahjong Academy\" in Kawachi Town, Ibaraki Prefecture IMG 3608",
+          "sheetSequence": 26,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "metronomes-027",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Bossmetronome.jpg",
+          "sourceTitle": "Bossmetronome",
+          "sheetSequence": 27,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         }
-      ]
+      ],
+      "reviewOnly": true,
+      "qualificationStatus": "discovery-only-not-candidate"
     },
     {
       "categorySlug": "cases-storage",
@@ -1684,504 +1559,488 @@
       "candidates": [
         {
           "candidateId": "cases-storage-001",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Electric_guitars_on_hanger_%26_Acoustic_guitar_in_cases_(2015-02-19_18.22.27_by_sbaimo).jpg",
+          "sourceTitle": "Electric guitars on hanger & Acoustic guitar in cases (2015-02-19 18.22.27 by sbaimo)",
+          "sheetSequence": 1,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-002",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Epiphone_Dot_(left_hand)_and_Case.jpg",
+          "sourceTitle": "Epiphone Dot (left hand) and Case",
+          "sheetSequence": 2,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-003",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Guitarlele_and_case.jpg",
+          "sourceTitle": "Guitarlele and case",
+          "sheetSequence": 3,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-004",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Ovation_Balladeer_%26_case.jpg",
+          "sourceTitle": "Ovation Balladeer & case",
+          "sheetSequence": 4,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-005",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Un_fourreau_de_guitare.jpg",
+          "sourceTitle": "Un fourreau de guitare",
+          "sheetSequence": 5,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-006",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Angled_guitar_Hanger.jpg",
+          "sourceTitle": "Angled guitar Hanger",
+          "sheetSequence": 6,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-007",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:DIY_Guitar_Hanger.jpg",
+          "sourceTitle": "DIY Guitar Hanger",
+          "sheetSequence": 7,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-008",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Guitar_stand%2C_MIM_PHX_(4553940485).jpg",
+          "sourceTitle": "Guitar stand, MIM PHX (4553940485)",
+          "sheetSequence": 8,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-009",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Scaring_Crows_Studios_in_2010_-_guitar_rack_(2010-03-14_00.31.02_by_John_Clift).jpg",
+          "sourceTitle": "Scaring Crows Studios in 2010 - guitar rack (2010-03-14 00.31.02 by John Clift)",
+          "sheetSequence": 9,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-010",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1929_National_Triolian_(serial_number_1081)_in_guitar_case_-_ResoSummit_2012_(2012-11-09_17.40.01_by_brad_bechtel).jpg",
+          "sourceTitle": "1929 National Triolian (serial number 1081) in guitar case - ResoSummit 2012 (2012-11-09 17.40.01 by brad bechtel)",
+          "sheetSequence": 10,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-011",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1952_Gibson_Les_Paul_Guitar_(8229082779).jpg",
+          "sourceTitle": "1952 Gibson Les Paul Guitar (8229082779)",
+          "sheetSequence": 11,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-012",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1959_Gretsch_6124_%22Single%22_Anniversary_Sunburst_with_OHSC_(SN_30003)_-_Original_Hard_Shell_Case%2C_latch_(2016-03-23_13.01.19_by_Freebird).jpg",
+          "sourceTitle": "1959 Gretsch 6124 \"Single\" Anniversary Sunburst with OHSC (SN 30003) - Original Hard Shell Case, latch (2016-03-23 13.01.19 by Freebird)",
+          "sheetSequence": 12,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-013",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1959_Gretsch_6124_%22Single%22_Anniversary_Sunburst_with_OHSC_(SN_30003)_-_Original_Hard_Shell_Case%2C_logo_%22GRETSCH_BROOKLYN%E3%83%BBCHICAGO%22_(2016-03-23_13.01.06_by_Freebird).jpg",
+          "sourceTitle": "1959 Gretsch 6124 \"Single\" Anniversary Sunburst with OHSC (SN 30003) - Original Hard Shell Case, logo \"GRETSCH BROOKLYN・CHICAGO\" (2016-03-23 13.01.06 by Freebird)",
+          "sheetSequence": 13,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-014",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1959_Gretsch_6124_%22Single%22_Anniversary_Sunburst_with_OHSC_(SN_30003)_-_Original_Hard_Shell_Case%2C_logo_%22Ziggie's_PHOENIX%2C_ARIZ.%22_(2016-03-23_13.00.09_by_Freebird).jpg",
+          "sourceTitle": "1959 Gretsch 6124 \"Single\" Anniversary Sunburst with OHSC (SN 30003) - Original Hard Shell Case, logo \"Ziggie's PHOENIX, ARIZ.\" (2016-03-23 13.00.09 by Freebird)",
+          "sheetSequence": 14,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-015",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1959_Gretsch_6124_%22Single%22_Anniversary_Sunburst_with_OHSC_(SN_30003)_-_Original_Hard_Shell_Case%2C_opened_(2016-03-23_12.59.57_by_Freebird).jpg",
+          "sourceTitle": "1959 Gretsch 6124 \"Single\" Anniversary Sunburst with OHSC (SN 30003) - Original Hard Shell Case, opened (2016-03-23 12.59.57 by Freebird)",
+          "sheetSequence": 15,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-016",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1962_Silvertone_1423_(Harmony_H49_Stratotone_Jupiter).jpg",
+          "sourceTitle": "1962 Silvertone 1423 (Harmony H49 Stratotone Jupiter)",
+          "sheetSequence": 16,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-017",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1963_Gibson_ES-175DN.jpg",
+          "sourceTitle": "1963 Gibson ES-175DN",
+          "sheetSequence": 17,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-018",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1963_Rambler_Ambassador_990_station_wagon_Cross_Country_in_beige_at_Rambler_Ranch_4of4.jpg",
+          "sourceTitle": "1963 Rambler Ambassador 990 station wagon Cross Country in beige at Rambler Ranch 4of4",
+          "sheetSequence": 18,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-019",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1964_Gibson_J-200_Custom_(SN_67437)_guitar_case.jpg",
+          "sourceTitle": "1964 Gibson J-200 Custom (SN 67437) guitar case",
+          "sheetSequence": 19,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-020",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1964_Gibson_J-200_Custom_(SN_67437)_in_case%2C_view_from_head.jpg",
+          "sourceTitle": "1964 Gibson J-200 Custom (SN 67437) in case, view from head",
+          "sheetSequence": 20,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-021",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1964_Gibson_J-200_Custom_(SN_67437)_in_case.jpg",
+          "sourceTitle": "1964 Gibson J-200 Custom (SN 67437) in case",
+          "sheetSequence": 21,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-022",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1965_H%C3%B6fner_Bass_(by_Peter_Shanks).jpg",
+          "sourceTitle": "1965 Höfner Bass (by Peter Shanks)",
+          "sheetSequence": 22,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-023",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1968_VOX_Ultrasonic.jpg",
+          "sourceTitle": "1968 VOX Ultrasonic",
+          "sheetSequence": 23,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-024",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1976_Fender_Stratocaster_with_humbucker_(back).jpg",
+          "sourceTitle": "1976 Fender Stratocaster with humbucker (back)",
+          "sheetSequence": 24,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-025",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:1992_Gibson_Les_Paul_Custom_'57_Black_Beauty_(42614033330).jpg",
+          "sourceTitle": "1992 Gibson Les Paul Custom '57 Black Beauty (42614033330)",
+          "sheetSequence": 25,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-026",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:2005_Fender_Stratocaster_Eric_Clapton_Signature_Model%2C_Serial_No._CN98950_(Bonhams_auction_19226%2C_lot_136)_%26_2005_Gibson_ES-335_Crossroads_Model_Prototype%2C_Serial_No._Prototype_3_(lot_116).jpg",
+          "sourceTitle": "2005 Fender Stratocaster Eric Clapton Signature Model, Serial No. CN98950 (Bonhams auction 19226, lot 136) & 2005 Gibson ES-335 Crossroads Model Prototype, Serial No. Prototype 3 (lot 116)",
+          "sheetSequence": 26,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-027",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:2005_Fender_Stratocaster_Eric_Clapton_Signature_Model%2C_Serial_No._CN98950_(Bonhams_auction_19226%2C_lot_136).jpg",
+          "sourceTitle": "2005 Fender Stratocaster Eric Clapton Signature Model, Serial No. CN98950 (Bonhams auction 19226, lot 136)",
+          "sheetSequence": 27,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-028",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:2014_Gretsch_Custom_Shop_10th_Anniversary_Duo_Jet_NOS_-_body_in_case%2C_with_10th_anniversary_pickguard%2C_viewed_from_left_angled_(2014-04-01_09.25.42_by_Peter_VanLane).jpg",
+          "sourceTitle": "2014 Gretsch Custom Shop 10th Anniversary Duo Jet NOS - body in case, with 10th anniversary pickguard, viewed from left angled (2014-04-01 09.25.42 by Peter VanLane)",
+          "sheetSequence": 28,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-029",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:2014_Gretsch_Custom_Shop_10th_Anniversary_Duo_Jet_NOS_-_body_viewed_from_upper_left_angled_(2014-04-01_09.26.09_by_Peter_VanLane).jpg",
+          "sourceTitle": "2014 Gretsch Custom Shop 10th Anniversary Duo Jet NOS - body viewed from upper left angled (2014-04-01 09.26.09 by Peter VanLane)",
+          "sheetSequence": 29,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-030",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Market_Square_musician_Saffron_Walden_06.jpg",
+          "sourceTitle": "Market Square musician Saffron Walden 06",
+          "sheetSequence": 30,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-031",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Market_Square_musician_Saffron_Walden_07.jpg",
+          "sourceTitle": "Market Square musician Saffron Walden 07",
+          "sheetSequence": 31,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-032",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:A_Case_History_LIPA_Paul_McCartney_Liverpool.jpg",
+          "sourceTitle": "A Case History LIPA Paul McCartney Liverpool",
+          "sheetSequence": 32,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-033",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:American_Professional_II_Fender_Telecaster_Deluxe.jpg",
+          "sourceTitle": "American Professional II Fender Telecaster Deluxe",
+          "sheetSequence": 33,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-034",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Archtop-jazz-blues-guitar.JPG",
+          "sourceTitle": "Archtop-jazz-blues-guitar",
+          "sheetSequence": 34,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-035",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Aria_Diamond_series_Model_5120_by_Matsumoku_(SN_0728021)_(1970-1974)_hollow-body_bass_guitar_(2013-01-15_21.30.47_by_basstpm).jpg",
+          "sourceTitle": "Aria Diamond series Model 5120 by Matsumoku (SN 0728021) (1970-1974) hollow-body bass guitar (2013-01-15 21.30.47 by basstpm)",
+          "sheetSequence": 35,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-036",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Aria_Pro_II_L1000N_(6154685230).jpg",
+          "sourceTitle": "Aria Pro II L1000N (6154685230)",
+          "sheetSequence": 36,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-037",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Aria_Pro_II_L1000N_1979(case)_(6086798242).jpg",
+          "sourceTitle": "Aria Pro II L1000N 1979(case) (6086798242)",
+          "sheetSequence": 37,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-038",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Arlo_Guthrie_Tuning_Up_in_Kodiak%2C_Alaska_2013.jpg",
+          "sourceTitle": "Arlo Guthrie Tuning Up in Kodiak, Alaska 2013",
+          "sheetSequence": 38,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-039",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Beard_guitar_-_Another_beautiful_-_ResoSummit_2012_(2012-11-10_14.29.09_by_brad_bechtel).jpg",
+          "sourceTitle": "Beard guitar - Another beautiful - ResoSummit 2012 (2012-11-10 14.29.09 by brad bechtel)",
+          "sheetSequence": 39,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         },
         {
           "candidateId": "cases-storage-040",
+          "landingUrl": "https://commons.wikimedia.org/wiki/File:Blackbird_Studio_A_piano_room_-_Piano_recording_-_Phil_Madeira_playing_Yamaha_C7%2C_and_his_guitar_-_IMG_0078_-_Blackbird_Studio_-_Phil_Madeira%2C_Nov._16-18%2C_2021_-_The_Blackbird_Academy_(2021-11-16_13.27.58).jpg",
+          "sourceTitle": "Blackbird Studio A piano room - Piano recording - Phil Madeira playing Yamaha C7, and his guitar - IMG 0078 - Blackbird Studio - Phil Madeira, Nov. 16-18, 2021 - The Blackbird Academy (2021-11-16 13.27.58)",
+          "sheetSequence": 40,
           "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
-          "visualStatus": "reject",
-          "acceptedForNormalization": false,
-          "rejectionReasons": [
-            "not-ecommerce-primary-image",
-            "not-an-isolated-ecommerce-product-shot",
-            "background-or-composition-not-clean-white",
-            "visible-brand-text-extraneous-elements-or-product-not-complete"
-          ]
+          "qualificationStatus": "discovery-only-not-candidate",
+          "categoryMatch": "not-individually-reviewed",
+          "metadataGate": "not-evaluated-for-candidate-admission",
+          "photoAuthenticity": "unverified-discovery-metadata"
         }
-      ]
+      ],
+      "reviewOnly": true,
+      "qualificationStatus": "discovery-only-not-candidate"
     }
   ],
   "visualReview": {
-    "reviewedAt": "2026-07-18T17:54:09.176Z",
+    "scope": "Category-level source-set suitability review using five generated contact sheets; not an item-by-item candidate qualification.",
     "reviewer": "Product Agent",
-    "criteria": "Camera photograph; white/near-white clean background; complete isolated product; no props, promo text, watermark, or prominent third-party mark; 72-88% subject occupancy; unique SKU depiction.",
-    "passCounts": {
-      "guitar-strings": 0,
-      "picks": 0,
-      "capos": 0,
-      "metronomes": 0,
-      "cases-storage": 0
-    },
-    "shortfalls": {
-      "guitar-strings": 26,
-      "picks": 26,
-      "capos": 26,
-      "metronomes": 26,
-      "cases-storage": 26
-    }
-  }
+    "reviewedAt": "2026-07-19T02:28:00+08:00",
+    "decisionCount": 5,
+    "decisions": [
+      {
+        "categorySlug": "guitar-strings",
+        "decision": "reject-source-set",
+        "sheetPath": "review/guitar-strings-contact-sheet.jpg"
+      },
+      {
+        "categorySlug": "picks",
+        "decision": "reject-source-set",
+        "sheetPath": "review/picks-contact-sheet.jpg"
+      },
+      {
+        "categorySlug": "capos",
+        "decision": "reject-source-set",
+        "sheetPath": "review/capos-contact-sheet.jpg"
+      },
+      {
+        "categorySlug": "metronomes",
+        "decision": "reject-source-set",
+        "sheetPath": "review/metronomes-contact-sheet.jpg"
+      },
+      {
+        "categorySlug": "cases-storage",
+        "decision": "reject-source-set",
+        "sheetPath": "review/cases-storage-contact-sheet.jpg"
+      }
+    ],
+    "itemByItemQualificationPerformed": false
+  },
+  "schemaVersion": "2.0.0",
+  "poolType": "metadata-discovery-only",
+  "candidateQualificationPerformed": false,
+  "discoveryEntryCount": 177,
+  "retainedUniqueDiscoveryCount": 176,
+  "removedDuplicateCount": 1,
+  "decisionsFile": "review/visual-decisions.json"
 }

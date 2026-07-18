@@ -1,8 +1,8 @@
 {
-  "schemaVersion": "2.0.0",
+  "schemaVersion": "3.0.0",
   "auditedAt": "2026-07-18T17:11:42.653Z",
   "status": "BLOCKED",
-  "scope": "Open-license real-photo candidates for Common Chord store-defined generic accessory SKUs",
+  "scope": "Wikimedia Commons metadata discovery and category-level contact-sheet suitability audit; no accepted product-image candidates",
   "admissionRules": {
     "allowedLicenses": [
       "CC0",
@@ -60,7 +60,9 @@
         "metronomes": 105,
         "cases-storage": 94
       },
-      "selected": 176
+      "selected": 0,
+      "acceptedCandidates": 0,
+      "retainedDiscoveryRecords": 176
     },
     {
       "name": "Open Icecat",
@@ -75,49 +77,25 @@
     }
   ],
   "selectedCounts": {
-    "guitar-strings": 39,
-    "picks": 30,
-    "capos": 40,
-    "metronomes": 27,
-    "cases-storage": 40,
-    "total": 176
+    "guitar-strings": 0,
+    "picks": 0,
+    "capos": 0,
+    "metronomes": 0,
+    "cases-storage": 0,
+    "total": 0
   },
-  "sourceDistribution": {
-    "commons.wikimedia.org": 176
-  },
-  "licenseDistribution": {
-    "CC BY-SA 3.0": 38,
-    "CC BY 2.0": 52,
-    "CC0 1.0": 7,
-    "CC BY-SA 2.0": 25,
-    "CC BY 3.0": 5,
-    "CC BY-SA 4.0": 43,
-    "CC BY 4.0": 3,
-    "CC BY 2.5": 1,
-    "CC BY-SA 1.0": 2
-  },
+  "sourceDistribution": {},
+  "licenseDistribution": {},
   "rejectionCounts": {
     "incomplete-item-page-evidence": 306,
     "below-1600px": 27,
     "item-page-request-failed": 2
   },
   "visualReview": {
-    "reviewedAt": "2026-07-18T17:54:09.176Z",
-    "reviewed": 177,
-    "retainedRejectedCandidates": 176,
-    "duplicateLandingUrlRecordsRemoved": [
-      "guitar-strings-031"
-    ],
-    "pass": 0,
-    "reject": 176,
-    "pending": 0,
-    "metadataCounts": {
-      "guitar-strings": 39,
-      "picks": 30,
-      "capos": 40,
-      "metronomes": 27,
-      "cases-storage": 40
-    },
+    "scope": "Category-level source-set suitability review using five generated contact sheets; not an item-by-item candidate qualification.",
+    "sheetDecisionCount": 5,
+    "itemByItemQualificationPerformed": false,
+    "acceptedForNormalization": 0,
     "passCounts": {
       "guitar-strings": 0,
       "picks": 0,
@@ -125,7 +103,6 @@
       "metronomes": 0,
       "cases-storage": 0
     },
-    "requiredPassPerCategory": 26,
     "shortfalls": {
       "guitar-strings": 26,
       "picks": 26,
@@ -133,14 +110,15 @@
       "metronomes": 26,
       "cases-storage": 26
     },
-    "blockingConclusion": "Commons supplies enough metadata-qualified photographs, but the reviewed pool does not supply ecommerce-grade isolated product imagery in the required quantities.",
+    "decisionsFile": "review/visual-decisions.json",
     "contactSheets": [
       "review/guitar-strings-contact-sheet.jpg",
       "review/picks-contact-sheet.jpg",
       "review/capos-contact-sheet.jpg",
       "review/metronomes-contact-sheet.jpg",
       "review/cases-storage-contact-sheet.jpg"
-    ]
+    ],
+    "blockingConclusion": "The Commons discovery pool is not suitable for ecommerce primary imagery; no individual record is promoted to candidate status."
   },
   "discardedTrials": [
     {
@@ -154,5 +132,50 @@
     "command": "node scripts/import-open-product-catalog.ts acquire",
     "validationCommand": "node scripts/import-open-product-catalog.ts validate",
     "storesImageBinaries": false
+  },
+  "acceptedCounts": {
+    "guitar-strings": 0,
+    "picks": 0,
+    "capos": 0,
+    "metronomes": 0,
+    "cases-storage": 0,
+    "total": 0
+  },
+  "discoveryCounts": {
+    "rawContactSheetEntries": 177,
+    "retainedUniqueEntries": 176,
+    "byCategory": {
+      "guitar-strings": 39,
+      "picks": 30,
+      "capos": 40,
+      "metronomes": 27,
+      "cases-storage": 40
+    },
+    "removedDuplicates": [
+      {
+        "id": "guitar-strings-031",
+        "duplicateOf": "picks-017",
+        "reason": "same landing URL appeared in strings and picks; retained only in its discovery category"
+      }
+    ]
+  },
+  "discoverySourceDistribution": {
+    "commons.wikimedia.org": 176
+  },
+  "discoveryLicenseDistribution": {
+    "CC BY-SA 3.0": 38,
+    "CC BY 2.0": 52,
+    "CC0 1.0": 7,
+    "CC BY-SA 2.0": 25,
+    "CC BY 3.0": 5,
+    "CC BY-SA 4.0": 43,
+    "CC BY 4.0": 3,
+    "CC BY 2.5": 1,
+    "CC BY-SA 1.0": 2
+  },
+  "candidateQualification": {
+    "performed": false,
+    "reason": "Category-level contact-sheet review rejected Commons as a source set before item-level candidate qualification.",
+    "P31OrAuthenticityClaimsPromotedToCandidateEvidence": false
   }
 }
