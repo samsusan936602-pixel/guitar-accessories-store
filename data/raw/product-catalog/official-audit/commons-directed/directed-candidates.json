@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-07-18T19:44:12.089Z",
-  "policy": "Exact recognizable SKU, explicit CC/PD, longest edge >=1600, file-page/EXIF photograph evidence, and a current official procurement page are all mandatory.",
+  "schemaVersion": 2,
+  "generatedAt": "2026-07-18T20:09:35.422Z",
+  "policy": "Directed candidates remain rejected until visual composition and concrete current purchase evidence both pass.",
   "candidates": [
     {
       "auditId": "commons-daddario-exl110-7",
@@ -21,7 +21,12 @@
         "httpStatus": 200,
         "modelPresent": true,
         "capturedAt": "2026-07-18T19:44:12.089Z",
-        "evidence": "Current official D'Addario product page identifies EXL110-7 and the 10-59 seven-string set."
+        "evidence": "Current official D'Addario product page identifies EXL110-7 and the 10-59 seven-string set.",
+        "purchaseUrl": "https://www.daddario.com/products/exl110-7-xl-nickel-wound-electric-guitar-strings-7-string-regular-light-10-59",
+        "availabilityStatus": "unverified",
+        "unitPrice": null,
+        "observedAt": "2026-07-18T19:44:12.089Z",
+        "proofLevel": "insufficient-current-purchase-proof"
       },
       "supplier": "Wikimedia Commons exact-SKU file + current brand procurement page",
       "capturedAt": "2026-07-18T19:44:12.089Z",
@@ -42,7 +47,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
         "exactQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 2.0 Generic license.",
         "author": "Mekkjp from Japan",
-        "capturedAt": "2026-07-18T19:44:12.089Z"
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "commercialCatalogReuseScope": "creative-commons-commercial-reuse"
       },
       "robotsEvidence": {
         "url": "https://commons.wikimedia.org/robots.txt",
@@ -53,12 +59,19 @@
         "note": "Only public /wiki/File HTML and the page-linked original image were read; no /w/ API endpoint was used."
       },
       "realPhotoEvidence": {
-        "status": "file-page-and-exif-confirmed-photograph",
-        "note": "File page states instance of photograph and records Apple iPhone 5 EXIF, exposure 1/20 sec, f/2.4, ISO 100."
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T20:09:35.422Z",
+        "reviewer": "Product agent",
+        "reviewMethod": "individual contact-sheet inspection",
+        "observation": "The package is cut off by the frame and photographed against a cluttered non-catalog background; a mechanical crop cannot restore the missing product area.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
       },
-      "localEvidenceImage": "data/raw/product-catalog/official-audit/commons-directed/evidence-images/commons-daddario-exl110-7.jpg",
-      "decision": "accepted",
-      "rejectionReasons": []
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-daddario-exl110-7.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "current-procurement-evidence-incomplete",
+        "visual-composition-unsuitable-for-product-card"
+      ]
     },
     {
       "auditId": "commons-ernie-ball-p02221",
@@ -78,7 +91,12 @@
         "httpStatus": 200,
         "modelPresent": true,
         "capturedAt": "2026-07-18T19:44:12.089Z",
-        "evidence": "Current official Ernie Ball shop page lists Regular Slinky 10-46, SKU P02221, price, and Shop Now."
+        "evidence": "Current official Ernie Ball shop page lists Regular Slinky 10-46, SKU P02221, price, and Shop Now.",
+        "purchaseUrl": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/6-string",
+        "availabilityStatus": "unverified",
+        "unitPrice": null,
+        "observedAt": "2026-07-18T19:44:12.089Z",
+        "proofLevel": "insufficient-current-purchase-proof"
       },
       "supplier": "Wikimedia Commons exact-SKU file + current brand procurement page",
       "capturedAt": "2026-07-18T19:44:12.089Z",
@@ -99,7 +117,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "exactQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
         "author": "Skimel",
-        "capturedAt": "2026-07-18T19:44:12.089Z"
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "commercialCatalogReuseScope": "creative-commons-commercial-reuse"
       },
       "robotsEvidence": {
         "url": "https://commons.wikimedia.org/robots.txt",
@@ -110,12 +129,19 @@
         "note": "Only public /wiki/File HTML and the page-linked original image were read; no /w/ API endpoint was used."
       },
       "realPhotoEvidence": {
-        "status": "file-page-and-exif-confirmed-photograph",
-        "note": "Own-work file page records image/jpeg plus camera EXIF including ISO 1061, 0.04-second exposure, f/2, and 3.4 mm focal length."
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T20:09:35.422Z",
+        "reviewer": "Product agent",
+        "reviewMethod": "individual contact-sheet inspection",
+        "observation": "The package occupies only part of a wider scene with unrelated background objects; cropping to a clean catalog composition would either retain clutter or remove product context.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg"
       },
-      "localEvidenceImage": "data/raw/product-catalog/official-audit/commons-directed/evidence-images/commons-ernie-ball-p02221.jpg",
-      "decision": "accepted",
-      "rejectionReasons": []
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-ernie-ball-p02221.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "current-procurement-evidence-incomplete",
+        "visual-composition-unsuitable-for-product-card"
+      ]
     },
     {
       "auditId": "commons-korg-ma-2",
@@ -135,7 +161,12 @@
         "httpStatus": 200,
         "modelPresent": true,
         "capturedAt": "2026-07-18T19:44:12.089Z",
-        "evidence": "Current official Korg product page identifies the MA-2 metronome."
+        "evidence": "Current official Korg product page identifies the MA-2 metronome.",
+        "purchaseUrl": "https://www.korg.com/us/products/tuners/ma_2/",
+        "availabilityStatus": "unverified",
+        "unitPrice": null,
+        "observedAt": "2026-07-18T19:44:12.089Z",
+        "proofLevel": "insufficient-current-purchase-proof"
       },
       "supplier": "Wikimedia Commons exact-SKU file + current brand procurement page",
       "capturedAt": "2026-07-18T19:44:12.089Z",
@@ -156,7 +187,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "exactQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
         "author": "Multicherry",
-        "capturedAt": "2026-07-18T19:44:12.089Z"
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "commercialCatalogReuseScope": "creative-commons-commercial-reuse"
       },
       "robotsEvidence": {
         "url": "https://commons.wikimedia.org/robots.txt",
@@ -167,12 +199,18 @@
         "note": "Only public /wiki/File HTML and the page-linked original image were read; no /w/ API endpoint was used."
       },
       "realPhotoEvidence": {
-        "status": "file-page-and-exif-confirmed-photograph",
-        "note": "Own-work file page records original camera timestamps and structured data depicting a Korg metronome."
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T20:09:35.422Z",
+        "reviewer": "Product agent",
+        "reviewMethod": "individual contact-sheet inspection",
+        "observation": "MA-2 Digital Metronome: the file appears photographic, but this audit lacks a concrete current purchase page with verified stock and price for the exact SKU.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/metronomes-contact-sheet.jpg"
       },
-      "localEvidenceImage": "data/raw/product-catalog/official-audit/commons-directed/evidence-images/commons-korg-ma-2.jpg",
-      "decision": "accepted",
-      "rejectionReasons": []
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-korg-ma-2.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "current-procurement-evidence-incomplete"
+      ]
     },
     {
       "auditId": "commons-boss-db-90",
@@ -192,7 +230,12 @@
         "httpStatus": 200,
         "modelPresent": true,
         "capturedAt": "2026-07-18T19:44:12.089Z",
-        "evidence": "Current official BOSS product page identifies the DB-90 Dr. Beat metronome."
+        "evidence": "Current official BOSS product page identifies the DB-90 Dr. Beat metronome.",
+        "purchaseUrl": "https://www.boss.info/us/products/db-90/",
+        "availabilityStatus": "unverified",
+        "unitPrice": null,
+        "observedAt": "2026-07-18T19:44:12.089Z",
+        "proofLevel": "insufficient-current-purchase-proof"
       },
       "supplier": "Wikimedia Commons exact-SKU file + current brand procurement page",
       "capturedAt": "2026-07-18T19:44:12.089Z",
@@ -213,7 +256,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "exactQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license.",
         "author": "Dhscommtech",
-        "capturedAt": "2026-07-18T19:44:12.089Z"
+        "capturedAt": "2026-07-18T19:44:12.089Z",
+        "commercialCatalogReuseScope": "creative-commons-commercial-reuse"
       },
       "robotsEvidence": {
         "url": "https://commons.wikimedia.org/robots.txt",
@@ -224,71 +268,17 @@
         "note": "Only public /wiki/File HTML and the page-linked original image were read; no /w/ API endpoint was used."
       },
       "realPhotoEvidence": {
-        "status": "file-page-and-exif-confirmed-photograph",
-        "note": "File description calls it a photograph of a BOSS Dr. Beat DB-90; EXIF records Canon EOS Digital Rebel, exposure 1/6 sec, f/10, ISO 400, 50 mm."
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T20:09:35.422Z",
+        "reviewer": "Product agent",
+        "reviewMethod": "individual contact-sheet inspection",
+        "observation": "Dr. Beat DB-90 Metronome: the file appears photographic, but this audit lacks a concrete current purchase page with verified stock and price for the exact SKU.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/metronomes-contact-sheet.jpg"
       },
-      "localEvidenceImage": "data/raw/product-catalog/official-audit/commons-directed/evidence-images/commons-boss-db-90.jpg",
-      "decision": "accepted",
-      "rejectionReasons": []
-    },
-    {
-      "auditId": "commons-boss-tu-80",
-      "category": "metronomes",
-      "brand": "BOSS",
-      "productName": "TU-80 Tuner & Metronome",
-      "modelOrSku": "TU-80",
-      "filePage": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg#Licensing",
-      "exactLicenseQuote": "I, the copyright holder of this work, release this work into the public domain. This applies worldwide.",
-      "author": "Tired time",
-      "photoEvidence": "Own-work file page identifies the pictured BOSS TU-80 Tuner & Metronome and supplies a full-resolution JPEG photograph.",
-      "procurementUrl": "https://www.boss.info/us/products/tu-80/",
-      "procurementEvidence": {
-        "officialProductUrl": "https://www.boss.info/us/products/tu-80/",
-        "httpStatus": 200,
-        "modelPresent": true,
-        "capturedAt": "2026-07-18T19:44:12.089Z",
-        "evidence": "Official BOSS TU-80 page remains online, but current purchase availability is not established."
-      },
-      "forceReject": "current-procurement-not-established",
-      "supplier": "Wikimedia Commons exact-SKU file + current brand procurement page",
-      "capturedAt": "2026-07-18T19:44:12.089Z",
-      "imageEvidence": {
-        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Tuner%26Metronome.jpg",
-        "filePageUrl": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
-        "capturedAt": "2026-07-18T19:44:12.089Z",
-        "width": 2940,
-        "height": 1884,
-        "longestEdge": 2940,
-        "format": "jpeg",
-        "bytes": 735239,
-        "sha256": "9326230d040faadc90d1e5cbb801ef56ae32979604513b9b99cdec3bd5ebf6da"
-      },
-      "rightsEvidence": {
-        "url": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg#Licensing",
-        "exactQuote": "I, the copyright holder of this work, release this work into the public domain. This applies worldwide.",
-        "author": "Tired time",
-        "capturedAt": "2026-07-18T19:44:12.089Z"
-      },
-      "robotsEvidence": {
-        "url": "https://commons.wikimedia.org/robots.txt",
-        "capturedAt": "2026-07-18T19:44:12.089Z",
-        "httpStatus": 200,
-        "fileHtmlAllowed": true,
-        "exactPathUsed": "/wiki/File:Tuner%26Metronome.jpg",
-        "note": "Only public /wiki/File HTML and the page-linked original image were read; no /w/ API endpoint was used."
-      },
-      "realPhotoEvidence": {
-        "status": "file-page-and-exif-confirmed-photograph",
-        "note": "Own-work file page identifies the pictured BOSS TU-80 Tuner & Metronome and supplies a full-resolution JPEG photograph."
-      },
-      "localEvidenceImage": "data/raw/product-catalog/official-audit/commons-directed/evidence-images/commons-boss-tu-80.jpg",
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-boss-db-90.jpg",
       "decision": "rejected",
       "rejectionReasons": [
-        "current-procurement-not-established"
+        "current-procurement-evidence-incomplete"
       ]
     }
   ]

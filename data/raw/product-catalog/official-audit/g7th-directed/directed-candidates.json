@@ -1,6 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-07-18T19:49:04.345Z",
+  "schemaVersion": 2,
+  "generatedAt": "2026-07-18T20:09:35.422Z",
+  "policy": "Directed candidates remain rejected until a concrete current purchase URL, status, stock state, and price are captured.",
   "candidates": [
     {
       "auditId": "g7th-heritage-71111",
@@ -15,7 +16,13 @@
         "mediaPageUrl": "https://www.g7th.com/heritage-guitar-wide-width-images",
         "productHttpStatus": 200,
         "mediaHttpStatus": 200,
-        "evidence": "Official current product page lists Heritage Guitar wide neck width; official media page labels the downloadable product shot SKU 71111; official Buy Online page lists it at £149 with BUY NOW."
+        "evidence": "Official current product page lists Heritage Guitar wide neck width; official media page labels the downloadable product shot SKU 71111; official Buy Online page lists it at £149 with BUY NOW.",
+        "purchaseUrl": "https://www.g7th.com/heritage-guitar-wide-neck-width",
+        "httpStatus": null,
+        "availabilityStatus": "unverified",
+        "unitPrice": null,
+        "observedAt": "2026-07-18T19:49:04.345Z",
+        "proofLevel": "insufficient-current-purchase-proof"
       },
       "imageEvidence": {
         "sourceUrl": "https://www.g7th.com/Images/uploaded/DEALER_SITE/PRODUCT_IMAGES/HERITAGE/GUITAR/Heritage_wide.jpg",
@@ -31,7 +38,8 @@
         "url": "https://www.g7th.com/introduction",
         "exactQuote": "Most of these have clipping paths to make the transfer to your own catalogues and websites simple.",
         "capturedAt": "2026-07-18T19:49:04.345Z",
-        "assessment": "Public dealer knowledge base explicitly provides downloadable product photography for transfer to catalogues and websites."
+        "assessment": "Public dealer knowledge base explicitly provides downloadable product photography for transfer to catalogues and websites.",
+        "commercialCatalogReuseScope": "explicit-catalog-transfer-language"
       },
       "robotsEvidence": {
         "url": "https://www.g7th.com/robots.txt",
@@ -41,12 +49,18 @@
         "note": "Public product, knowledge-base, and image paths are not disallowed; no transactional or internal path was accessed."
       },
       "realPhotoEvidence": {
-        "status": "embedded-metadata-and-human-reviewed-real-photo",
-        "note": "Official 3679×4496 JPEG contains EXIF and XMP create date/history derived from an original photographic document; human review shows irregular metal reflections, engraving depth, and soft physical shadow."
+        "status": "not-qualified",
+        "reviewedAt": "2026-07-18T20:09:35.422Z",
+        "reviewer": "Product agent",
+        "reviewMethod": "individual contact-sheet inspection",
+        "observation": "Heritage Guitar Capo (wide neck width): embedded metadata and visible material detail support a photograph, but no current exact-SKU purchase offer with stock and price was captured.",
+        "contactSheet": "data/raw/product-catalog/official-audit/review/capos-contact-sheet.jpg"
       },
-      "localEvidenceImage": "data/raw/product-catalog/official-audit/g7th-directed/evidence-images/g7th-heritage-71111.jpg",
-      "decision": "accepted",
-      "rejectionReasons": []
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/g7th-directed/evidence-images/g7th-heritage-71111.jpg",
+      "decision": "rejected",
+      "rejectionReasons": [
+        "current-procurement-evidence-incomplete"
+      ]
     }
   ]
 }

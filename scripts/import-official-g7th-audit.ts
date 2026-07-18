@@ -13,6 +13,14 @@ const OUT = path.join(
   "official-audit",
   "g7th-directed",
 );
+const EVIDENCE_CACHE = path.join(
+  ROOT,
+  ".agent-runtime",
+  "product-media-audit-cache",
+  "official-audit",
+  "g7th-directed",
+  "evidence-images",
+);
 const imageUrl =
   "https://www.g7th.com/Images/uploaded/DEALER_SITE/PRODUCT_IMAGES/HERITAGE/GUITAR/Heritage_wide.jpg";
 const productUrl = "https://www.g7th.com/heritage-guitar-wide-neck-width";
@@ -66,9 +74,13 @@ if (/Disallow:\s*\/heritage-guitar-wide/i.test(robots.text)) {
 if (!xmp.includes("xmp:CreateDate=") || !metadata.exif) {
   rejectionReasons.push("embedded-photo-origin-metadata-missing");
 }
+rejectionReasons.push(
+  "individual-visual-review-required",
+  "current-procurement-evidence-incomplete",
+);
 
-await mkdir(path.join(OUT, "evidence-images"), { recursive: true });
-const local = path.join(OUT, "evidence-images", "g7th-heritage-71111.jpg");
+await mkdir(EVIDENCE_CACHE, { recursive: true });
+const local = path.join(EVIDENCE_CACHE, "g7th-heritage-71111.jpg");
 await writeFile(local, image);
 const candidate = {
   auditId: "g7th-heritage-71111",
@@ -113,7 +125,7 @@ const candidate = {
       "Public product, knowledge-base, and image paths are not disallowed; no transactional or internal path was accessed.",
   },
   realPhotoEvidence: {
-    status: "embedded-metadata-and-human-reviewed-real-photo",
+    status: "pending-individual-visual-review",
     note:
       "Official 3679×4496 JPEG contains EXIF and XMP create date/history derived from an original photographic document; human review shows irregular metal reflections, engraving depth, and soft physical shadow.",
   },

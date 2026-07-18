@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-07-18T19:54:23.605Z",
+  "schemaVersion": 2,
+  "generatedAt": "2026-07-18T20:09:35.422Z",
   "status": "BLOCKED",
   "policy": {
     "minimumAcceptedTotal": 101,
@@ -14,53 +14,48 @@
   "acquisition": {
     "officialSourcesAudited": 29,
     "jadeOfficialProductsInSitemap": 186,
-    "candidatesAudited": 173,
-    "accepted": 126,
-    "rejected": 47,
+    "candidatesAudited": 126,
+    "accepted": 0,
+    "rejected": 126,
     "categorySummary": {
       "guitar-strings": {
-        "auditedCandidates": 23,
+        "auditedCandidates": 10,
         "sourceLongestEdgeAtLeast1600": 10,
-        "accepted": 10,
-        "rejected": 13,
-        "distinctAuditedSources": 8,
-        "acceptedShortfallFrom20": 10
+        "accepted": 0,
+        "rejected": 10,
+        "acceptedShortfallFrom20": 20
       },
       "picks": {
-        "auditedCandidates": 17,
+        "auditedCandidates": 16,
         "sourceLongestEdgeAtLeast1600": 16,
-        "accepted": 16,
-        "rejected": 1,
-        "distinctAuditedSources": 10,
-        "acceptedShortfallFrom20": 4
+        "accepted": 0,
+        "rejected": 16,
+        "acceptedShortfallFrom20": 20
       },
       "capos": {
-        "auditedCandidates": 30,
+        "auditedCandidates": 20,
         "sourceLongestEdgeAtLeast1600": 20,
-        "accepted": 20,
-        "rejected": 10,
-        "distinctAuditedSources": 10,
-        "acceptedShortfallFrom20": 0
+        "accepted": 0,
+        "rejected": 20,
+        "acceptedShortfallFrom20": 20
       },
       "metronomes": {
-        "auditedCandidates": 13,
-        "sourceLongestEdgeAtLeast1600": 6,
-        "accepted": 5,
-        "rejected": 8,
-        "distinctAuditedSources": 8,
-        "acceptedShortfallFrom20": 15
+        "auditedCandidates": 5,
+        "sourceLongestEdgeAtLeast1600": 5,
+        "accepted": 0,
+        "rejected": 5,
+        "acceptedShortfallFrom20": 20
       },
       "cases-storage": {
-        "auditedCandidates": 90,
-        "sourceLongestEdgeAtLeast1600": 79,
-        "accepted": 75,
-        "rejected": 15,
-        "distinctAuditedSources": 13,
-        "acceptedShortfallFrom20": 0
+        "auditedCandidates": 75,
+        "sourceLongestEdgeAtLeast1600": 75,
+        "accepted": 0,
+        "rejected": 75,
+        "acceptedShortfallFrom20": 20
       }
     }
   },
-  "blocker": "The total may meet 101, but one or more required categories have fewer than 20 strictly qualified official real-photo candidates. products.json and the import path remain untouched.",
+  "blocker": "No retained candidate currently passes every visual, rights, procurement, resolution, and exact-SKU gate. The per-category quota is therefore unmet; products.json and database/import paths remain untouched.",
   "contactSheets": {
     "guitar-strings": "data/raw/product-catalog/official-audit/review/guitar-strings-contact-sheet.jpg",
     "picks": "data/raw/product-catalog/official-audit/review/picks-contact-sheet.jpg",
@@ -69,5 +64,5 @@
     "cases-storage": "data/raw/product-catalog/official-audit/review/cases-storage-contact-sheet.jpg"
   },
   "catalogReady": false,
-  "unlockCondition": "Obtain a new supplier, affiliate, dealer, or press feed whose agreement explicitly grants commercial catalog-image reuse and which supplies enough exact-SKU real photographs at >=1600 px to close every category gap; alternatively obtain written authorization for an already-audited needs-auth source."
+  "unlockCondition": "Capture exact-SKU current purchase evidence (specific URL, HTTP status, in-stock status, and price), retain explicit commercial catalog reuse rights, and record an individual visual decision proving a complete real-camera product photograph at >=1600 px. At least 20 accepted items are required in every category and at least 101 total."
 }

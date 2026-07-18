@@ -12,6 +12,13 @@ const OUT = path.join(
   "product-catalog",
   "official-audit",
 );
+const EVIDENCE_CACHE = path.join(
+  ROOT,
+  ".agent-runtime",
+  "product-media-audit-cache",
+  "official-audit",
+  "evidence-images",
+);
 const ACQUIRED_AT = new Date().toISOString();
 
 const JADE_BASE = "https://www.jademcaustralia.com.au";
@@ -495,7 +502,7 @@ async function makeContactSheet(category, candidates) {
   return path.relative(ROOT, output).replaceAll("\\", "/");
 }
 
-await mkdir(path.join(OUT, "evidence-images"), { recursive: true });
+await mkdir(EVIDENCE_CACHE, { recursive: true });
 
 const robotsEvidence = await Promise.all(
   sources.map(async (source) => {
@@ -580,8 +587,7 @@ for (const [index, entry] of selected.entries()) {
   const fileExt = metadata.format === "jpeg" ? "jpg" : metadata.format || "bin";
   const auditId = `jade-${String(index + 1).padStart(3, "0")}-${slug(entry.title)}`;
   const evidencePath = path.join(
-    OUT,
-    "evidence-images",
+    EVIDENCE_CACHE,
     `${auditId}.${fileExt}`,
   );
   await writeFile(evidencePath, buffer);

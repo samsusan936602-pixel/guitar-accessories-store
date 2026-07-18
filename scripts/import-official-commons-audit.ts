@@ -13,6 +13,14 @@ const OUT = path.join(
   "official-audit",
   "commons-directed",
 );
+const EVIDENCE_CACHE = path.join(
+  ROOT,
+  ".agent-runtime",
+  "product-media-audit-cache",
+  "official-audit",
+  "commons-directed",
+  "evidence-images",
+);
 const capturedAt = new Date().toISOString();
 const commonsRobotsUrl = "https://commons.wikimedia.org/robots.txt";
 
@@ -361,7 +369,7 @@ async function fetchBuffer(url) {
   throw new Error(`Unreachable retry state for ${url}`);
 }
 
-await mkdir(path.join(OUT, "evidence-images"), { recursive: true });
+await mkdir(EVIDENCE_CACHE, { recursive: true });
 const commonsRobots = await fetchText(commonsRobotsUrl);
 const starStart = commonsRobots.text.indexOf("User-agent: *");
 const nextAgent = commonsRobots.text.indexOf("\nUser-agent:", starStart + 1);
@@ -389,8 +397,7 @@ for (const record of records) {
   )?.[1]?.replaceAll("&amp;", "&");
   if (!imageUrl) throw new Error(`Original-file link missing: ${record.filePage}`);
   const cachedPath = path.join(
-    OUT,
-    "evidence-images",
+    EVIDENCE_CACHE,
     `${record.auditId}.jpg`,
   );
   let buffer;
@@ -403,8 +410,7 @@ for (const record of records) {
   const format = metadata.format ?? "bin";
   const extension = format === "jpeg" ? "jpg" : format;
   const localPath = path.join(
-    OUT,
-    "evidence-images",
+    EVIDENCE_CACHE,
     `${record.auditId}.${extension}`,
   );
   await writeFile(localPath, buffer);
@@ -421,6 +427,10 @@ for (const record of records) {
     rejectionReasons.push("official-procurement-page-model-not-confirmed");
   }
   if (record.forceReject) rejectionReasons.push(record.forceReject);
+  rejectionReasons.push(
+    "individual-visual-review-required",
+    "current-procurement-evidence-incomplete",
+  );
 
   candidates.push({
     ...record,
@@ -462,8 +472,9 @@ for (const record of records) {
         "Only public /wiki/File HTML and the page-linked original image were read; no /w/ API endpoint was used.",
     },
     realPhotoEvidence: {
-      status: "file-page-and-exif-confirmed-photograph",
-      note: record.photoEvidence,
+      status: "pending-individual-visual-review",
+      note:
+        `${record.photoEvidence} This is source evidence only and does not constitute an acceptance decision.`,
     },
     localEvidenceImage: path
       .relative(ROOT, localPath)

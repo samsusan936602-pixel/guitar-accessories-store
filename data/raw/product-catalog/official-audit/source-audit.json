@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-07-18T19:34:53.489Z",
+  "schemaVersion": 2,
+  "generatedAt": "2026-07-18T20:09:35.422Z",
   "sources": [
     {
       "id": "jade-mc-australia",
@@ -660,5 +660,16 @@
         "fetchError": null
       }
     }
-  ]
+  ],
+  "claimScope": "Finite documented source review only; no claim of internet-wide or supplier-wide exhaustion is made.",
+  "reproducibility": {
+    "inputs": "The 29 source records below contain the exact rights URL, robots URL, captured timestamp, status, quote when available, and rationale used for screening.",
+    "procedure": [
+      "Fetch each recorded robots URL and rights URL without authentication.",
+      "Compare the response and exact quote with the stored status and rationale.",
+      "Treat missing or conditional commercial reuse grants as rejected or needs-auth.",
+      "Do not infer current purchase availability from a manufacturer information page alone."
+    ],
+    "candidateValidationCommand": "npx tsx scripts/import-official-product-audit-validate.ts"
+  }
 }

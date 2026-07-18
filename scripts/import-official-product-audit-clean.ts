@@ -1,5 +1,5 @@
 // @ts-nocheck -- executable Node audit utility; runtime validation is authoritative.
-import { readFile, readdir, rm } from "node:fs/promises";
+import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 
 const ROOT = process.cwd();
@@ -10,70 +10,55 @@ const AUDIT_ROOT = path.resolve(
   "product-catalog",
   "official-audit",
 );
-const rejected = JSON.parse(
-  await readFile(path.join(AUDIT_ROOT, "rejected-manifest.json"), "utf8"),
-);
-const accepted = JSON.parse(
-  await readFile(path.join(AUDIT_ROOT, "accepted-manifest.json"), "utf8"),
+const CACHE_ROOT = path.resolve(
+  ROOT,
+  ".agent-runtime",
+  "product-media-audit-cache",
+  "official-audit",
 );
 
-function assertAuditPath(candidatePath) {
-  const resolved = path.resolve(ROOT, candidatePath);
-  if (!resolved.startsWith(`${AUDIT_ROOT}${path.sep}`)) {
-    throw new Error(`Refusing out-of-scope removal: ${resolved}`);
+async function main() {
+  const candidates = JSON.parse(
+    await readFile(path.join(AUDIT_ROOT, "candidates.json"), "utf8"),
+  ).candidates;
+  let bytes = 0;
+  const missing = [];
+
+  for (const candidate of candidates) {
+    const resolved = path.resolve(ROOT, candidate.localEvidenceImage ?? "");
+    if (
+      resolved !== CACHE_ROOT &&
+      !resolved.startsWith(CACHE_ROOT + path.sep)
+    ) {
+      missing.push(`${candidate.auditId}: evidence is outside ignored cache`);
+      continue;
+    }
+    try {
+      bytes += (await stat(resolved)).size;
+    } catch {
+      missing.push(`${candidate.auditId}: evidence file is missing`);
+    }
   }
-  return resolved;
+
+  console.log(
+    JSON.stringify(
+      {
+        mode: "non-destructive-cache-audit",
+        cacheRoot: path.relative(ROOT, CACHE_ROOT).replaceAll("\\", "/"),
+        referencedFiles: candidates.length,
+        referencedBytes: bytes,
+        missing,
+        note:
+          "Evidence files are intentionally preserved for validator SHA/dimension checks; downloaded originals are not tracked by Git.",
+      },
+      null,
+      2,
+    ),
+  );
+  if (missing.length) process.exitCode = 1;
 }
 
-let removedRejected = 0;
-for (const candidate of rejected.candidates) {
-  if (!candidate.localEvidenceImage) continue;
-  await rm(assertAuditPath(candidate.localEvidenceImage), { force: true });
-  removedRejected += 1;
-}
-
-const retainedOriginals = new Set(
-  accepted.candidates
-    .map((candidate) => candidate.localEvidenceImage)
-    .filter(Boolean)
-    .map((candidatePath) => path.resolve(ROOT, candidatePath)),
-);
-let removedStale = 0;
-for (const directory of [
-  path.join(AUDIT_ROOT, "evidence-images"),
-  path.join(AUDIT_ROOT, "commons-directed", "evidence-images"),
-  path.join(AUDIT_ROOT, "g7th-directed", "evidence-images"),
-]) {
-  for (const entry of await readdir(directory, { withFileTypes: true })) {
-    if (!entry.isFile()) continue;
-    const full = assertAuditPath(path.join(directory, entry.name));
-    if (retainedOriginals.has(full)) continue;
-    await rm(full, { force: true });
-    removedStale += 1;
-  }
-}
-
-for (const category of [
-  "guitar-strings",
-  "picks",
-  "capos",
-  "metronomes",
-  "cases-storage",
-]) {
-  await rm(assertAuditPath(
-    `data/raw/product-catalog/official-audit/${category}-contact-sheet.jpg`,
-  ), { force: true });
-}
-
-console.log(
-  JSON.stringify(
-    {
-      auditRoot: AUDIT_ROOT,
-      removedRejectedOriginals: removedRejected,
-      removedStaleOrUnreferencedOriginals: removedStale,
-      removedDuplicateTopLevelContactSheets: 5,
-    },
-    null,
-    2,
-  ),
-);
+main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});

@@ -60,18 +60,15 @@ audit.candidates.push(
 );
 audit.acquisition.candidatesAudited = audit.candidates.length;
 
-const photoEvidenceByCategory = {
-  "guitar-strings":
-    "Human review of the official-image contact sheet shows photographed flexible packaging with irregular film creases, specular highlights, and physical pack overlap; these are not flat artwork exports.",
-  picks:
-    "Human review of the official-image contact sheet shows physical picks with soft cast shadows, surface reflections, edge thickness, or photographed blister-pack glare.",
-  capos:
-    "Human review of the official-image contact sheet shows physical metal/wood parts with irregular specular reflections, material texture, joint depth, and soft cast shadows.",
-  metronomes:
-    "Human review of the official-image contact sheet shows physical assemblies with photographed metal reflections, clear plastic depth, mechanical gaps, and soft cast shadows.",
-  "cases-storage":
-    "Human review of the official-image contact sheet shows physical fabric weave/creases, zipper and seam depth, hardware reflections, wood grain, or soft stand/hanger shadows.",
-};
+const visualReview = JSON.parse(
+  await readFile(
+    path.join(AUDIT_DIR, "review", "visual-decisions.json"),
+    "utf8",
+  ),
+);
+const visualByAuditId = new Map(
+  visualReview.decisions.map((decision) => [decision.auditId, decision]),
+);
 
 const byHash = Map.groupBy(
   audit.candidates,
@@ -98,6 +95,7 @@ for (const candidate of audit.candidates) {
     candidate.imageEvidence.sha256,
   );
   const mismatch = categoryMismatch(candidate);
+  const visualDecision = visualByAuditId.get(candidate.auditId);
   const rejectionReasons = isDirected
     ? [...(candidate.rejectionReasons ?? [])]
     : [];
@@ -115,15 +113,13 @@ for (const candidate of audit.candidates) {
   }
   if (mismatch) rejectionReasons.push("category-mismatch-not-storage-product");
 
-  if (!isDirected) {
-    candidate.realPhotoEvidence = {
-      status: resolutionPass && !mismatch ? "human-reviewed-real-photo" : "not-qualified",
-      reviewedAt,
-      reviewer: "Product agent and Site Controller parallel contact-sheet review",
-      note: photoEvidenceByCategory[candidate.category],
-      contactSheet:
-        `data/raw/product-catalog/official-audit/review/${candidate.category}-contact-sheet.jpg`,
-    };
+  if (!visualDecision) {
+    rejectionReasons.push("missing-individual-visual-decision");
+  } else if (
+    visualDecision.visualDecision !== "accepted" ||
+    visualDecision.cameraOrigin !== "verified-photograph"
+  ) {
+    rejectionReasons.push("individual-visual-review-not-accepted");
   }
   candidate.decision = rejectionReasons.length ? "rejected" : "accepted";
   candidate.rejectionReasons = rejectionReasons;
@@ -184,23 +180,6 @@ audit.contactSheets = Object.fromEntries(
     `data/raw/product-catalog/official-audit/review/${category}-contact-sheet.jpg`,
   ]),
 );
-
-const decisions = {
-  schemaVersion: 1,
-  generatedAt: reviewedAt,
-  reviewer: "Product agent and Site Controller",
-  decisions: audit.candidates.map((candidate) => ({
-    auditId: candidate.auditId,
-    sku: candidate.modelOrSku,
-    category: candidate.category,
-    dimensions:
-      `${candidate.imageEvidence.width}x${candidate.imageEvidence.height}`,
-    imageSha256: candidate.imageEvidence.sha256,
-    decision: candidate.decision,
-    realPhotoEvidence: candidate.realPhotoEvidence,
-    rejectionReasons: candidate.rejectionReasons,
-  })),
-};
 
 const report = `# Official real-product media audit
 
@@ -268,10 +247,6 @@ await Promise.all([
       null,
       2,
     )}\n`,
-  ),
-  writeFile(
-    path.join(AUDIT_DIR, "review", "visual-decisions.json"),
-    `${JSON.stringify(decisions, null, 2)}\n`,
   ),
   writeFile(path.join(AUDIT_DIR, "BLOCKED.md"), report),
 ]);
