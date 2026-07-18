@@ -42,6 +42,7 @@ The storefront brand is `Common Chord`. Source creators, photographed trademarks
 Every accepted image must:
 
 - come from an item-level landing page that states its license;
+- be a real camera photograph of a physical product, with source-page evidence that supports that classification;
 - use CC0, Public Domain, CC BY, or CC BY-SA terms that allow commercial reuse;
 - be at least 800 pixels on one axis;
 - visibly depict the assigned accessory category;
@@ -50,6 +51,8 @@ Every accepted image must:
 - be downloaded from the original asset URL, never from a search thumbnail or proxy.
 
 CC BY and CC BY-SA images record that auto-orientation, resizing, cropping when necessary for ordinary framing, and WebP conversion occurred. CC BY-SA attribution and license information must remain available in the catalog manifest and storefront attribution surface. No watermark or logo is removed.
+
+AI-generated images, AI background replacement, generative fill, 3D renders, illustrations, composites that alter the product, and placeholders are prohibited. Permitted processing is limited to auto-orientation, non-generative resizing, white-canvas padding, ordinary non-destructive framing, and format conversion.
 
 ## Ecommerce image system
 

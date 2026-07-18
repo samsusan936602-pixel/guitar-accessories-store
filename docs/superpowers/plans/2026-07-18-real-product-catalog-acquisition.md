@@ -45,6 +45,7 @@
 15. Primary product images use a 1600×1600 pure-white canvas, show the complete product centered at normally 72–88% canvas fill, and contain no unrelated props, decorative scene, text overlay, or promotional badge.
 16. Every SKU has a unique primary image. Lifestyle images may appear only as secondary media.
 17. Product cards and primary detail media use a square container with `object-contain`; runtime image errors must not silently display a repeated category hero as though it were the product.
+18. Every accepted image is a real camera photograph of a physical product and records `photoAuthenticity: "camera-photograph"` plus evidence from the item-level source page. AI-generated imagery, generative fill, AI background replacement, 3D renders, illustrations, and placeholders are rejected.
 
 ---
 
