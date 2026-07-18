@@ -1,0 +1,2187 @@
+{
+  "generatedAt": "2026-07-18T17:31:36.205Z",
+  "source": "Commons-owned og:image preview URLs declared directly by item-level Wikimedia Commons file pages",
+  "reviewOnly": true,
+  "productionUseAllowed": false,
+  "originalVerificationPolicy": "Only visual-pass candidates may proceed to original-file download, >=1600px verification, and hash capture.",
+  "localReviewCache": "C:\\Users\\app\\AppData\\Local\\Temp\\common-chord-product-image-review",
+  "sheets": [
+    {
+      "categorySlug": "guitar-strings",
+      "candidateCount": 40,
+      "contactSheet": "review/guitar-strings-contact-sheet.jpg",
+      "candidates": [
+        {
+          "candidateId": "guitar-strings-001",
+          "reviewImageBasis": "previously cached verified original",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-002",
+          "reviewImageBasis": "previously cached verified original",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-003",
+          "reviewImageBasis": "previously cached verified original",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-004",
+          "reviewImageBasis": "previously cached verified original",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-005",
+          "reviewImageBasis": "previously cached verified original",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-006",
+          "reviewImageBasis": "previously cached verified original",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-007",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-008",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-009",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-010",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-011",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-012",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-013",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-014",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-015",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-016",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-017",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-018",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-019",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-020",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-021",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-022",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-023",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-024",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-025",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-026",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-027",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-028",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-029",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-030",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-031",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "duplicate-landing-url-and-wrong-category"
+          ],
+          "removedFromCandidates": true
+        },
+        {
+          "candidateId": "guitar-strings-032",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-033",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-034",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-035",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-036",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-037",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-038",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-039",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "guitar-strings-040",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        }
+      ]
+    },
+    {
+      "categorySlug": "picks",
+      "candidateCount": 30,
+      "contactSheet": "review/picks-contact-sheet.jpg",
+      "candidates": [
+        {
+          "candidateId": "picks-001",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-002",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-003",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-004",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-005",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-006",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-007",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-008",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-009",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-010",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-011",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-012",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-013",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-014",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-015",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-016",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-017",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-018",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-019",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-020",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-021",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-022",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-023",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-024",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-025",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-026",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-027",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-028",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-029",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "picks-030",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        }
+      ]
+    },
+    {
+      "categorySlug": "capos",
+      "candidateCount": 40,
+      "contactSheet": "review/capos-contact-sheet.jpg",
+      "candidates": [
+        {
+          "candidateId": "capos-001",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-002",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-003",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-004",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-005",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-006",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-007",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-008",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-009",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-010",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-011",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-012",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-013",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-014",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-015",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-016",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-017",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-018",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-019",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-020",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-021",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-022",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-023",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-024",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-025",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-026",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-027",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-028",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-029",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-030",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-031",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-032",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-033",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-034",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-035",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-036",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-037",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-038",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-039",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "capos-040",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "lifestyle-or-performance-scene",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        }
+      ]
+    },
+    {
+      "categorySlug": "metronomes",
+      "candidateCount": 27,
+      "contactSheet": "review/metronomes-contact-sheet.jpg",
+      "candidates": [
+        {
+          "candidateId": "metronomes-001",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-002",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-003",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-004",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-005",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-006",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-007",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-008",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-009",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-010",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-011",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-012",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-013",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-014",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-015",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-016",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-017",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-018",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-019",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-020",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-021",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-022",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-023",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-024",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-025",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-026",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "metronomes-027",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "subject-occupancy-outside-72-to-88-percent-or-background-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        }
+      ]
+    },
+    {
+      "categorySlug": "cases-storage",
+      "candidateCount": 40,
+      "contactSheet": "review/cases-storage-contact-sheet.jpg",
+      "candidates": [
+        {
+          "candidateId": "cases-storage-001",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-002",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-003",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-004",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-005",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-006",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-007",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-008",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-009",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-010",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-011",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-012",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-013",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-014",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-015",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-016",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-017",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-018",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-019",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-020",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-021",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-022",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-023",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-024",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-025",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-026",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-027",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-028",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-029",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-030",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-031",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-032",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-033",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-034",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-035",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-036",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-037",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-038",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-039",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        },
+        {
+          "candidateId": "cases-storage-040",
+          "reviewImageBasis": "item-page-declared Commons og:image preview; review only",
+          "visualStatus": "reject",
+          "acceptedForNormalization": false,
+          "rejectionReasons": [
+            "not-ecommerce-primary-image",
+            "not-an-isolated-ecommerce-product-shot",
+            "background-or-composition-not-clean-white",
+            "visible-brand-text-extraneous-elements-or-product-not-complete"
+          ]
+        }
+      ]
+    }
+  ],
+  "visualReview": {
+    "reviewedAt": "2026-07-18T17:54:09.176Z",
+    "reviewer": "Product Agent",
+    "criteria": "Camera photograph; white/near-white clean background; complete isolated product; no props, promo text, watermark, or prominent third-party mark; 72-88% subject occupancy; unique SKU depiction.",
+    "passCounts": {
+      "guitar-strings": 0,
+      "picks": 0,
+      "capos": 0,
+      "metronomes": 0,
+      "cases-storage": 0
+    },
+    "shortfalls": {
+      "guitar-strings": 26,
+      "picks": 26,
+      "capos": 26,
+      "metronomes": 26,
+      "cases-storage": 26
+    }
+  }
+}
