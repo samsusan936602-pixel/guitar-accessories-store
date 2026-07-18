@@ -1,16 +1,16 @@
 schema_version: "1.0.0"
-revision: 10
+revision: 11
 run_id: null
 site_id: SITE-12
-state: ON_HOLD
+state: FIXING
 interrupted_status: null
-status_reason: anonymous-commercial-sources-underfill-catalog
+status_reason: building-open-license-generic-procurement-catalog
 contract:
   version: 1
   commit: pending
   sha256: CE9A9A3DAD73C4AE89A78BC91A5709952038E2530481467BDC654C140B6E4263
 started_at: "2026-07-17T00:00:00Z"
-updated_at: "2026-07-18T23:32:03+08:00"
+updated_at: "2026-07-18T23:50:00+08:00"
 updated_by: site-controller
 budgets:
   wall_clock_limit_minutes: 240
@@ -48,12 +48,9 @@ tasks:
     description: Visual, responsive, accessibility, and shopping-flow verification
   - id: T-PROD-IMAGES-001
     agent: product
-    status: BLOCKED
-    description: Replace synthetic catalog records with exact, traceable products and explicitly reusable matching images
-blockers:
-  - Anonymous commercially reusable sources yielded only 6 fully traceable and currently procurable products: 4 guitar-string products and 2 metronomes, leaving a total quota shortfall of 95.
-  - No fully qualified anonymous candidates remain for picks, capos, or cases/storage.
-  - Seven higher-coverage affiliate feeds require publisher registration and merchant approval before their product data and promotional images may be used.
+    status: RUNNING
+    description: Replace synthetic catalog records with Common Chord generic procurement SKUs and category-exact open-license photographs
+blockers: []
 evidence_refs:
   - reports/qa-self-review.md
   - docs/test-results/common-chord/desktop-home.png

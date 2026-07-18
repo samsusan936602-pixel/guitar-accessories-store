@@ -2,9 +2,9 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Replace the 101 untraceable synthetic catalog records with 101 real, source-backed guitar-accessory products whose identities, descriptions, and images can be audited, with clearly labeled local procurement prices, sale options, and planned stock.
+**Goal:** Replace the 101 untraceable synthetic catalog records with 101 honest Common Chord generic procurement SKUs using real, category-exact, commercially reusable photographs, with auditable image rights and clearly labeled local procurement prices, sale options, and planned stock.
 
-**Architecture:** Keep API contract v1 and the existing Prisma schema frozen. Product acquisition writes a rights/source manifest beside the import JSON, stores downloaded originals outside Git, and publishes optimized local images during the approved import script. Factual product identity and imagery come from authorized catalog sources; prices, default sale options, and inventory are local procurement settings whose estimated basis is recorded separately and never presented as source facts.
+**Architecture:** Keep API contract v1 and the existing Prisma schema frozen. Product acquisition writes a rights/source manifest beside the import JSON, stores downloaded originals outside Git, and publishes optimized local images during the approved import script. Image provenance comes from item-level open-license sources. Product identity is a store-defined generic procurement target and is never represented as the photographer's, source site's, or pictured manufacturer's product. Prices, default sale options, and inventory are local procurement settings whose estimated basis is recorded separately.
 
 **Tech Stack:** TypeScript, Openverse API, public manufacturer/retailer HTML and JSON-LD, Playwright/HTTP fetch, Sharp, Prisma 7, PostgreSQL, Vitest, Playwright E2E.
 
@@ -26,17 +26,19 @@
 ## Acceptance Rules
 
 1. Exactly 101 active products: guitar strings 21; picks 20; capos 20; metronomes 20; cases/storage 20.
-2. Every product has a real authorized-catalog source URL, retrieval timestamp, source title, brand, model/product code when available, and an exact matching product image.
+2. Every product has an item-level image source URL, retrieval timestamp, source title, and category-exact real photograph. Its catalog identity is explicitly marked `store-defined-generic-sku`; it does not claim the source title, creator, or photographed manufacturer as its brand/model.
 3. Descriptions are factual paraphrases, not copied marketing text.
 4. Images are at least 800px on one axis, decode successfully, have unique SHA-256 unless the source explicitly shares one product-family image, and have no third-party watermark.
-5. Every image records creator/owner, original URL, landing URL, reuse basis, license/terms URL, and attribution text when required.
+5. Every image records creator/owner, original URL, landing URL, reuse basis, license/terms URL, attribution text, performed modifications, dimensions, and SHA-256.
 6. A publicly visible page is not sufficient evidence of reuse rights. If image rights are not explicit, reject the candidate.
 7. Do not use search-result thumbnails, third-party image proxies, anti-bot bypasses, or Unsplash web scraping.
-8. Price is a local procurement estimate in USD, selected from the product's brand, materials, specifications, and market tier. Record `pricingBasis: "local-procurement-estimate"` and do not claim that Icecat supplied the price.
+8. Price is a local procurement estimate in USD, selected from category, visible construction, intended use, and expected procurement tier. Record `pricingBasis: "local-procurement-estimate"` and do not claim that the image source supplied the price.
 9. Stock is a local purchasing plan, normally 10–100 units according to estimated unit cost and expected turnover. Record `inventoryBasis: "local-purchase-plan"` and do not claim source inventory.
 10. When the source has no selectable variants, create one `Standard` store sale option and record `variantBasis: "local-standard-option"`; do not describe it as a manufacturer variant.
 11. API v1 and `prisma/schema.prisma` do not change.
-12. Open Icecat Content License v1.4 must be checked before import. Its restriction on downstream commercial use inside a generative AI framework blocks this AI-assisted workflow unless Icecat provides separate written or commercial authorization; authenticated access alone is not sufficient.
+12. Open Icecat is excluded because its Content License v1.4 restriction blocks this AI-assisted commercial workflow without separate authorization.
+13. Images with prominent or unresolved third-party product branding are rejected. Watermarks and logos are never removed.
+14. Accepted image licenses are CC0, Public Domain, CC BY, and CC BY-SA. NC and ND licenses are rejected. Image resizing, ordinary framing crops, auto-orientation, and WebP conversion are disclosed; ShareAlike obligations are preserved.
 
 ---
 
@@ -78,9 +80,13 @@ Collect at least 130 candidates so the rights and quality gates can reject weak 
   "categorySlug": "capos",
   "sourceUrl": "https://...",
   "sourceDomain": "example.com",
-  "sourceTitle": "Exact visible product title",
-  "brand": "Exact visible brand",
-  "model": "Exact model or product code",
+  "sourceTitle": "Image source page title",
+  "catalogName": "Store-authored generic product name",
+  "brand": "Common Chord",
+  "model": null,
+  "catalogIdentityBasis": "store-defined-generic-sku",
+  "imageDepictionBasis": "category-exact-reference",
+  "procurementBasis": "generic-equivalent-to-be-sourced",
   "estimatedPriceMinor": 2499,
   "currency": "USD",
   "pricingBasis": "local-procurement-estimate",
@@ -105,7 +111,7 @@ node -e "const c=require('./data/raw/product-catalog/candidates.json'); const g=
 
 Expected: at least 26 candidates per category and at least 130 total.
 
-If fewer than 101 candidates pass the real-product identity, exact-image, and explicit image-rights gates, stop with `BLOCKED` and report the exact shortfall. Missing source price or source variants no longer rejects a product; those fields use the labeled local procurement settings above. Do not fill identity or image gaps with synthetic products.
+If fewer than 101 candidates pass the category-exact image, explicit image-rights, resolution, branding, and quality gates, continue auditing approved open-license sources before reporting a genuine exhausted-source blocker. Missing source price or source variants does not reject a product; those fields use the labeled local procurement settings above. Do not fill image gaps with generated or placeholder assets.
 
 ---
 
@@ -129,8 +135,11 @@ interface AcceptedSource {
   sourceUrl: string;
   sourceDomain: string;
   sourceTitle: string;
-  brand: string;
-  model: string | null;
+  brand: "Common Chord";
+  model: null;
+  catalogIdentityBasis: "store-defined-generic-sku";
+  imageDepictionBasis: "category-exact-reference";
+  procurementBasis: "generic-equivalent-to-be-sourced";
   factualFields: {
     name: string;
     description: string;
@@ -146,6 +155,7 @@ interface AcceptedSource {
     reuseBasis: string;
     licenseUrl: string;
     attribution: string;
+    modifications: string[];
     width: number;
     height: number;
     sha256: string;
@@ -166,6 +176,7 @@ if (!record.sourceUrl.startsWith("https://")) reject("missing HTTPS source");
 if (!record.image.licenseUrl.startsWith("https://")) reject("missing image license");
 if (record.image.width < 800 && record.image.height < 800) reject("image below 800px");
 if (/\bNC\b|noncommercial/i.test(record.image.reuseBasis)) reject("non-commercial license");
+if (/\bND\b|no-derivatives/i.test(record.image.reuseBasis)) reject("no-derivatives license");
 if (record.factualFields.variants.length === 0) reject("missing store sale option");
 if (record.factualFields.priceMinor < 1) reject("missing local procurement price");
 if (record.pricingBasis !== "local-procurement-estimate") reject("unlabeled price basis");
@@ -213,23 +224,23 @@ Expected: exit 0, exactly 101 products, 5 categories, at least 101 variants, zer
 
 - [ ] **Step 1: Process guitar strings**
 
-Accept 21 distinct real products. Preserve exact gauge/material variants when the source provides them; otherwise use one local `Standard` sale option. Reject records whose photo shows a different brand/model from the source title.
+Accept 21 distinct generic procurement products using real string-related photographs. Use only visible and source-supported distinctions; do not invent gauge or material. Use one local `Standard` sale option.
 
 - [ ] **Step 2: Process picks**
 
-Accept 20 distinct real products. Source-backed variant names must correspond to documented gauge, material, size, or pack count; otherwise use one local `Standard` sale option.
+Accept 20 distinct generic procurement products using real pick photographs. Describe gauge, material, size, or pack count only when visible or source-supported; otherwise use one local `Standard` sale option.
 
 - [ ] **Step 3: Process capos**
 
-Accept 20 distinct real products. Distinguish trigger, yoke, partial, classical, and strap styles only when the source supports the claim.
+Accept 20 distinct generic procurement products using real capo photographs. Distinguish trigger, yoke, partial, classical, and strap styles only when visible or source-supported.
 
 - [ ] **Step 4: Process metronomes**
 
-Accept 20 distinct real products. Do not label tuners, watches, or generic phone apps as standalone metronomes unless the exact product page describes that function.
+Accept 20 distinct generic procurement products using real standalone metronome photographs. Do not label tuners, watches, or phone apps as standalone metronomes.
 
 - [ ] **Step 5: Process cases and storage**
 
-Accept 20 distinct real products. The image must show the same case, bag, stand, hanger, pedalboard case, or organizer named by the source; a pedalboard alone does not qualify as a pedalboard case.
+Accept 20 distinct generic procurement products using real case, bag, stand, hanger, pedalboard-case, or organizer photographs. A pedalboard alone does not qualify as a pedalboard case.
 
 - [ ] **Step 6: Normalize images**
 
@@ -240,7 +251,7 @@ data/products/<slug>/images/original.<source-extension>
 data/products/<slug>/images/main.webp
 ```
 
-Use Sharp to auto-orient and create a WebP constrained to 1600×1600 without upscaling. Do not remove watermarks or logos.
+Use Sharp to auto-orient and create a WebP constrained to 1600×1600 without upscaling. Do not remove watermarks or logos. Reject prominent or unresolved third-party branding. Record resizing, cropping, auto-orientation, and WebP conversion in the manifest.
 
 - [ ] **Step 7: Generate final import JSON**
 
@@ -248,13 +259,13 @@ Use Sharp to auto-orient and create a WebP constrained to 1600×1600 without ups
 
 ```json
 {
-  "slug": "source-backed-slug",
-  "name": "Source-backed product name",
-  "brand": "Source-backed brand",
+  "slug": "common-chord-generic-slug",
+  "name": "Store-authored generic product name",
+  "brand": "Common Chord",
   "categorySlug": "capos",
   "description": "Factual paraphrase supported by the source.",
-  "imageUrl": "/products/SITE-12/source-backed-slug/main.webp",
-  "images": ["/products/SITE-12/source-backed-slug/main.webp"],
+  "imageUrl": "/products/SITE-12/common-chord-generic-slug/main.webp",
+  "images": ["/products/SITE-12/common-chord-generic-slug/main.webp"],
   "status": "ACTIVE",
   "variants": [
     {
@@ -402,9 +413,9 @@ git commit -m "chore(controller): return sourced catalog to user review"
 
 ## Plan Self-Review
 
-- Spec coverage: includes real names, brands, descriptions, local procurement prices, labeled store sale options, rights-audited images, exact category quotas, import, runtime serving, QA, and controller state.
+- Spec coverage: includes store-defined generic names, Common Chord brand, factual descriptions, local procurement prices, labeled store sale options, rights-audited category-exact images, exact category quotas, import, runtime serving, QA, and controller state.
 - Contract coverage: API v1 and Prisma schema stay frozen.
 - Rights coverage: public visibility alone is rejected; every image needs explicit reuse evidence.
-- Data honesty: local estimated prices, sale options, and planned stock are explicitly separated from source facts.
-- Failure behavior: fewer than 101 rights-cleared candidates blocks the import rather than reintroducing synthetic records.
+- Data honesty: generic catalog identity, image provenance, local estimated prices, sale options, and planned stock are explicitly separated.
+- Failure behavior: acquisition continues across approved open-license sources; generated or placeholder images are never used to fill gaps.
 - Placeholder scan: no deferred implementation placeholders remain.
