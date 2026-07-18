@@ -36,6 +36,7 @@
 9. Stock is a local purchasing plan, normally 10–100 units according to estimated unit cost and expected turnover. Record `inventoryBasis: "local-purchase-plan"` and do not claim source inventory.
 10. When the source has no selectable variants, create one `Standard` store sale option and record `variantBasis: "local-standard-option"`; do not describe it as a manufacturer variant.
 11. API v1 and `prisma/schema.prisma` do not change.
+12. Open Icecat Content License v1.4 must be checked before import. Its restriction on downstream commercial use inside a generative AI framework blocks this AI-assisted workflow unless Icecat provides separate written or commercial authorization; authenticated access alone is not sufficient.
 
 ---
 

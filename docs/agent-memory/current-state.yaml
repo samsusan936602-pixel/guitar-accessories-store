@@ -1,5 +1,5 @@
 schema_version: "1.0.0"
-revision: 6
+revision: 7
 site_id: SITE-12
 state: ON_HOLD
 fact_policy:
@@ -71,13 +71,14 @@ verified_facts:
       - reports/qa-self-review.md
   - fact_id: FACT-CATALOG-SOURCE-001
     category: data
-    statement: The requested 101-record exact real-product catalog replacement is blocked because no audited source currently satisfies the combined requirements for current USD price, source-backed variants, exact matching imagery, and explicit commercial-compatible image reuse rights.
-    last_verified_at: "2026-07-18T02:06:02+08:00"
+    statement: Authenticated Open Icecat access was verified and the full English index was audited, but no products may be accepted for this AI-assisted commercial catalog under Open Content License v1.4; 16 records passed identity and image checks before all 16 were rejected by the license gate.
+    last_verified_at: "2026-07-18T14:10:00+08:00"
     evidence_refs:
       - data/raw/product-catalog/source-audit.json
       - data/raw/product-catalog/candidates.json
     invalidated_by:
-      - Verified access to an authorized catalog feed or equivalent written product-image syndication permission
+      - Separate written or commercial authorization from Icecat covering this AI-assisted commercial workflow
+      - A replacement source whose terms explicitly permit AI-assisted commercial catalog preparation
 volatile_state_policy:
   storage: .agent-runtime/<run-id>/
   expires_when: The corresponding run ends or is superseded by a new run.
@@ -87,5 +88,5 @@ operational_state_policy:
 structural_state_policy:
   storage: docs/agent-memory/current-state.yaml
   expires_when: A related decision is formally superseded or its evidence becomes invalid.
-last_verified_at: "2026-07-18T02:06:02+08:00"
+last_verified_at: "2026-07-18T14:10:00+08:00"
 updated_by: site-controller
