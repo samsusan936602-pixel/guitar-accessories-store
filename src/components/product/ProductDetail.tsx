@@ -42,30 +42,34 @@ export function ProductDetail({ product }: ProductDetailProps) {
   return (
     <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
       <div className="space-y-4 lg:col-span-7">
-        <div className="relative aspect-[4/5] overflow-hidden rounded-lg bg-[var(--paper-strong)]">
-          <ProductImage
-            src={product.imageUrl}
-            alt={product.name}
-            categorySlug={product.categorySlug}
-            sizes="(min-width: 1024px) 58vw, 100vw"
-            className="object-cover"
-            priority
-          />
+        <div className="aspect-square overflow-hidden rounded-lg border border-[var(--line)] bg-white p-5">
+          <div className="relative h-full w-full">
+            <ProductImage
+              src={product.imageUrl}
+              alt={product.name}
+              categorySlug={product.categorySlug}
+              sizes="(min-width: 1024px) 58vw, 100vw"
+              className="object-contain"
+              priority
+            />
+          </div>
         </div>
         {product.images && product.images.length > 1 && (
           <div className="flex gap-3 overflow-x-auto pb-1">
             {product.images.map((image, index) => (
               <div
                 key={`${image}-${index}`}
-                className="relative h-20 w-20 shrink-0 overflow-hidden rounded-md border border-[var(--line)] bg-[var(--paper-strong)]"
+                className="aspect-square w-20 shrink-0 overflow-hidden rounded-md border border-[var(--line)] bg-white p-2"
               >
-                <ProductImage
-                  src={image}
-                  alt={`${product.name}, view ${index + 1}`}
-                  categorySlug={product.categorySlug}
-                  sizes="80px"
-                  className="object-cover"
-                />
+                <div className="relative h-full w-full">
+                  <ProductImage
+                    src={image}
+                    alt={`${product.name}, view ${index + 1}`}
+                    categorySlug={product.categorySlug}
+                    sizes="80px"
+                    className="object-contain"
+                  />
+                </div>
               </div>
             ))}
           </div>

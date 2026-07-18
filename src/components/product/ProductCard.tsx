@@ -11,14 +11,16 @@ export function ProductCard({ product }: { product: Product }) {
 
   return (
     <Link href={`/products/${product.slug}`} className="group block rounded-lg">
-      <div className="relative aspect-[4/5] overflow-hidden rounded-lg bg-[var(--paper-strong)]">
-        <ProductImage
-          src={product.imageUrl}
-          alt={product.name}
-          categorySlug={product.categorySlug}
-          sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
-          className="object-cover transition-transform duration-500 group-hover:scale-[1.025]"
-        />
+      <div className="aspect-square overflow-hidden rounded-lg border border-[var(--line)] bg-white p-4">
+        <div className="relative h-full w-full">
+          <ProductImage
+            src={product.imageUrl}
+            alt={product.name}
+            categorySlug={product.categorySlug}
+            sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
+            className="object-contain transition-transform duration-500 group-hover:scale-[1.025]"
+          />
+        </div>
       </div>
       <div className="mt-4 space-y-1">
         <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--terracotta)]">
