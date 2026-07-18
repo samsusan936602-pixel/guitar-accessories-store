@@ -1,16 +1,143 @@
 {
-  "auditedAt": "2026-07-18T01:57:36+08:00",
+  "auditedAt": "2026-07-18T13:26:52+08:00",
   "status": "BLOCKED",
-  "feasibility": {
-    "requiredTotal": 101,
-    "requiredCategoryQuotas": {
+  "source": {
+    "name": "Open Icecat",
+    "domain": "data.icecat.biz",
+    "access": "authenticated",
+    "authenticationEvidence": {
+      "credentialSource": "user-provided screenshots",
+      "credentialsPersisted": false,
+      "credentialsLogged": false,
+      "categoriesList": {
+        "url": "https://data.icecat.biz/export/freexml/refs/CategoriesList.xml.gz",
+        "httpStatus": 200,
+        "compressedBytes": 31026969,
+        "storage": "OS temporary directory only"
+      },
+      "filesIndex": {
+        "url": "https://data.icecat.biz/export/freexml/EN/files.index.xml.gz",
+        "httpStatus": 200,
+        "compressedBytes": 272982009,
+        "generated": "20260717062001",
+        "storage": "OS temporary directory only"
+      },
+      "qualifiedProductXmlRequests": {
+        "requested": 20,
+        "http200": 20
+      }
+    },
+    "reuseBasis": {
+      "type": "Open Icecat reuse subject to the Open Content License and authenticated API terms",
+      "requestDocumentation": "https://iceclog.com/manual-for-icecat-json-product-requests/",
+      "fairUsePolicy": "https://iceclog.com/open-icecat-fair-use-policy/",
+      "notes": "The audit used the authenticated Free XML reference and product feeds conservatively. Authentication establishes access, but does not replace the product-level gates for a current USD price and a source-backed variant."
+    }
+  },
+  "scope": {
+    "screeningMinimum": {
+      "total": 130,
+      "perCategory": 26
+    },
+    "requiredAcceptedTotal": 101,
+    "requiredAcceptedCategoryQuotas": {
       "guitar-strings": 21,
       "picks": 20,
       "capos": 20,
       "metronomes": 20,
       "cases-storage": 20
     },
-    "candidateCounts": {
+    "imageRule": "HighPic is present and max(HighPicWidth, HighPicHeight) is at least 800 pixels.",
+    "classificationRule": "Use exact English Icecat category names first; include broader categories only when a conservative title/model keyword inspection proves the record is a guitar case, bag, holder, stand, or storage product."
+  },
+  "categoryMapping": {
+    "guitar-strings": [
+      {
+        "icecatCategoryId": 2742,
+        "icecatCategoryName": "Musical Instrument Strings",
+        "classification": "possible; product-level guitar relevance still required"
+      }
+    ],
+    "picks": [
+      {
+        "icecatCategoryId": 2701,
+        "icecatCategoryName": "Guitar Picks",
+        "classification": "exact"
+      }
+    ],
+    "capos": [
+      {
+        "icecatCategoryId": 6455,
+        "icecatCategoryName": "String Capos",
+        "classification": "exact"
+      }
+    ],
+    "metronomes": [
+      {
+        "icecatCategoryId": 2482,
+        "icecatCategoryName": "Metronomes",
+        "classification": "exact"
+      }
+    ],
+    "cases-storage": [
+      {
+        "icecatCategoryId": 7954,
+        "icecatCategoryName": "Guitar Holders",
+        "classification": "exact"
+      },
+      {
+        "icecatCategoryId": 6467,
+        "icecatCategoryName": "String Musical Instrument Cases",
+        "classification": "possible; product-level guitar relevance still required"
+      }
+    ]
+  },
+  "excludedBroadCategories": [
+    {
+      "icecatCategoryId": 6448,
+      "icecatCategoryName": "Musical Instrument Stands & Mounts",
+      "reason": "No guitar, acoustic, classical, electric, bass, or ukulele signal appeared in the index title/model inspection."
+    },
+    {
+      "icecatCategoryId": 2846,
+      "icecatCategoryName": "Audio Equipment Cases",
+      "reason": "No guitar, acoustic, classical, electric, bass, or ukulele signal appeared in the index title/model inspection."
+    }
+  ],
+  "coverage": {
+    "rawPossibleRecords": {
+      "guitar-strings": 4,
+      "picks": 0,
+      "capos": 0,
+      "metronomes": 0,
+      "cases-storage": 36,
+      "total": 40
+    },
+    "highImageAtLeast800": {
+      "guitar-strings": 1,
+      "picks": 0,
+      "capos": 0,
+      "metronomes": 0,
+      "cases-storage": 19,
+      "total": 20
+    },
+    "sampledProductXml": {
+      "guitar-strings": 1,
+      "picks": 0,
+      "capos": 0,
+      "metronomes": 0,
+      "cases-storage": 19,
+      "total": 20
+    },
+    "exactTitleBrandModel": {
+      "guitar-strings": 1,
+      "picks": 0,
+      "capos": 0,
+      "metronomes": 0,
+      "cases-storage": 19,
+      "total": 20
+    },
+    "currentUsdPrice": {
       "guitar-strings": 0,
       "picks": 0,
       "capos": 0,
@@ -18,173 +145,52 @@
       "cases-storage": 0,
       "total": 0
     },
-    "shortfall": {
+    "sourceBackedVariant": {
+      "guitar-strings": 0,
+      "picks": 0,
+      "capos": 0,
+      "metronomes": 0,
+      "cases-storage": 0,
+      "total": 0
+    },
+    "accepted": {
+      "guitar-strings": 0,
+      "picks": 0,
+      "capos": 0,
+      "metronomes": 0,
+      "cases-storage": 0,
+      "total": 0
+    }
+  },
+  "shortfalls": {
+    "rawScreeningPoolAgainst26Each": {
+      "guitar-strings": 22,
+      "picks": 26,
+      "capos": 26,
+      "metronomes": 26,
+      "cases-storage": 0
+    },
+    "rawScreeningPoolAgainst130Total": 90,
+    "imageQualifiedPoolAgainst26Each": {
+      "guitar-strings": 25,
+      "picks": 26,
+      "capos": 26,
+      "metronomes": 26,
+      "cases-storage": 7
+    },
+    "imageQualifiedPoolAgainst130Total": 110,
+    "acceptedAgainstRequiredQuotas": {
       "guitar-strings": 21,
       "picks": 20,
       "capos": 20,
       "metronomes": 20,
-      "cases-storage": 20,
-      "total": 101
+      "cases-storage": 20
     },
-    "gateCounts": {
-      "domainsAudited": 13,
-      "catalogPathsAllowedByRobots": 10,
-      "factualDataUseAllowed": 3,
-      "explicitOpenOrBrandSyndicationImageBasis": 4,
-      "completeProductFactsWithUsdPriceAndVariants": 0,
-      "exactProductImageWithOriginalAndLandingUrls": 0,
-      "allGatesPassed": 0
-    },
-    "blockingConclusion": "No record currently closes every required gate: real product source URL, exact title/brand/model, current USD price, source-backed variant, exact-product image original and landing URLs, and explicit commercial-compatible reuse evidence. Public visibility was not treated as image permission, and no synthetic or generic records were added.",
-    "credentialOrSourceOptions": [
-      "Provide valid Open Icecat registered-user/API credentials and confirm the applicable Open Content License scope for each exact image; the audited Free XML endpoint currently returns HTTP 401.",
-      "Complete page-by-page G7th verification for capos using its official brand-syndication Knowledge Base, including individual USD prices, model/SKU variants, and exact original image URLs.",
-      "Obtain written manufacturer or authorized distributor image-syndication permission for guitar strings, picks, metronomes, and cases/storage, together with a factual catalog feed containing current USD prices and variants."
-    ]
+    "acceptedAgainst101Total": 101,
+    "fieldShortfallsAmong20ImageQualifiedRecords": {
+      "currentUsdPrice": 20,
+      "sourceBackedVariant": 20
+    }
   },
-  "sources": [
-  {
-    "domain": "api.openverse.org",
-    "robotsUrl": "https://api.openverse.org/robots.txt",
-    "robotsCheckedAt": "2026-07-18T01:52:02+08:00",
-    "catalogPathsAllowed": false,
-    "termsUrl": "https://openverse.org/terms",
-    "factualDataUse": "forbidden",
-    "imageReuse": "open-license",
-    "requestDelayMs": 3000,
-    "notes": "Rejected for this crawl. Current robots.txt says User-agent: * Disallow: /v1/images/ and /v1/audio/. One diagnostic image query returned zero results before the robots response was retrieved; no further API requests were made. Openverse indexes item-level open-license metadata, but each item still requires license and exact-product verification. Evidence: https://api.openverse.org/robots.txt ; https://openverse.org/terms"
-  },
-  {
-    "domain": "commons.wikimedia.org",
-    "robotsUrl": "https://commons.wikimedia.org/robots.txt",
-    "robotsCheckedAt": "2026-07-18T01:50:31+08:00",
-    "catalogPathsAllowed": true,
-    "termsUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
-    "factualDataUse": "allowed",
-    "imageReuse": "open-license",
-    "requestDelayMs": 5000,
-    "notes": "Eligible only for individually reviewed /wiki/File: landing pages. Current robots.txt disallows /w/, /api/, and /wiki/Special: paths, including search; those paths were not crawled. Wikimedia content is licensed item by item, so the file page must prove a commercial-compatible license and exact product match. Commons does not provide the required current USD product price and source-backed variants, so it cannot independently form a catalog candidate. Evidence: https://commons.wikimedia.org/robots.txt ; https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
-  },
-  {
-    "domain": "data.icecat.biz",
-    "robotsUrl": "https://data.icecat.biz/robots.txt",
-    "robotsCheckedAt": "2026-07-18T01:55:49+08:00",
-    "catalogPathsAllowed": true,
-    "termsUrl": "https://icecat.biz/en/menu/service",
-    "factualDataUse": "allowed",
-    "imageReuse": "open-license",
-    "requestDelayMs": 3000,
-    "notes": "Conditionally eligible only through documented Open Icecat APIs under the Open Content License. robots.txt returned HTTP 404, while the public Free XML index endpoint returned HTTP 401 with a Basic-auth challenge. No credentials were invented or requested, so no catalog content was accessed. Icecat terms grant automated access to free Open Icecat content via documented APIs, but registered-user and license terms apply; current price coverage is also not established. Evidence: https://data.icecat.biz/robots.txt ; https://data.icecat.biz/export/freexml/EN/files.index.xml ; https://icecat.biz/en/menu/service"
-  },
-  {
-    "domain": "www.sweetwater.com",
-    "robotsUrl": "https://www.sweetwater.com/robots.txt",
-    "robotsCheckedAt": "2026-07-18T01:53:14+08:00",
-    "catalogPathsAllowed": true,
-    "termsUrl": "https://www.sweetwater.com/about/terms-of-use.php",
-    "factualDataUse": "forbidden",
-    "imageReuse": "forbidden",
-    "requestDelayMs": 1500,
-    "notes": "Rejected despite ordinary product pages not being globally disallowed by robots.txt. Terms prohibit automatic or manual harvesting, using site materials to build a database/information base, and reproducing, downloading, storing, or transmitting site content without prior written consent. No image syndication license was found. Evidence: https://www.sweetwater.com/robots.txt ; https://www.sweetwater.com/about/terms-of-use.php"
-  },
-  {
-    "domain": "www.guitarcenter.com",
-    "robotsUrl": "https://www.guitarcenter.com/robots.txt",
-    "robotsCheckedAt": "2026-07-18T01:53:17+08:00",
-    "catalogPathsAllowed": false,
-    "termsUrl": "https://www.guitarcenter.com/pages/terms-of-use",
-    "factualDataUse": "forbidden",
-    "imageReuse": "forbidden",
-    "requestDelayMs": 3000,
-    "notes": "Rejected. Current robots.txt disallows /pdp/, /productdetail-page, /product-detail-page, and /dynamic-page/detail-page/product-detail-page. Terms grant only a limited license to view content and incidental browser/cache copies; no republication or image reuse right is granted. Evidence: https://www.guitarcenter.com/robots.txt ; https://www.guitarcenter.com/pages/terms-of-use"
-  },
-  {
-    "domain": "www.daddario.com",
-    "robotsUrl": "https://www.daddario.com/robots.txt",
-    "robotsCheckedAt": "2026-07-18T01:53:20+08:00",
-    "catalogPathsAllowed": true,
-    "termsUrl": "https://www.daddario.com/en-eu/policies/terms-of-service",
-    "factualDataUse": "forbidden",
-    "imageReuse": "forbidden",
-    "requestDelayMs": 3000,
-    "notes": "Rejected. robots.txt permits public product HTML, but the March 2026 terms prohibit framing, mirroring, scraping, or data-mining by robots or other methods and prohibit unapproved commercial use. Site photographs and images are company content and may not be downloaded, displayed, or used on other websites or commercially without approval. Evidence: https://www.daddario.com/robots.txt ; https://www.daddario.com/en-eu/policies/terms-of-service"
-  },
-  {
-    "domain": "www.ernieball.com",
-    "robotsUrl": "https://www.ernieball.com/robots.txt",
-    "robotsCheckedAt": "2026-07-18T01:53:23+08:00",
-    "catalogPathsAllowed": true,
-    "termsUrl": "https://www.ernieball.com/assets/slinky/rules.html",
-    "factualDataUse": "unclear",
-    "imageReuse": "forbidden",
-    "requestDelayMs": 3000,
-    "notes": "Rejected. robots.txt only disallows /admin and /dev, but the located Ernie Ball site-use terms cover the Slinky service rather than clearly authorizing catalog extraction. They state site material is protected and may be downloaded only for personal, non-commercial use; modification, republication, public display, derivative works, and distribution are prohibited. No brand-syndication grant was found. Evidence: https://www.ernieball.com/robots.txt ; https://www.ernieball.com/assets/slinky/rules.html"
-  },
-  {
-    "domain": "www.jimdunlop.com",
-    "robotsUrl": "https://www.jimdunlop.com/robots.txt",
-    "robotsCheckedAt": "2026-07-18T01:53:26+08:00",
-    "catalogPathsAllowed": true,
-    "termsUrl": "https://www.jimdunlop.com/legal/",
-    "factualDataUse": "forbidden",
-    "imageReuse": "forbidden",
-    "requestDelayMs": 10000,
-    "notes": "Rejected. Product pages are not globally disallowed, but the current robots.txt assigns a 10-second crawl delay to the named AI/crawler group. Dunlop legal terms say all textual and graphical content is company property and may be viewed, copied, printed, or used solely for personal, informational, non-commercial purposes. That does not permit this commercial catalog or image republication. Evidence: https://www.jimdunlop.com/robots.txt ; https://www.jimdunlop.com/legal/"
-  },
-  {
-    "domain": "www.g7th.com",
-    "robotsUrl": "https://www.g7th.com/robots.txt",
-    "robotsCheckedAt": "2026-07-18T01:53:39+08:00",
-    "catalogPathsAllowed": true,
-    "termsUrl": "https://www.g7th.com/terms-conditions",
-    "factualDataUse": "allowed",
-    "imageReuse": "brand-syndication",
-    "requestDelayMs": 3000,
-    "notes": "Potentially eligible for capos only. Product pages are allowed, while dynamic combination and category-product endpoints are disallowed and were not crawled. G7th's official Knowledge Base explicitly offers downloadable product images for transfer to a user's own catalogues and websites and descriptions for composing catalogue copy; its terms state USD prices are available. No candidate was admitted yet because an individual record still needs a verified USD price, source-backed variant/model, exact original image URL, and matching landing page. Evidence: https://www.g7th.com/robots.txt ; https://www.g7th.com/terms-conditions ; https://www.g7th.com/introduction"
-  },
-  {
-    "domain": "www.korg.com",
-    "robotsUrl": "https://www.korg.com/robots.txt",
-    "robotsCheckedAt": "2026-07-18T01:53:42+08:00",
-    "catalogPathsAllowed": false,
-    "termsUrl": "https://www.korg.com/us/corporate/termsofuse/",
-    "factualDataUse": "unclear",
-    "imageReuse": "unclear",
-    "requestDelayMs": 3000,
-    "notes": "Rejected under the strict gate. The robots URL returned KORG's HTML 404 page rather than usable robots directives, so automated catalog-path permission could not be established. Terms say all website content, design, and structure is owned, controlled, or licensed by KORG and protected by copyright and trademark law, but provide no catalog or image syndication grant. Evidence: https://www.korg.com/robots.txt ; https://www.korg.com/us/corporate/termsofuse/"
-  },
-  {
-    "domain": "www.boss.info",
-    "robotsUrl": "https://www.boss.info/robots.txt",
-    "robotsCheckedAt": "2026-07-18T01:54:05+08:00",
-    "catalogPathsAllowed": true,
-    "termsUrl": "https://www.boss.info/us/terms_of_use/",
-    "factualDataUse": "forbidden",
-    "imageReuse": "forbidden",
-    "requestDelayMs": 3000,
-    "notes": "Rejected. robots.txt allows many localized product pages but disallows search and some product/support paths. BOSS/Roland terms state site content is proprietary, grant no implied license, prohibit reproduction/distribution without written permission, and prohibit commercial exploitation of content except when expressly permitted by its provider. No such permission was found for product images. Evidence: https://www.boss.info/robots.txt ; https://www.boss.info/us/terms_of_use/"
-  },
-  {
-    "domain": "on-stage.com",
-    "robotsUrl": "https://on-stage.com/robots.txt",
-    "robotsCheckedAt": "2026-07-18T01:54:08+08:00",
-    "catalogPathsAllowed": true,
-    "termsUrl": "https://on-stage.com/terms-conditions",
-    "factualDataUse": "forbidden",
-    "imageReuse": "forbidden",
-    "requestDelayMs": 3000,
-    "notes": "Rejected despite ordinary catalog pages being allowed by robots.txt. Terms expressly deny any right to collect product listings, descriptions, or prices, prohibit data-mining/robots/extraction tools, and prohibit copying, downloading, posting, distributing, or modifying site images and other materials without prior written consent. Evidence: https://on-stage.com/robots.txt ; https://on-stage.com/terms-conditions"
-  },
-  {
-    "domain": "www.thomannmusic.com",
-    "robotsUrl": "https://www.thomannmusic.com/robots.txt",
-    "robotsCheckedAt": "2026-07-18T01:54:11+08:00",
-    "catalogPathsAllowed": true,
-    "termsUrl": "https://www.thomannmusic.com/compinfo_imprint.html",
-    "factualDataUse": "unclear",
-    "imageReuse": "forbidden",
-    "requestDelayMs": 3000,
-    "notes": "Rejected under the strict gate. robots.txt allows ordinary product pages but blocks many parameterized, classified, and localized paths. Thomann's legal notice says website content is copyright protected, all rights are reserved by Thomann or its suppliers/manufacturers, and use outside copyright-law boundaries requires express permission. No factual-data syndication or image-reuse grant was found. Evidence: https://www.thomannmusic.com/robots.txt ; https://www.thomannmusic.com/compinfo_imprint.html"
-  }
-  ]
+  "blockingConclusion": "Authenticated Open Icecat access is working, but the conservative target pool has only 40 raw records and 20 records with a HighPic of at least 800 pixels. The image-qualified product XML records provide exact titles, suppliers/brands, and models, but none provides a current USD price or an explicit source-backed variant field. No record passes every admission gate, so candidates.json remains empty."
 }
