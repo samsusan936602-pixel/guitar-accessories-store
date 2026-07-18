@@ -1,16 +1,16 @@
 schema_version: "1.0.0"
-revision: 8
+revision: 9
 run_id: null
 site_id: SITE-12
-state: ON_HOLD
+state: FIXING
 interrupted_status: null
-status_reason: open-icecat-license-incompatible-with-ai-assisted-commercial-catalog
+status_reason: auditing-alternative-commercially-reusable-product-sources
 contract:
   version: 1
   commit: pending
   sha256: CE9A9A3DAD73C4AE89A78BC91A5709952038E2530481467BDC654C140B6E4263
 started_at: "2026-07-17T00:00:00Z"
-updated_at: "2026-07-18T14:10:00+08:00"
+updated_at: "2026-07-18T14:16:45+08:00"
 updated_by: site-controller
 budgets:
   wall_clock_limit_minutes: 240
@@ -48,12 +48,9 @@ tasks:
     description: Visual, responsive, accessibility, and shopping-flow verification
   - id: T-PROD-IMAGES-001
     agent: product
-    status: BLOCKED
+    status: RUNNING
     description: Replace synthetic catalog records with exact, traceable products and explicitly reusable matching images
-blockers:
-  - Open Icecat Content License v1.4 restricts downstream commercial use of its content inside a generative AI framework, so authenticated access does not authorize this AI-assisted catalog workflow.
-  - The authenticated catalog scan found only 16 identity-and-image-qualified records before the license rejection, leaving the five-category requirement under-covered.
-  - Progress requires separate written or commercial authorization from Icecat for this workflow, or another source whose license explicitly permits AI-assisted commercial catalog preparation.
+blockers: []
 evidence_refs:
   - reports/qa-self-review.md
   - docs/test-results/common-chord/desktop-home.png
