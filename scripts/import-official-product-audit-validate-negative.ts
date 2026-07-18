@@ -333,6 +333,85 @@ async function main() {
       "accepted evidence is not bound to source-audit response snapshots",
     );
 
+    const supplierTampered = await loadDocuments();
+    const supplierBase = supplierTampered.rejected.candidates.find(
+      (candidate) =>
+        candidate.auditId.startsWith("jade-") &&
+        candidate.imageEvidence.longestEdge >= 1600 &&
+        candidate.procurementEvidence.proofLevel ===
+          "current-price-and-stock",
+    );
+    const supplierAccepted = markAccepted(
+      supplierTampered,
+      supplierBase,
+    );
+    bindAcceptedEvidence(supplierTampered, supplierAccepted);
+    supplierAccepted.supplier = "伪造供应商";
+    const supplierTamperedDir = path.join(
+      tempRoot,
+      "supplier-binding-tampered",
+    );
+    await writeFixture(supplierTamperedDir, supplierTampered);
+    expectRejected(
+      runValidator(supplierTamperedDir),
+      "accepted supplier does not match bound source-audit supplier",
+    );
+
+    const duplicateSource = await loadDocuments();
+    const duplicateSourceBase = duplicateSource.rejected.candidates.find(
+      (candidate) =>
+        candidate.auditId.startsWith("jade-") &&
+        candidate.imageEvidence.longestEdge >= 1600 &&
+        candidate.procurementEvidence.proofLevel ===
+          "current-price-and-stock",
+    );
+    const duplicateSourceAccepted = markAccepted(
+      duplicateSource,
+      duplicateSourceBase,
+    );
+    bindAcceptedEvidence(duplicateSource, duplicateSourceAccepted);
+    const boundSource = duplicateSource.sources.sources.find(
+      (source) =>
+        source.id === duplicateSourceAccepted.evidenceBindings.sourceAuditId,
+    );
+    duplicateSource.sources.sources.push(structuredClone(boundSource));
+    const duplicateSourceDir = path.join(tempRoot, "duplicate-source-id");
+    await writeFixture(duplicateSourceDir, duplicateSource);
+    expectRejected(
+      runValidator(duplicateSourceDir),
+      "source-audit contains duplicate source id",
+    );
+
+    const duplicateSnapshot = await loadDocuments();
+    const duplicateSnapshotBase = duplicateSnapshot.rejected.candidates.find(
+      (candidate) =>
+        candidate.auditId.startsWith("jade-") &&
+        candidate.imageEvidence.longestEdge >= 1600 &&
+        candidate.procurementEvidence.proofLevel ===
+          "current-price-and-stock",
+    );
+    const duplicateSnapshotAccepted = markAccepted(
+      duplicateSnapshot,
+      duplicateSnapshotBase,
+    );
+    bindAcceptedEvidence(duplicateSnapshot, duplicateSnapshotAccepted);
+    const snapshotSource = duplicateSnapshot.sources.sources.find(
+      (source) =>
+        source.id === duplicateSnapshotAccepted.evidenceBindings.sourceAuditId,
+    );
+    snapshotSource.evidenceSnapshots.push(
+      structuredClone(snapshotSource.evidenceSnapshots[0]),
+    );
+    const duplicateSnapshotDir = path.join(
+      tempRoot,
+      "duplicate-snapshot-id",
+    );
+    await writeFixture(duplicateSnapshotDir, duplicateSnapshot);
+    expectRejected(
+      runValidator(duplicateSnapshotDir),
+      "source-audit contains duplicate snapshot id",
+    );
+
     const replaced = await loadDocuments();
     const replacementBases = replaced.rejected.candidates.filter(
       (candidate) =>
@@ -398,6 +477,9 @@ async function main() {
             "rejected record moved into accepted manifest",
             "same product/image duplicated under a new auditId",
             "forged rights/procurement metadata without response snapshots",
+            "candidate supplier changed after source binding",
+            "duplicate source-audit source id",
+            "duplicate snapshot id within one source",
             "local evidence image replaced after manifest capture",
           ],
           positiveFixtures: [

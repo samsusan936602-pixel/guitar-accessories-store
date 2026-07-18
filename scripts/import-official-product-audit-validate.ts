@@ -36,6 +36,11 @@ function duplicateIds(rows) {
     .filter((id) => seen.has(id) || !seen.add(id));
 }
 
+function duplicateValues(values) {
+  const seen = new Set();
+  return values.filter((value) => seen.has(value) || !seen.add(value));
+}
+
 function normalizeIdentity(value) {
   return String(value ?? "")
     .normalize("NFKC")
@@ -124,6 +129,28 @@ async function main() {
   const sourceById = new Map(
     (sourcesDoc.sources ?? []).map((source) => [source.id, source]),
   );
+  const duplicateSourceIds = duplicateValues(
+    (sourcesDoc.sources ?? []).map((source) => source.id),
+  );
+  if (duplicateSourceIds.length) {
+    errors.push(
+      `source-audit contains duplicate source id: ${
+        [...new Set(duplicateSourceIds)].join(", ")
+      }`,
+    );
+  }
+  for (const source of sourcesDoc.sources ?? []) {
+    const duplicateSnapshotIds = duplicateValues(
+      (source.evidenceSnapshots ?? []).map((snapshot) => snapshot.id),
+    );
+    if (duplicateSnapshotIds.length) {
+      errors.push(
+        `source-audit contains duplicate snapshot id in ${source.id}: ${
+          [...new Set(duplicateSnapshotIds)].join(", ")
+        }`,
+      );
+    }
+  }
 
   async function validateResponseSnapshot(
     candidate,
@@ -203,6 +230,8 @@ async function main() {
     if (
       !source ||
       !source.categories?.includes(candidate.category) ||
+      normalizeIdentity(source.supplier) !==
+        normalizeIdentity(candidate.supplier) ||
       bindings?.visualImageSha256 !== candidate.imageEvidence?.sha256 ||
       visualSnapshot?.sha256 !== candidate.imageEvidence?.sha256 ||
       visualSnapshot?.url !== candidate.imageEvidence?.sourceUrl ||
@@ -338,7 +367,20 @@ async function main() {
       procurement.unitPrice.amountMinor > 0 &&
       /^[A-Z]{3}$/.test(procurement.unitPrice?.currency ?? "") &&
       Boolean(procurement.observedAt);
-    const evidenceBound = await acceptedEvidenceIsBound(candidate);
+    const boundSource = sourceById.get(
+      candidate.evidenceBindings?.sourceAuditId,
+    );
+    const supplierMatches =
+      boundSource &&
+      normalizeIdentity(boundSource.supplier) ===
+        normalizeIdentity(candidate.supplier);
+    if (!supplierMatches) {
+      errors.push(
+        `${candidate.auditId}: accepted supplier does not match bound source-audit supplier`,
+      );
+    }
+    const evidenceBound = supplierMatches &&
+      await acceptedEvidenceIsBound(candidate);
     if (!evidenceBound) {
       errors.push(
         `${candidate.auditId}: accepted evidence is not bound to source-audit response snapshots`,
