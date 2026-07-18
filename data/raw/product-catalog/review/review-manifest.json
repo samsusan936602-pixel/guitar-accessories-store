@@ -2005,36 +2005,9 @@
   "visualReview": {
     "scope": "Category-level source-set suitability review using five generated contact sheets; not an item-by-item candidate qualification.",
     "reviewer": "Product Agent",
-    "reviewedAt": "2026-07-19T02:28:00+08:00",
-    "decisionCount": 5,
-    "decisions": [
-      {
-        "categorySlug": "guitar-strings",
-        "decision": "reject-source-set",
-        "sheetPath": "review/guitar-strings-contact-sheet.jpg"
-      },
-      {
-        "categorySlug": "picks",
-        "decision": "reject-source-set",
-        "sheetPath": "review/picks-contact-sheet.jpg"
-      },
-      {
-        "categorySlug": "capos",
-        "decision": "reject-source-set",
-        "sheetPath": "review/capos-contact-sheet.jpg"
-      },
-      {
-        "categorySlug": "metronomes",
-        "decision": "reject-source-set",
-        "sheetPath": "review/metronomes-contact-sheet.jpg"
-      },
-      {
-        "categorySlug": "cases-storage",
-        "decision": "reject-source-set",
-        "sheetPath": "review/cases-storage-contact-sheet.jpg"
-      }
-    ],
-    "itemByItemQualificationPerformed": false
+      "reviewedAt": "2026-07-19T02:28:00+08:00",
+      "decisionCount": 5,
+      "itemByItemQualificationPerformed": false
   },
   "schemaVersion": "2.0.0",
   "poolType": "metadata-discovery-only",

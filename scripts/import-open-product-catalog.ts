@@ -1,18 +1,16 @@
 /**
  * Validate the frozen Commons ecommerce-image source-set audit.
  *
- * This script does not qualify individual product candidates and performs no
- * network requests. The retained Commons records are discovery-only contact
- * sheet indexes. Five human-authored sheet decisions determine that this
- * source set is unsuitable for ecommerce primary imagery.
- *
- * The acquisition/finalization implementation was removed after the audit was
- * frozen. Its evidence remains in the review manifest and contact sheets.
+ * This validator performs no network requests and writes no image binaries.
+ * The acquisition implementation was removed after the audit was frozen; its
+ * discovery evidence remains in the review manifest and five contact sheets.
  *
  * Usage: node scripts/import-open-product-catalog.ts validate
  */
-import { readFile, stat } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
+import sharp from "sharp";
 
 type CategorySlug =
   | "guitar-strings"
@@ -20,6 +18,99 @@ type CategorySlug =
   | "capos"
   | "metronomes"
   | "cases-storage";
+
+type DiscoveryEntry = {
+  candidateId: string;
+  landingUrl: string;
+  sourceTitle: string;
+  sheetSequence: number;
+  reviewImageBasis: string;
+  qualificationStatus: string;
+  categoryMatch: string;
+  metadataGate: string;
+  photoAuthenticity: string;
+  removedFromRetainedDiscovery?: boolean;
+  removalReason?: string;
+  duplicateOf?: string;
+};
+
+type ManifestSheet = {
+  categorySlug: string;
+  candidateCount: number;
+  contactSheet: string;
+  candidates: DiscoveryEntry[];
+  reviewOnly: boolean;
+  qualificationStatus: string;
+};
+
+type ReviewManifest = {
+  poolType: string;
+  candidateQualificationPerformed: boolean;
+  discoveryEntryCount: number;
+  retainedUniqueDiscoveryCount: number;
+  removedDuplicateCount: number;
+  decisionsFile: string;
+  visualReview?: {
+    scope?: string;
+    reviewer?: string;
+    reviewedAt?: string;
+    decisionCount?: number;
+    decisions?: unknown;
+    itemByItemQualificationPerformed?: boolean;
+  };
+  sheets: ManifestSheet[];
+};
+
+type VisualDecision = {
+  categorySlug: string;
+  decision: string;
+  sheetPath: string;
+  sheetSha256: string;
+  sheetWidth: number;
+  sheetHeight: number;
+  observation: string;
+  representativeIds: string[];
+  reasonCodes: string[];
+};
+
+type VisualDecisions = {
+  reviewedAt: string;
+  reviewScope: string;
+  reviewer: string;
+  decisions: VisualDecision[];
+};
+
+type SourceAudit = {
+  status?: string;
+  sources?: Array<{ itemLevelLicenseEvidence?: string }>;
+  reproducibility?: {
+    command?: string;
+    validationCommand?: string;
+    supportedCommands?: string[];
+    validatorWritesImageBinaries?: boolean;
+    committedReviewContactSheets?: number;
+    storesImageBinaries?: unknown;
+  };
+  acceptedCounts?: Record<string, number>;
+  selectedCounts?: Record<string, number>;
+  discoveryCounts?: {
+    rawContactSheetEntries?: number;
+    retainedUniqueEntries?: number;
+    byCategory?: Record<string, number>;
+  };
+  discoverySourceDistribution?: Record<string, number>;
+  discoveryLicenseDistribution?: unknown;
+  discoveryLicenseScreening?: string;
+  visualReview?: {
+    sheetDecisionCount?: number;
+    acceptedForNormalization?: number;
+    contactSheets?: string[];
+  };
+  candidateQualification?: {
+    performed?: boolean;
+    P31OrAuthenticityClaimsPromotedToCandidateEvidence?: boolean;
+  };
+};
 
 const ROOT = resolve(import.meta.dirname, "..");
 const CATALOG_DIR = resolve(ROOT, "data", "raw", "product-catalog");
@@ -37,6 +128,7 @@ const categories: CategorySlug[] = [
   "metronomes",
   "cases-storage",
 ];
+const categorySet = new Set<string>(categories);
 
 const sheetByCategory: Record<CategorySlug, string> = {
   "guitar-strings": "review/guitar-strings-contact-sheet.jpg",
@@ -47,148 +139,247 @@ const sheetByCategory: Record<CategorySlug, string> = {
 };
 
 async function readJson<T>(path: string): Promise<T> {
-  return JSON.parse(await readFile(path, "utf8")) as T;
+  try {
+    return JSON.parse(await readFile(path, "utf8")) as T;
+  } catch (error) {
+    const detail = error instanceof Error ? error.message : String(error);
+    throw new Error(`Failed to read JSON evidence ${path}: ${detail}`, { cause: error });
+  }
+}
+
+function objectsEqual(
+  left: Record<string, number> | undefined,
+  right: Record<string, number>,
+): boolean {
+  return categories.every((category) => left?.[category] === right[category]) &&
+    Object.keys(left ?? {}).length === categories.length;
 }
 
 async function validate(): Promise<void> {
   const errors: string[] = [];
-  const candidates = await readJson<any[]>(CANDIDATES_PATH);
-  const audit = await readJson<any>(AUDIT_PATH);
-  const manifest = await readJson<any>(MANIFEST_PATH);
-  const decisions = await readJson<any>(DECISIONS_PATH);
+  const candidates = await readJson<unknown[]>(CANDIDATES_PATH);
+  const audit = await readJson<SourceAudit>(AUDIT_PATH);
+  const manifest = await readJson<ReviewManifest>(MANIFEST_PATH);
+  const decisions = await readJson<VisualDecisions>(DECISIONS_PATH);
 
-  if (candidates.length !== 0) errors.push(`candidates must be empty, found ${candidates.length}`);
+  if (!Array.isArray(candidates) || candidates.length !== 0) {
+    errors.push(`candidates must be an empty array, found ${candidates.length}`);
+  }
+
   if (
     audit.reproducibility?.command !== VALIDATE_COMMAND ||
     audit.reproducibility?.validationCommand !== VALIDATE_COMMAND ||
-    !Array.isArray(audit.reproducibility?.supportedCommands) ||
-    audit.reproducibility.supportedCommands.length !== 1 ||
-    audit.reproducibility.supportedCommands[0] !== VALIDATE_COMMAND
+    audit.reproducibility?.supportedCommands?.length !== 1 ||
+    audit.reproducibility.supportedCommands[0] !== VALIDATE_COMMAND ||
+    audit.reproducibility.validatorWritesImageBinaries !== false ||
+    audit.reproducibility.committedReviewContactSheets !== 5 ||
+    "storesImageBinaries" in (audit.reproducibility ?? {})
   ) {
-    errors.push("source audit must declare validate as its only supported command");
+    errors.push("source audit reproducibility declaration is invalid");
   }
   const serializedAudit = JSON.stringify(audit);
-  const staleCandidateEvidenceClaims = [
+  for (const claim of [
     "Each candidate records",
     "candidate records the embedded",
     "node scripts/import-open-product-catalog.ts acquire",
     "finalize-source-set-audit",
-  ];
-  for (const claim of staleCandidateEvidenceClaims) {
-    if (serializedAudit.includes(claim)) {
-      errors.push(`source audit contains stale claim: ${claim}`);
-    }
+  ]) {
+    if (serializedAudit.includes(claim)) errors.push(`source audit contains stale claim: ${claim}`);
   }
   const licenseEvidenceStatement = audit.sources?.[0]?.itemLevelLicenseEvidence ?? "";
   if (
     !licenseEvidenceStatement.includes("unqualified discovery indexes") ||
     !licenseEvidenceStatement.includes("not individually authenticated") ||
-    !licenseEvidenceStatement.includes("not") ||
-    !licenseEvidenceStatement.includes("candidate evidence")
+    !licenseEvidenceStatement.includes("candidate evidence") ||
+    "discoveryLicenseDistribution" in audit ||
+    !audit.discoveryLicenseScreening?.includes("not retained as frozen candidate evidence")
   ) {
-    errors.push("source audit must describe item metadata as unqualified discovery evidence");
-  }
-  if (decisions.decisions?.length !== categories.length) {
-    errors.push(`expected ${categories.length} sheet decisions`);
-  }
-  const decisionCategories = new Set(
-    (decisions.decisions ?? []).map((decision: any) => decision.categorySlug),
-  );
-  for (const categorySlug of categories) {
-    const decision = decisions.decisions?.find(
-      (item: any) => item.categorySlug === categorySlug,
-    );
-    if (!decisionCategories.has(categorySlug)) errors.push(`missing decision ${categorySlug}`);
-    if (
-      decision?.decision !== "reject-source-set" ||
-      decision?.sheetPath !== sheetByCategory[categorySlug] ||
-      !decision?.observation ||
-      !decision?.reasonCodes?.length ||
-      !decision?.representativeIds?.length
-    ) {
-      errors.push(`invalid sheet decision ${categorySlug}`);
-    }
+    errors.push("source audit overstates frozen item-level license evidence");
   }
 
-  if (manifest.sheets?.length !== categories.length) errors.push("manifest must contain five sheets");
+  if (!Array.isArray(manifest.sheets) || manifest.sheets.length !== categories.length) {
+    errors.push("manifest must contain five sheets");
+  }
   if (
     manifest.poolType !== "metadata-discovery-only" ||
-    manifest.candidateQualificationPerformed !== false
+    manifest.candidateQualificationPerformed !== false ||
+    manifest.decisionsFile !== "review/visual-decisions.json"
   ) {
-    errors.push("manifest must be frozen as discovery-only with no candidate qualification");
+    errors.push("manifest must be frozen as discovery-only with an external decisions file");
   }
-  const entries = (manifest.sheets ?? []).flatMap((sheet: any) => sheet.candidates ?? []);
-  const removed = entries.filter((entry: any) => entry.removedFromRetainedDiscovery);
-  const retained = entries.filter((entry: any) => !entry.removedFromRetainedDiscovery);
-  if (entries.length !== 177) errors.push(`manifest entries ${entries.length}, expected 177`);
-  if (retained.length !== 176) errors.push(`retained discovery ${retained.length}, expected 176`);
   if (
-    removed.length !== 1 ||
-    removed[0]?.candidateId !== "guitar-strings-031" ||
-    removed[0]?.duplicateOf !== "picks-017"
+    manifest.visualReview?.decisions !== undefined ||
+    manifest.visualReview?.scope !== decisions.reviewScope ||
+    manifest.visualReview?.reviewer !== decisions.reviewer ||
+    manifest.visualReview?.reviewedAt !== decisions.reviewedAt ||
+    manifest.visualReview?.decisionCount !== decisions.decisions?.length ||
+    manifest.visualReview?.itemByItemQualificationPerformed !== false
   ) {
-    errors.push("manifest duplicate explanation is invalid");
-  }
-  const landingUrls = new Set<string>();
-  for (const entry of entries) {
-    if (
-      entry.qualificationStatus !== "discovery-only-not-candidate" ||
-      entry.categoryMatch !== "not-individually-reviewed" ||
-      entry.metadataGate !== "not-evaluated-for-candidate-admission" ||
-      entry.photoAuthenticity !== "unverified-discovery-metadata"
-    ) {
-      errors.push(`manifest entry is not discovery-only ${entry.candidateId}`);
-    }
-  }
-  for (const entry of retained) {
-    if (
-      entry.qualificationStatus !== "discovery-only-not-candidate" ||
-      entry.metadataGate !== "not-evaluated-for-candidate-admission" ||
-      entry.photoAuthenticity !== "unverified-discovery-metadata" ||
-      !entry.landingUrl?.startsWith("https://commons.wikimedia.org/wiki/File:")
-    ) {
-      errors.push(`invalid discovery entry ${entry.candidateId}`);
-    }
-    if (landingUrls.has(entry.landingUrl)) {
-      errors.push(`duplicate retained landing URL ${entry.landingUrl}`);
-    }
-    landingUrls.add(entry.landingUrl);
-  }
-  for (const sheet of manifest.sheets ?? []) {
-    if (sheet.candidateCount !== sheet.candidates.length) {
-      errors.push(`sheet count mismatch ${sheet.categorySlug}`);
-    }
-    try {
-      await stat(resolve(CATALOG_DIR, sheet.contactSheet));
-    } catch {
-      errors.push(`missing contact sheet ${sheet.contactSheet}`);
-    }
+    errors.push("manifest visual-review metadata does not match the external decisions file");
   }
 
+  const sheetsByCategory = new Map<CategorySlug, ManifestSheet>();
+  const allIds = new Set<string>();
+  const retainedLandingUrls = new Set<string>();
+  const entries: DiscoveryEntry[] = [];
   const retainedCounts = Object.fromEntries(
-    categories.map((categorySlug) => [
-      categorySlug,
-      retained.filter((entry: any) => entry.candidateId.startsWith(`${categorySlug}-`)).length,
-    ]),
-  );
-  const discoveryLicenseTotal = Object.values(
-    audit.discoveryLicenseDistribution ?? {},
-  ).reduce((sum: number, count) => sum + Number(count), 0);
+    categories.map((category) => [category, 0]),
+  ) as Record<CategorySlug, number>;
+
+  for (const sheet of manifest.sheets ?? []) {
+    if (!categorySet.has(sheet.categorySlug)) {
+      errors.push(`manifest has unsupported category ${sheet.categorySlug}`);
+      continue;
+    }
+    const category = sheet.categorySlug as CategorySlug;
+    if (sheetsByCategory.has(category)) errors.push(`manifest repeats category ${category}`);
+    sheetsByCategory.set(category, sheet);
+
+    const expectedSheetPath = sheetByCategory[category];
+    if (
+      sheet.contactSheet !== expectedSheetPath ||
+      sheet.reviewOnly !== true ||
+      sheet.qualificationStatus !== "discovery-only-not-candidate"
+    ) {
+      errors.push(`manifest sheet declaration is invalid for ${category}`);
+    }
+    if (!Array.isArray(sheet.candidates) || sheet.candidateCount !== sheet.candidates.length) {
+      errors.push(`manifest sheet count mismatch for ${category}`);
+      continue;
+    }
+
+    const sequences = new Set<number>();
+    for (const entry of sheet.candidates) {
+      entries.push(entry);
+      const expectedId = `${category}-${String(entry.sheetSequence).padStart(3, "0")}`;
+      if (allIds.has(entry.candidateId)) errors.push(`duplicate candidateId ${entry.candidateId}`);
+      allIds.add(entry.candidateId);
+      if (
+        !Number.isInteger(entry.sheetSequence) ||
+        entry.sheetSequence < 1 ||
+        entry.sheetSequence > sheet.candidateCount ||
+        entry.candidateId !== expectedId
+      ) {
+        errors.push(`invalid category/sequence binding ${entry.candidateId} in ${category}`);
+      }
+      if (sequences.has(entry.sheetSequence)) {
+        errors.push(`duplicate sheet sequence ${category}:${entry.sheetSequence}`);
+      }
+      sequences.add(entry.sheetSequence);
+      if (
+        entry.qualificationStatus !== "discovery-only-not-candidate" ||
+        entry.categoryMatch !== "not-individually-reviewed" ||
+        entry.metadataGate !== "not-evaluated-for-candidate-admission" ||
+        entry.photoAuthenticity !== "unverified-discovery-metadata"
+      ) {
+        errors.push(`manifest entry is not discovery-only ${entry.candidateId}`);
+      }
+      if (!entry.removedFromRetainedDiscovery) {
+        retainedCounts[category] += 1;
+        if (!entry.landingUrl?.startsWith("https://commons.wikimedia.org/wiki/File:")) {
+          errors.push(`invalid retained landing URL ${entry.candidateId}`);
+        }
+        if (retainedLandingUrls.has(entry.landingUrl)) {
+          errors.push(`duplicate retained landing URL ${entry.landingUrl}`);
+        }
+        retainedLandingUrls.add(entry.landingUrl);
+      }
+    }
+    for (let sequence = 1; sequence <= sheet.candidateCount; sequence += 1) {
+      if (!sequences.has(sequence)) errors.push(`missing sheet sequence ${category}:${sequence}`);
+    }
+  }
+  for (const category of categories) {
+    if (!sheetsByCategory.has(category)) errors.push(`manifest missing category ${category}`);
+  }
+
+  const removed = entries.filter((entry) => entry.removedFromRetainedDiscovery);
+  const retained = entries.filter((entry) => !entry.removedFromRetainedDiscovery);
+  const duplicateTarget = entries.find((entry) => entry.candidateId === removed[0]?.duplicateOf);
+  if (
+    entries.length !== 177 ||
+    allIds.size !== 177 ||
+    retained.length !== 176 ||
+    removed.length !== 1 ||
+    removed[0]?.candidateId !== "guitar-strings-031" ||
+    removed[0]?.duplicateOf !== "picks-017" ||
+    duplicateTarget?.landingUrl !== removed[0]?.landingUrl ||
+    manifest.discoveryEntryCount !== entries.length ||
+    manifest.retainedUniqueDiscoveryCount !== retained.length ||
+    manifest.removedDuplicateCount !== removed.length
+  ) {
+    errors.push("manifest frozen entry totals or duplicate explanation are invalid");
+  }
+
+  if (!Array.isArray(decisions.decisions) || decisions.decisions.length !== categories.length) {
+    errors.push("visual decisions must contain exactly five records");
+  }
+  const decisionsByCategory = new Map<CategorySlug, VisualDecision>();
+  for (const decision of decisions.decisions ?? []) {
+    if (!categorySet.has(decision.categorySlug)) {
+      errors.push(`decision has unsupported category ${decision.categorySlug}`);
+      continue;
+    }
+    const category = decision.categorySlug as CategorySlug;
+    if (decisionsByCategory.has(category)) errors.push(`decision repeats category ${category}`);
+    decisionsByCategory.set(category, decision);
+    const expectedPath = sheetByCategory[category];
+    const categoryIds = new Set(
+      (sheetsByCategory.get(category)?.candidates ?? []).map((entry) => entry.candidateId),
+    );
+    if (
+      decision.decision !== "reject-source-set" ||
+      decision.sheetPath !== expectedPath ||
+      !decision.observation ||
+      !Array.isArray(decision.reasonCodes) ||
+      decision.reasonCodes.length === 0 ||
+      !Array.isArray(decision.representativeIds) ||
+      decision.representativeIds.length === 0
+    ) {
+      errors.push(`invalid sheet decision ${category}`);
+    }
+    for (const id of decision.representativeIds ?? []) {
+      if (!categoryIds.has(id)) errors.push(`representative ${id} is not in ${category}`);
+    }
+
+    const absoluteSheetPath = resolve(CATALOG_DIR, expectedPath);
+    try {
+      const bytes = await readFile(absoluteSheetPath);
+      const metadata = await sharp(bytes).metadata();
+      const sha256 = createHash("sha256").update(bytes).digest("hex");
+      if (
+        metadata.format !== "jpeg" ||
+        metadata.width !== decision.sheetWidth ||
+        metadata.height !== decision.sheetHeight ||
+        sha256 !== decision.sheetSha256
+      ) {
+        errors.push(`contact-sheet bytes do not match decision evidence ${absoluteSheetPath}`);
+      }
+    } catch (error) {
+      const detail = error instanceof Error ? error.message : String(error);
+      errors.push(`failed to inspect contact-sheet evidence ${absoluteSheetPath}: ${detail}`);
+    }
+  }
+  for (const category of categories) {
+    if (!decisionsByCategory.has(category)) errors.push(`missing decision ${category}`);
+  }
+
   if (
     audit.status !== "BLOCKED" ||
     audit.acceptedCounts?.total !== 0 ||
     audit.selectedCounts?.total !== 0 ||
-    audit.discoveryCounts?.rawContactSheetEntries !== 177 ||
-    audit.discoveryCounts?.retainedUniqueEntries !== 176 ||
-    JSON.stringify(audit.discoveryCounts?.byCategory) !== JSON.stringify(retainedCounts) ||
-    audit.discoverySourceDistribution?.["commons.wikimedia.org"] !== 176 ||
-    discoveryLicenseTotal !== 176 ||
-    audit.visualReview?.sheetDecisionCount !== 5 ||
+    audit.discoveryCounts?.rawContactSheetEntries !== entries.length ||
+    audit.discoveryCounts?.retainedUniqueEntries !== retained.length ||
+    !objectsEqual(audit.discoveryCounts?.byCategory, retainedCounts) ||
+    audit.discoverySourceDistribution?.["commons.wikimedia.org"] !== retained.length ||
+    audit.visualReview?.sheetDecisionCount !== decisionsByCategory.size ||
     audit.visualReview?.acceptedForNormalization !== 0 ||
+    JSON.stringify(audit.visualReview?.contactSheets) !==
+      JSON.stringify(categories.map((category) => sheetByCategory[category])) ||
     audit.candidateQualification?.performed !== false ||
     audit.candidateQualification?.P31OrAuthenticityClaimsPromotedToCandidateEvidence !== false
   ) {
-    errors.push("source audit totals/distributions are inconsistent");
+    errors.push("source audit totals or frozen-review declarations are inconsistent");
   }
 
   if (errors.length) {
@@ -199,13 +390,13 @@ async function validate(): Promise<void> {
   console.log(
     JSON.stringify(
       {
-        metadataDiscoveryValid: true,
+        frozenAuditEvidenceValid: true,
         candidateSetValid: true,
         catalogReady: false,
         acceptedCandidates: 0,
         rawManifestEntries: entries.length,
         retainedUniqueDiscoveryEntries: retained.length,
-        sheetDecisions: decisions.decisions.length,
+        sheetDecisions: decisionsByCategory.size,
         discoveryCountsByCategory: retainedCounts,
         status: audit.status,
       },

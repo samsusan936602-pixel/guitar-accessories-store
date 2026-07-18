@@ -135,7 +135,8 @@
     ],
     "auditLifecycle": "The acquisition implementation was removed after this audit was frozen. Discovery evidence is retained in review/review-manifest.json and the five contact sheets; the remaining script validates the frozen evidence only.",
     "validationCommand": "node scripts/import-open-product-catalog.ts validate",
-    "storesImageBinaries": false
+    "validatorWritesImageBinaries": false,
+    "committedReviewContactSheets": 5
   },
   "acceptedCounts": {
     "guitar-strings": 0,
@@ -166,17 +167,7 @@
   "discoverySourceDistribution": {
     "commons.wikimedia.org": 176
   },
-  "discoveryLicenseDistribution": {
-    "CC BY-SA 3.0": 38,
-    "CC BY 2.0": 52,
-    "CC0 1.0": 7,
-    "CC BY-SA 2.0": 25,
-    "CC BY 3.0": 5,
-    "CC BY-SA 4.0": 43,
-    "CC BY 4.0": 3,
-    "CC BY 2.5": 1,
-    "CC BY-SA 1.0": 2
-  },
+  "discoveryLicenseScreening": "Discovery records were pre-screened against the allowed-license policy, but per-item license assertions are not retained as frozen candidate evidence. No record was accepted as a candidate.",
   "candidateQualification": {
     "performed": false,
     "reason": "Category-level contact-sheet review rejected Commons as a source set before item-level candidate qualification.",
