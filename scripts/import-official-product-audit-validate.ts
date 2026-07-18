@@ -5,12 +5,15 @@ import path from "node:path";
 import sharp from "sharp";
 
 const ROOT = process.cwd();
-const DIR = path.join(
-  ROOT,
-  "data",
-  "raw",
-  "product-catalog",
-  "official-audit",
+const DIR = path.resolve(
+  process.env.OFFICIAL_AUDIT_DIR ??
+    path.join(
+      ROOT,
+      "data",
+      "raw",
+      "product-catalog",
+      "official-audit",
+    ),
 );
 const categories = [
   "guitar-strings",
@@ -31,6 +34,13 @@ function duplicateIds(rows) {
   return rows
     .map((row) => row.auditId)
     .filter((id) => seen.has(id) || !seen.add(id));
+}
+
+function normalizeIdentity(value) {
+  return String(value ?? "")
+    .normalize("NFKC")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "");
 }
 
 async function main() {
@@ -85,6 +95,20 @@ async function main() {
   }
   if (sorted(candidateIds) !== sorted(visualIds)) {
     errors.push("visual decisions do not exactly match candidate auditIds");
+  }
+  for (const candidate of accepted) {
+    if (candidate.decision !== "accepted") {
+      errors.push(
+        `${candidate.auditId}: accepted manifest entry must have decision=accepted`,
+      );
+    }
+  }
+  for (const candidate of rejected) {
+    if (candidate.decision !== "rejected") {
+      errors.push(
+        `${candidate.auditId}: rejected manifest entry must have decision=rejected`,
+      );
+    }
   }
 
   const candidateById = new Map(
@@ -180,40 +204,116 @@ async function main() {
     if (!visualConsistent) {
       errors.push(`${prefix}: visual decision is missing or inconsistent`);
     }
-    if (candidate.decision === "accepted") {
-      if (
-        candidate.imageEvidence.longestEdge < 1600 ||
-        visual?.visualDecision !== "accepted" ||
-        visual?.cameraOrigin !== "verified-photograph" ||
-        !currentPurchaseProof ||
-        candidate.rejectionReasons?.length
-      ) {
-        errors.push(`${prefix}: accepted candidate fails one or more hard gates`);
-      }
-    } else if (visual?.visualDecision === "accepted") {
+    if (
+      candidate.decision === "rejected" &&
+      visual?.visualDecision === "accepted"
+    ) {
       errors.push(`${prefix}: rejected candidate conflicts with accepted visual decision`);
     }
   }
 
+  const acceptedBrandModels = new Map();
+  const acceptedSkus = new Map();
   const acceptedHashes = new Map();
+  const hardGateEligibleAccepted = [];
   for (const candidate of accepted) {
-    const rows = acceptedHashes.get(candidate.imageEvidence.sha256) ?? [];
-    rows.push(candidate);
-    acceptedHashes.set(candidate.imageEvidence.sha256, rows);
-  }
-  for (const [hash, rows] of acceptedHashes) {
-    if (new Set(rows.map((row) => row.modelOrSku)).size > 1) {
-      errors.push(`accepted image ${hash} is reused across distinct SKUs`);
+    const visual = visualById.get(candidate.auditId);
+    const procurement = candidate.procurementEvidence;
+    const currentPurchaseProof =
+      typeof procurement?.purchaseUrl === "string" &&
+      /^https:\/\//.test(procurement.purchaseUrl) &&
+      procurement.httpStatus === 200 &&
+      procurement.availabilityStatus === "in_stock" &&
+      Number.isInteger(procurement.unitPrice?.amountMinor) &&
+      procurement.unitPrice.amountMinor > 0 &&
+      /^[A-Z]{3}$/.test(procurement.unitPrice?.currency ?? "") &&
+      Boolean(procurement.observedAt);
+    const acceptedHardGatesFail =
+      candidate.decision !== "accepted" ||
+      candidate.imageEvidence?.longestEdge < 1600 ||
+      visual?.visualDecision !== "accepted" ||
+      visual?.cameraOrigin !== "verified-photograph" ||
+      !currentPurchaseProof ||
+      candidate.rejectionReasons?.length;
+    if (acceptedHardGatesFail) {
+      errors.push(
+        `${candidate.auditId}: accepted manifest candidate fails one or more hard gates`,
+      );
+    } else {
+      hardGateEligibleAccepted.push(candidate);
+    }
+
+    const brandModelKey =
+      `${normalizeIdentity(candidate.brand)}::${normalizeIdentity(candidate.modelOrSku)}`;
+    const skuKey = normalizeIdentity(candidate.modelOrSku);
+    const hashKey = candidate.imageEvidence?.sha256;
+    for (const [map, key] of [
+      [acceptedBrandModels, brandModelKey],
+      [acceptedSkus, skuKey],
+      [acceptedHashes, hashKey],
+    ]) {
+      const rows = map.get(key) ?? [];
+      rows.push(candidate);
+      map.set(key, rows);
     }
   }
 
-  const computedGate =
-    accepted.length >= 101 &&
+  for (const [key, rows] of acceptedBrandModels) {
+    if (rows.length > 1) {
+      errors.push(
+        `duplicate accepted normalized brand+model/SKU ${key}: ${
+          rows.map((row) => row.auditId).join(", ")
+        }`,
+      );
+    }
+  }
+  for (const [sku, rows] of acceptedSkus) {
+    if (rows.length > 1) {
+      errors.push(
+        `duplicate accepted SKU ${sku}: ${
+          rows.map((row) => row.auditId).join(", ")
+        }`,
+      );
+    }
+  }
+  for (const [hash, rows] of acceptedHashes) {
+    if (rows.length > 1) {
+      errors.push(
+        `duplicate accepted image hash ${hash}: ${
+          rows.map((row) => row.auditId).join(", ")
+        }`,
+      );
+    }
+  }
+
+  const seenBrandModels = new Set();
+  const seenSkus = new Set();
+  const seenHashes = new Set();
+  const uniqueAccepted = hardGateEligibleAccepted.filter((candidate) => {
+    const brandModelKey =
+      `${normalizeIdentity(candidate.brand)}::${normalizeIdentity(candidate.modelOrSku)}`;
+    const skuKey = normalizeIdentity(candidate.modelOrSku);
+    const hashKey = candidate.imageEvidence?.sha256;
+    if (
+      seenBrandModels.has(brandModelKey) ||
+      seenSkus.has(skuKey) ||
+      seenHashes.has(hashKey)
+    ) {
+      return false;
+    }
+    seenBrandModels.add(brandModelKey);
+    seenSkus.add(skuKey);
+    seenHashes.add(hashKey);
+    return true;
+  });
+  const quotaGate =
+    uniqueAccepted.length >= 101 &&
     categories.every(
       (category) =>
-        accepted.filter((candidate) => candidate.category === category).length >=
+        uniqueAccepted.filter((candidate) => candidate.category === category).length >=
         20,
     );
+  const computedGate = errors.length === 0 && quotaGate;
   if (
     acceptedDoc.gatePassed !== computedGate ||
     candidatesDoc.catalogReady !== computedGate
@@ -230,6 +330,7 @@ async function main() {
     sourceCount: sourcesDoc.sources?.length ?? 0,
     candidateCount: candidates.length,
     acceptedCount: accepted.length,
+    uniqueAcceptedProductCount: uniqueAccepted.length,
     rejectedCount: rejected.length,
     importGatePassed: computedGate,
   };
