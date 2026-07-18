@@ -6,6 +6,7 @@
     "identity": "Exact real purchasable product title plus brand and model or product code",
     "image": "Exact corresponding image with at least one dimension >=800px",
     "rights": "Per-image terms must explicitly allow commercial reuse and must not prohibit this AI-assisted catalog preparation",
+    "imageModificationDisclosure": "Images were acquired without modification. Any later crop, resize, format conversion, color adjustment, or other edit must be disclosed in the displayed attribution and must comply with the file license, including ShareAlike where applicable.",
     "localMerchandising": {
       "pricingBasis": "local-procurement-estimate",
       "variantBasis": "local-standard-option",
@@ -50,7 +51,7 @@
           "Guitar stands": 36
         },
         "fileMetadataFinalReviewed": 27,
-        "accepted": 8
+        "accepted": 6
       },
       "primaryRejections": ["generic or multi-product scene", "brand but no exact model", "antique or non-procurable item", "image below 800px", "modified/custom item", "official procurement identity not closed"]
     },
@@ -327,17 +328,17 @@
     "guitar-strings": 4,
     "picks": 0,
     "capos": 0,
-    "metronomes": 4,
+    "metronomes": 2,
     "cases-storage": 0,
-    "total": 8
+    "total": 6
   },
   "shortfalls": {
     "guitar-strings": 17,
     "picks": 20,
     "capos": 20,
-    "metronomes": 16,
+    "metronomes": 18,
     "cases-storage": 20,
-    "total": 93
+    "total": 95
   },
   "affiliateSourcesRequiringUserRegistration": [
     "Donner / Impact",
@@ -348,5 +349,11 @@
     "The Music Stand / Awin",
     "Music Factory Direct"
   ],
-  "blockingConclusion": "Only 8 records pass the identity, exact-image, >=800px, commercial-reuse, and exact live procurement-reference gates. The catalog remains 93 products short of the required 101, including complete 20-product gaps for picks, capos, and cases-storage. Ten previously provisional candidates were removed because only a category, campaign, search-result, non-matching, or HTTP 404 procurement page was available. All seven requested affiliate feeds require user registration and merchant approval or contract access, so they cannot be anonymously harvested or treated as licensed feeds."
+  "evidenceLimitations": [
+    "Robots and terms pages were checked live, but their response bodies and cryptographic hashes were not retained in this two-file audit artifact.",
+    "Affiliate account and approval conclusions are based on public program pages; the current in-account network and advertiser agreements must be reviewed before any feed or creative is used.",
+    "A product page that documents a discontinued model without a current purchase control is not sufficient procurement evidence.",
+    "Specific marketplace availability is volatile and must be revalidated immediately before procurement."
+  ],
+  "blockingConclusion": "Only 6 records pass the identity, exact-image, >=800px, commercial-reuse, and current procurement-reference gates. The catalog remains 95 products short of the required 101, including complete 20-product gaps for picks, capos, and cases-storage. Boss TU-80 was removed because the official page marks it discontinued with no purchase entry, and Korg TM-40 was removed because the retained official page documents features but provides no inventory or purchase entry. All seven requested affiliate feeds require user registration and merchant approval or contract access, so they cannot be anonymously harvested or treated as licensed feeds."
 }

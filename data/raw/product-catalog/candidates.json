@@ -14,7 +14,8 @@
       "width": 3264,
       "height": 2448,
       "creator": "Mekkjp from Japan",
-      "attribution": "Mekkjp from Japan, D'Addario EXL110-7, CC BY-SA 2.0"
+      "attribution": "Mekkjp from Japan, D'Addario EXL110-7, CC BY-SA 2.0",
+      "modificationsAtAcquisition": "none"
     },
     "retrievedAt": "2026-07-18T16:00:00+08:00",
     "estimatedPriceMinor": 1299,
@@ -40,7 +41,8 @@
       "width": 2487,
       "height": 2536,
       "creator": "Amirsara",
-      "attribution": "Amirsara, EJ43, CC BY-SA 4.0"
+      "attribution": "Amirsara, EJ43, CC BY-SA 4.0",
+      "modificationsAtAcquisition": "none"
     },
     "retrievedAt": "2026-07-18T16:00:00+08:00",
     "estimatedPriceMinor": 999,
@@ -66,7 +68,8 @@
       "width": 1867,
       "height": 2239,
       "creator": "ZngZng",
-      "attribution": "ZngZng, SlinkyCobalt, CC BY-SA 4.0"
+      "attribution": "ZngZng, SlinkyCobalt, CC BY-SA 4.0",
+      "modificationsAtAcquisition": "none"
     },
     "retrievedAt": "2026-07-18T16:00:00+08:00",
     "estimatedPriceMinor": 1299,
@@ -92,7 +95,8 @@
       "width": 2366,
       "height": 2063,
       "creator": "muzyczny.pl",
-      "attribution": "muzyczny.pl, Dunlop RWN1046, CC BY-SA 4.0"
+      "attribution": "muzyczny.pl, Dunlop RWN1046, CC BY-SA 4.0",
+      "modificationsAtAcquisition": "none"
     },
     "retrievedAt": "2026-07-18T16:00:00+08:00",
     "estimatedPriceMinor": 945,
@@ -118,7 +122,8 @@
       "width": 2010,
       "height": 1340,
       "creator": "Multicherry",
-      "attribution": "Multicherry, Korg MA-2, CC BY-SA 4.0"
+      "attribution": "Multicherry, Korg MA-2, CC BY-SA 4.0",
+      "modificationsAtAcquisition": "none"
     },
     "retrievedAt": "2026-07-18T16:00:00+08:00",
     "estimatedPriceMinor": 2999,
@@ -144,7 +149,8 @@
       "width": 2712,
       "height": 1673,
       "creator": "Willtron",
-      "attribution": "Willtron, Korg MA-30, CC BY-SA 3.0"
+      "attribution": "Willtron, Korg MA-30, CC BY-SA 3.0",
+      "modificationsAtAcquisition": "none"
     },
     "retrievedAt": "2026-07-18T16:00:00+08:00",
     "estimatedPriceMinor": 2499,
@@ -154,57 +160,5 @@
     "plannedStock": 30,
     "inventoryBasis": "local-purchase-plan",
     "procurementReference": "https://reverb.com/item/91649226-korg-ma-30-metronome"
-  },
-  {
-    "categorySlug": "metronomes",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korg_TM-40_metronome.jpg",
-    "sourceDomain": "commons.wikimedia.org",
-    "sourceTitle": "Korg TM-40 Tuner Metronome",
-    "brand": "Korg",
-    "model": "TM-40",
-    "imageCandidate": {
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Korg_TM-40_metronome.jpg",
-      "landingUrl": "https://commons.wikimedia.org/wiki/File:Korg_TM-40_metronome.jpg",
-      "reuseBasis": "CC0 1.0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "width": 2557,
-      "height": 1831,
-      "creator": "Ziongarage",
-      "attribution": "Ziongarage, Korg TM-40 (attribution optional under CC0)"
-    },
-    "retrievedAt": "2026-07-18T16:00:00+08:00",
-    "estimatedPriceMinor": 3499,
-    "currency": "USD",
-    "pricingBasis": "local-procurement-estimate",
-    "saleOptions": [{"name": "Standard", "priceMinor": 3499, "variantBasis": "local-standard-option"}],
-    "plannedStock": 25,
-    "inventoryBasis": "local-purchase-plan",
-    "procurementReference": "https://www.korg.com/de/products/tuners/tm40/page_1.php"
-  },
-  {
-    "categorySlug": "metronomes",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
-    "sourceDomain": "commons.wikimedia.org",
-    "sourceTitle": "Boss TU-80 Tuner and Metronome",
-    "brand": "Boss",
-    "model": "TU-80",
-    "imageCandidate": {
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Tuner%26Metronome.jpg",
-      "landingUrl": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
-      "reuseBasis": "Public domain dedication",
-      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "width": 2940,
-      "height": 1884,
-      "creator": "Tired time",
-      "attribution": "Tired time, Boss TU-80 (public domain; credit retained)"
-    },
-    "retrievedAt": "2026-07-18T16:00:00+08:00",
-    "estimatedPriceMinor": 3999,
-    "currency": "USD",
-    "pricingBasis": "local-procurement-estimate",
-    "saleOptions": [{"name": "Standard", "priceMinor": 3999, "variantBasis": "local-standard-option"}],
-    "plannedStock": 25,
-    "inventoryBasis": "local-purchase-plan",
-    "procurementReference": "https://www.boss.info/us/products/tu-80/"
   }
 ]
