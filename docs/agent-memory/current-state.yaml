@@ -1,7 +1,7 @@
 schema_version: "1.0.0"
-revision: 8
+revision: 9
 site_id: SITE-12
-state: ON_HOLD
+state: FIXING
 fact_policy:
   only_merged_and_verified: true
   evidence_required: true
@@ -65,10 +65,11 @@ verified_facts:
       - reports/qa-self-review.md
   - fact_id: FACT-CONCERNS-001
     category: known_issues
-    statement: Remaining accepted concerns are no API rate limiting, no server-side JWT blacklist, category-level fallback imagery for products without source photos, and no named Playwright chromium project.
-    last_verified_at: "2026-07-17T17:52:26+08:00"
+    statement: Remaining accepted concerns are no API rate limiting, no server-side JWT blacklist, an unresolved real-product catalog image shortfall, and no named Playwright chromium project.
+    last_verified_at: "2026-07-19T03:20:37+08:00"
     evidence_refs:
       - reports/qa-self-review.md
+      - data/raw/product-catalog/source-audit.json
   - fact_id: FACT-CATALOG-SOURCE-001
     category: data
     statement: Fourteen alternative commercial-use sources were audited. Anonymous sources yielded 6 fully traceable, image-rights-cleared, and currently procurable products (4 guitar strings and 2 metronomes), leaving a quota shortfall of 95; seven higher-coverage affiliate feeds require account registration and merchant approval.
@@ -79,6 +80,27 @@ verified_facts:
     invalidated_by:
       - Approved access to one or more audited affiliate product feeds
       - A replacement source that supplies enough exact, currently procurable products with commercially reusable matching images
+  - fact_id: FACT-PRODUCT-IMAGE-POLICY-001
+    category: contract
+    statement: Product catalog entries must represent real, specifically identifiable and procurable products using matching real photographs; AI-generated imagery, generative edits, 3D renders, illustrations, placeholders, and one-image-for-multiple-products substitution are prohibited.
+    last_verified_at: "2026-07-19T03:20:37+08:00"
+    evidence_refs:
+      - docs/superpowers/specs/2026-07-18-open-license-generic-catalog-design.md
+      - docs/superpowers/plans/2026-07-18-real-product-catalog-acquisition.md
+    invalidated_by:
+      - An explicit superseding user decision
+  - fact_id: FACT-PRODUCT-IMAGE-UI-001
+    category: quality
+    statement: Product cards, detail images, and thumbnails use square padded white canvases with object-contain; missing, placeholder, malformed, unsupported, or failed image sources render an accessible Image unavailable state without category-level image substitution.
+    last_verified_at: "2026-07-19T03:20:37+08:00"
+    evidence_refs:
+      - src/components/product/ProductCard.tsx
+      - src/components/product/ProductDetail.tsx
+      - src/components/product/ProductImage.tsx
+      - src/lib/client/product-image.ts
+      - test/frontend/common-chord.test.ts
+    invalidated_by:
+      - A later frontend change that reintroduces image substitution or cropping
 volatile_state_policy:
   storage: .agent-runtime/<run-id>/
   expires_when: The corresponding run ends or is superseded by a new run.
@@ -88,5 +110,5 @@ operational_state_policy:
 structural_state_policy:
   storage: docs/agent-memory/current-state.yaml
   expires_when: A related decision is formally superseded or its evidence becomes invalid.
-last_verified_at: "2026-07-18T23:32:03+08:00"
+last_verified_at: "2026-07-19T03:20:37+08:00"
 updated_by: site-controller
