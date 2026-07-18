@@ -40,7 +40,11 @@ function normalizeIdentity(value) {
   return String(value ?? "")
     .normalize("NFKC")
     .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "");
+    .replace(/[^\p{Letter}\p{Number}]+/gu, "");
+}
+
+function isInside(root, candidatePath) {
+  return candidatePath === root || candidatePath.startsWith(root + path.sep);
 }
 
 async function main() {
@@ -117,6 +121,112 @@ async function main() {
   const visualById = new Map(
     visuals.map((decision) => [decision.auditId, decision]),
   );
+  const sourceById = new Map(
+    (sourcesDoc.sources ?? []).map((source) => [source.id, source]),
+  );
+
+  async function validateResponseSnapshot(
+    candidate,
+    source,
+    snapshotId,
+    kind,
+  ) {
+    const snapshot = source.evidenceSnapshots?.find(
+      (entry) => entry.id === snapshotId && entry.kind === kind,
+    );
+    if (!snapshot?.localPath || !snapshot?.sha256) return false;
+    const snapshotPath = path.resolve(DIR, snapshot.localPath);
+    if (!isInside(DIR, snapshotPath)) return false;
+    let buffer;
+    try {
+      buffer = await readFile(snapshotPath);
+    } catch {
+      return false;
+    }
+    if (createHash("sha256").update(buffer).digest("hex") !== snapshot.sha256) {
+      return false;
+    }
+    let response;
+    try {
+      response = JSON.parse(buffer.toString("utf8"));
+    } catch {
+      return false;
+    }
+    try {
+      if (new URL(response.url).protocol !== "https:") return false;
+    } catch {
+      return false;
+    }
+    if (
+      typeof response.body !== "string" ||
+      createHash("sha256").update(response.body).digest("hex") !==
+        response.bodySha256 ||
+      response.url !== snapshot.url ||
+      response.capturedAt !== snapshot.capturedAt ||
+      response.httpStatus !== snapshot.httpStatus
+    ) {
+      return false;
+    }
+    if (kind === "rights") {
+      return (
+        response.url === candidate.rightsEvidence?.url &&
+        response.capturedAt === candidate.rightsEvidence?.capturedAt &&
+        response.httpStatus === candidate.rightsEvidence?.httpStatus &&
+        response.body.includes(candidate.rightsEvidence?.exactQuote ?? "") &&
+        source.rightsUrl === candidate.rightsEvidence?.url &&
+        source.rightsQuote === candidate.rightsEvidence?.exactQuote &&
+        source.auditedAt === response.capturedAt
+      );
+    }
+    return (
+      response.url === candidate.procurementEvidence?.purchaseUrl &&
+      response.capturedAt === candidate.procurementEvidence?.observedAt &&
+      response.httpStatus === candidate.procurementEvidence?.httpStatus &&
+      response.body.includes(candidate.modelOrSku) &&
+      response.body.includes(
+        String(candidate.procurementEvidence?.unitPrice?.amountMinor ?? ""),
+      ) &&
+      response.body.includes(
+        candidate.procurementEvidence?.availabilityStatus ?? "",
+      )
+    );
+  }
+
+  async function acceptedEvidenceIsBound(candidate) {
+    const bindings = candidate.evidenceBindings;
+    const source = sourceById.get(bindings?.sourceAuditId);
+    const visualSnapshot = source?.evidenceSnapshots?.find(
+      (entry) =>
+        entry.id === bindings?.visualSnapshotId &&
+        entry.kind === "visual",
+    );
+    if (
+      !source ||
+      !source.categories?.includes(candidate.category) ||
+      bindings?.visualImageSha256 !== candidate.imageEvidence?.sha256 ||
+      visualSnapshot?.sha256 !== candidate.imageEvidence?.sha256 ||
+      visualSnapshot?.url !== candidate.imageEvidence?.sourceUrl ||
+      visualSnapshot?.capturedAt !== candidate.imageEvidence?.capturedAt ||
+      visualSnapshot?.localPath !== candidate.localEvidenceImage
+    ) {
+      return false;
+    }
+    const [rightsValid, procurementValid] = await Promise.all([
+      validateResponseSnapshot(
+        candidate,
+        source,
+        bindings.rightsSnapshotId,
+        "rights",
+      ),
+      validateResponseSnapshot(
+        candidate,
+        source,
+        bindings.procurementSnapshotId,
+        "procurement",
+      ),
+    ]);
+    return rightsValid && procurementValid;
+  }
   for (const row of [...accepted, ...rejected]) {
     const canonical = candidateById.get(row.auditId);
     if (canonical && JSON.stringify(row) !== JSON.stringify(canonical)) {
@@ -228,12 +338,19 @@ async function main() {
       procurement.unitPrice.amountMinor > 0 &&
       /^[A-Z]{3}$/.test(procurement.unitPrice?.currency ?? "") &&
       Boolean(procurement.observedAt);
+    const evidenceBound = await acceptedEvidenceIsBound(candidate);
+    if (!evidenceBound) {
+      errors.push(
+        `${candidate.auditId}: accepted evidence is not bound to source-audit response snapshots`,
+      );
+    }
     const acceptedHardGatesFail =
       candidate.decision !== "accepted" ||
       candidate.imageEvidence?.longestEdge < 1600 ||
       visual?.visualDecision !== "accepted" ||
       visual?.cameraOrigin !== "verified-photograph" ||
       !currentPurchaseProof ||
+      !evidenceBound ||
       candidate.rejectionReasons?.length;
     if (acceptedHardGatesFail) {
       errors.push(
@@ -243,9 +360,12 @@ async function main() {
       hardGateEligibleAccepted.push(candidate);
     }
 
+    const ownerKey =
+      `${normalizeIdentity(candidate.supplier)}::${normalizeIdentity(candidate.brand)}`;
     const brandModelKey =
       `${normalizeIdentity(candidate.brand)}::${normalizeIdentity(candidate.modelOrSku)}`;
-    const skuKey = normalizeIdentity(candidate.modelOrSku);
+    const skuKey =
+      `${ownerKey}::${normalizeIdentity(candidate.modelOrSku)}`;
     const hashKey = candidate.imageEvidence?.sha256;
     for (const [map, key] of [
       [acceptedBrandModels, brandModelKey],
@@ -290,9 +410,12 @@ async function main() {
   const seenSkus = new Set();
   const seenHashes = new Set();
   const uniqueAccepted = hardGateEligibleAccepted.filter((candidate) => {
+    const ownerKey =
+      `${normalizeIdentity(candidate.supplier)}::${normalizeIdentity(candidate.brand)}`;
     const brandModelKey =
       `${normalizeIdentity(candidate.brand)}::${normalizeIdentity(candidate.modelOrSku)}`;
-    const skuKey = normalizeIdentity(candidate.modelOrSku);
+    const skuKey =
+      `${ownerKey}::${normalizeIdentity(candidate.modelOrSku)}`;
     const hashKey = candidate.imageEvidence?.sha256;
     if (
       seenBrandModels.has(brandModelKey) ||
