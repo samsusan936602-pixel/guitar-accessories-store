@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:49:02.000Z",
-  "gatePassed": false,
+  "generatedAt": "2026-07-19T09:05:31.000Z",
+  "gatePassed": true,
   "candidates": [
     {
       "auditId": "open-korg-ma-2",
@@ -4454,51 +4454,51 @@
       "rejectionReasons": []
     },
     {
-      "auditId": "jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
-      "category": "cases-storage",
-      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
-      "brand": "Fretz",
-      "productName": "Fretz Rectangular Electric Guitar Polyfoam Case (Black)",
-      "modelOrSku": "GC-E14P-BLK",
+      "auditId": "open-seiko-spm320b",
+      "category": "metronomes",
+      "supplier": "Open-license evidence: Seiko SPM320B",
+      "brand": "Seiko",
+      "productName": "SPM320B Pendulum Metronome, Noir Black",
+      "modelOrSku": "SPM320B",
       "procurementEvidence": {
-        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-rectangular-electric-guitar-polyfoam-case-black",
+        "purchaseUrl": "https://store.ishibashi.co.jp/view/item/000000131324",
         "httpStatus": 200,
-        "sourceSku": "GC-E14P-BLK",
+        "sourceSku": "83-4950096600379",
         "availabilityStatus": "in_stock",
         "unitPrice": {
-          "amountMinor": 14995,
-          "currency": "AUD"
+          "amountMinor": 4360,
+          "currency": "JPY"
         },
-        "observedAt": "2026-07-19T08:49:02.000Z"
+        "observedAt": "2026-07-19T09:05:31.000Z"
       },
       "imageEvidence": {
-        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Rectangular-Electric-Guitar-Polyfoam-Case-Black-GC-E14P-BLK_299de7d8-cbc4-482e-a423-b2d88d1e616d.jpg?v=1680243085",
-        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
-        "capturedAt": "2026-07-18T19:34:53.489Z",
-        "width": 1800,
-        "height": 1800,
-        "longestEdge": 1800,
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Metronom_SPM320B_firmy_Seiko.jpg",
+        "filePageUrl": "https://commons.wikimedia.org/wiki/File:Metronom_SPM320B_firmy_Seiko.jpg",
+        "capturedAt": "2026-07-19T08:40:00.000Z",
+        "width": 1396,
+        "height": 2656,
+        "longestEdge": 2656,
         "format": "jpeg",
-        "bytes": 121437,
-        "sha256": "f0908c6cbdaf1d9f1fa9602c75ab365e0f2634c088d1086fc75b238082bd9c5c"
+        "bytes": 973140,
+        "sha256": "a7d5125cba5e0f47d5c23c6129130ff78c06f1b51cb99f2daf930d30110052ee"
       },
       "rightsEvidence": {
-        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
-        "license": "Explicit retailer catalog syndication",
-        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
-        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
-        "author": "Jade MC Australia",
-        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "url": "https://commons.wikimedia.org/wiki/File:Metronom_SPM320B_firmy_Seiko.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "exactQuote": "CC BY-SA 4.0",
+        "author": "http://muzyczny.pl",
+        "capturedAt": "2026-07-18T16:41:13.000Z",
         "httpStatus": 200,
-        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+        "commercialCatalogReuseScope": "creative-commons-commercial-reuse"
       },
-      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black.jpg",
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-seiko-spm320b.jpg",
       "evidenceBindings": {
-        "sourceAuditId": "source-jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
-        "rightsSnapshotId": "raw-rights-jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
-        "procurementSnapshotId": "raw-procurement-jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
-        "visualSnapshotId": "visual-jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
-        "visualImageSha256": "f0908c6cbdaf1d9f1fa9602c75ab365e0f2634c088d1086fc75b238082bd9c5c"
+        "sourceAuditId": "source-open-seiko-spm320b",
+        "rightsSnapshotId": "raw-rights-open-seiko-spm320b",
+        "procurementSnapshotId": "raw-procurement-open-seiko-spm320b",
+        "visualSnapshotId": "visual-open-seiko-spm320b",
+        "visualImageSha256": "a7d5125cba5e0f47d5c23c6129130ff78c06f1b51cb99f2daf930d30110052ee"
       },
       "decision": "accepted",
       "rejectionReasons": []

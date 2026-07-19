@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "url": "https://store.ishibashi.co.jp/robots.txt",
+  "httpStatus": 404,
+  "headers": {
+    "content-type": "text/html; charset=EUC-JP",
+    "date": "Sun, 19 Jul 2026 09:05:29 GMT"
+  },
+  "fetchedAt": "2026-07-19T09:05:29.000Z",
+  "body": "<html>\r\n<head>\r\n<meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=EUC-JP\">\r\n<meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\">\r\n<META HTTP-EQUIV=\"refresh\" CONTENT=\"3;URL=/\">\r\n<title> �����Х��ڴ� 404 Not Found </title>\r\n<style type=\"text/css\">\r\n<!--\r\n* {\r\n\tmargin:0px;\r\n\tpadding:0px;\r\n}\r\na:link { text-decoration:underline; color:#0000FF;}\r\na:visited { text-decoration:none; color:#810081;}\r\na:hover { color:#0000FF; text-decoration:none;}\r\nbody{\r\n\tbackground:#fff;\r\n\ttext-align:center;\r\n\tfont-family: \"�ᥤ�ꥪ\",\"Meiryo\",\"�ҥ饮�γѥ� Pro W3\",\"Hiragino Kaku Gothic Pro\",Osaka,\"�ͣ� �Х����å�\",\"MS PGothic\",Sans-Serif;\r\n}\r\n#wrapper{\r\n\twidth:620px;\r\n\tposition: absolute;\r\n    top: 50%;\r\n    left: 50%;\r\n    margin: -200px 0 0 -310px;\r\n}\r\n#inner{\r\n\tmargin:24px auto 80px;\r\n\ttext-align:left;\r\n}\r\nh1{\r\n\tfont-size:13px;\r\n\tmargin-bottom:32px;\r\n}\r\nh3{\r\n\tmargin-top:16px;\r\n}\r\np{\r\n\tmargin-top:32px;\r\n\tfont-size:12px;\r\n}\r\n</style>\r\n</head>\r\n\r\n<body>\r\n\t<div id=\"wrapper\">\r\n    <div id=\"inner\">\r\n\t\t<h1><a href=\"/\">�����Х��ڴ�</a></h1>\r\n        <h2><img src=\"/images/notfound01.png\" alt=\"��õ���Υڡ��������Ĥ���ޤ������˿������������ޤ��󤬡��ȥåץڡ����������Ƥ�õ������������\"></h2>\r\n        <p>\r\n        \t���Υڡ�����3�ø�˥ȥåץڡ����˰�ư���ޤ���<br>\r\n\t\t\t���ڤ��ؤ��ʤ����ϡ�<a href=\"/\">������</a>�򥯥�å����Ƥ���������\r\n\t\t</p>\r\n\t</div>\r\n\t</div>\r\n</body>\r\n</html>",
+  "bodySha256": "6ebc67b982eca2c5a42e3a3cbd01c2435e940cd524824e636224244343e676de",
+  "rawBodySha256": "aa2a84c9c56fe37f90d42b4bd9f6c8862079b4e2ecedecc506f2510a3625cbe1",
+  "captureMethod": "Complete public HTTP response body."
+}

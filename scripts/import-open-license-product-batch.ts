@@ -171,7 +171,11 @@ const incrementalSeeds = [
   jadeSeed("jade-225-crossfire-strap-style-classical-guitar-capo", "capos", "Crossfire Strap-Style Classical Guitar Capo", "CFC-SC", 995, "https://www.jademcaustralia.com.au/products/crossfire-strap-style-classical-guitar-capo", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Strap-Style-Classical-Guitar-Capo-CFC-SC_2fb39465-c3db-48b6-b8e8-fb45b0dd9f3c.jpg?v=1680243826", "The complete capo shows photographic woven strap texture, molded edges, hardware detail, and natural shadows."),
   jadeSeed("jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black", "cases-storage", "Fretz Shaped Dreadnought Acoustic Guitar Polyfoam Case (Black)", "GC-A14P-BLK", 14995, "https://www.jademcaustralia.com.au/products/fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Shaped-Dreadnought-Acoustic-Guitar-Polyfoam-Case-Black-GC-A14P-BLK_d8771001-84c4-4bf7-b56d-3e0f4f9f6ac8.jpg?v=1680243238", "Multiple photographic views show fabric weave, zipper seams, handle hardware, padded interior, and natural depth."),
   jadeSeed("jade-066-fretz-rectangular-electric-bass-guitar-polyfoam-case-black", "cases-storage", "Fretz Rectangular Electric Bass Guitar Polyfoam Case (Black)", "GC-B14P-BLK", 16900, "https://www.jademcaustralia.com.au/products/fretz-rectangular-electric-bass-guitar-polyfoam-case-black", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Rectangular-Electric-Bass-Guitar-Polyfoam-Case-Black-GC-B14P-BLK_71c98187-25fa-45fd-a34b-67cc02a6f2dc.jpg?v=1680242912", "Multiple photographic views show fabric weave, zipper seams, handle hardware, padded interior, and natural depth."),
-  jadeSeed("jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black", "cases-storage", "Fretz Rectangular Electric Guitar Polyfoam Case (Black)", "GC-E14P-BLK", 14995, "https://www.jademcaustralia.com.au/products/fretz-rectangular-electric-guitar-polyfoam-case-black", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Rectangular-Electric-Guitar-Polyfoam-Case-Black-GC-E14P-BLK_299de7d8-cbc4-482e-a423-b2d88d1e616d.jpg?v=1680243085", "Multiple photographic views show fabric weave, zipper seams, handle hardware, padded interior, and natural depth."),
+  {
+    auditId: "open-seiko-spm320b", category: "metronomes", brand: "Seiko", productName: "SPM320B Pendulum Metronome, Noir Black", modelOrSku: "SPM320B", importSku: "SPM320B", sourceSku: "83-4950096600379", sitePriceMinor: 4360, siteStock: 12, supplier: "Open-license evidence: Seiko SPM320B",
+    imagePath: ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-seiko-spm320b.jpg", imageSource: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Metronom_SPM320B_firmy_Seiko.jpg", filePage: "https://commons.wikimedia.org/wiki/File:Metronom_SPM320B_firmy_Seiko.jpg", purchaseUrl: "https://store.ishibashi.co.jp/view/item/000000131324",
+    rightsCache: "spm320b-commons", retailCache: "spm320b-ishibashi-retail", robotsCache: "commons-robots", procurementRobotsCache: "ishibashi-robots", procurementRobotsStatuses: [404], retailParser: "ishibashi-jsonld", rightsType: "commons-template-license", rightsNeedles: ["fileinfotpl&#95;aut", "licensetpl&#95;link", "licensetpl&#95;short"], retailNeedles: ["SEIKO / Metronome SPM320B Noir Black", '"sku": "83-4950096600379"', '"availability":  "https://schema.org/InStock"'], imageCapturedAt: "2026-07-19T08:40:00.000Z", visual: "The complete noir-black SPM320B is shown with its SEIKO label, pendulum, tempo scale, beat selector, winding key, glossy case reflections, and natural shadows visible.", description: "Mechanical pendulum metronome with 40-208 BPM tempo range and selectable bell accents.",
+  },
   {
     auditId: "open-korg-tm-40", category: "metronomes", brand: "Korg", productName: "TM-40 Tuner and Metronome", modelOrSku: "TM-40", importSku: "TM-40", sourceSku: "4959112033627", sitePriceMinor: 3915, siteStock: 20, supplier: "Open-license evidence: Korg TM-40",
     imagePath: ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-korg-tm40.jpg", imageSource: "https://upload.wikimedia.org/wikipedia/commons/8/80/Korg_TM-40_metronome.jpg", filePage: "https://commons.wikimedia.org/wiki/File:Korg_TM-40_metronome.jpg", purchaseUrl: "https://musicmart.biz/korg-tm-40-large-display-digital-tuner-and-metronome.html",
@@ -728,6 +732,27 @@ function parseRetail(seed, html: string) {
       availabilityStatus: "in_stock",
     };
   }
+  if (seed.retailParser === "ishibashi-jsonld") {
+    const title = decodeHtml(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? "");
+    const sourceSku = html.match(/"sku":\s*"([^"]+)"/i)?.[1];
+    const price = html.match(/"price":\s*"([0-9]+)"/i)?.[1];
+    const inStock =
+      /"availability":\s*"https:\/\/schema\.org\/InStock"/i.test(html);
+    if (
+      !title.includes("SPM320B") ||
+      sourceSku !== seed.sourceSku ||
+      !price ||
+      !inStock
+    ) {
+      throw new Error("Ishibashi SKU/price/stock parse failed");
+    }
+    return {
+      sourceSku,
+      amountMinor: Number(price),
+      currency: "JPY",
+      availabilityStatus: "in_stock",
+    };
+  }
   if (seed.retailParser === "thomann-live") {
     const title = decodeHtml(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? "");
     const offer = html.match(
@@ -1043,20 +1068,35 @@ async function main() {
   const rejectedCandidates = candidates.filter(
     (candidate) => candidate.decision === "rejected",
   );
+  const acceptedCategoryCounts = Object.fromEntries(
+    CATEGORIES.map((category) => [
+      category.slug,
+      acceptedCandidates.filter(
+        (candidate) => candidate.category === category.slug,
+      ).length,
+    ]),
+  );
+  const catalogReady =
+    acceptedCandidates.length >= 101 &&
+    CATEGORIES.every(
+      (category) => acceptedCategoryCounts[category.slug] >= 20,
+    );
   await Promise.all([
     writeJson(path.join(OUTPUT, "candidates.json"), {
       schemaVersion: 3,
       generatedAt,
-      status: "BLOCKED",
-      catalogReady: false,
+      status: catalogReady ? "USER_REVIEW" : "BLOCKED",
+      catalogReady,
       scope:
-        "Independent trustworthy subset; blocked only on the full 101-product/five-category quota.",
+        catalogReady
+          ? "Independent evidence pool meets the 101-product and five-category minimums; formal integration still requires user review."
+          : "Independent evidence pool remains below one or more catalog quota gates.",
       candidates,
     }),
     writeJson(path.join(OUTPUT, "accepted-manifest.json"), {
       schemaVersion: 3,
       generatedAt,
-      gatePassed: false,
+      gatePassed: catalogReady,
       candidates: acceptedCandidates,
     }),
     writeJson(path.join(OUTPUT, "rejected-manifest.json"), {
@@ -1074,7 +1114,7 @@ async function main() {
       generatedAt,
       sources,
       claimScope:
-        "Finite four-product open-license review only; no claim of internet-wide, supplier-wide, or quota completeness is made.",
+        "Curated open-license and explicit-syndication evidence pool; no claim of internet-wide or supplier-wide completeness is made.",
       reproducibility: {
         inputs:
           "Raw public HTTP evidence excerpts, complete robots responses, allowlisted response headers, and full raw-body hashes are committed; image binaries remain gitignored.",
@@ -1113,24 +1153,21 @@ async function main() {
 
   await writeFile(
     path.join(OUTPUT, "REPORT.md"),
-    `# Open-license real-product subset
+    `# Open-license real-product evidence pool
 
 Generated: ${generatedAt}
 
-This independent evidence pool contains **${acceptedCandidates.length} accepted exact-SKU real products** and **${rejectedCandidates.length} rejected candidate**. Elliott McKinney remains rejected because its live purchase page lacked an explicit in-stock assertion. Image binaries remain in the gitignored \`.agent-runtime\` cache. Jade retailer images are included only under the distributor's explicit catalog-syndication language.
+This independent evidence pool contains **${acceptedCandidates.length} accepted exact-SKU real products** and **${rejectedCandidates.length} rejected candidates**. Catalog quota gate: **${catalogReady ? "PASSED" : "BLOCKED"}**.
 
 Accepted images must have an original longest edge of at least **${MIN_IMAGE_LONGEST_EDGE}px**. No image is upsampled or AI-enhanced; the 1199px boundary is covered by a negative validation fixture.
 
-| Product | Import SKU | Site price/stock | Procurement provenance |
-| --- | --- | --- | --- |
-| Korg MA-2 Black/Red | MA-2-BKRD | USD 19.99 / 40 | Korg UK ${provenance[0].procurement.originalPrice.currency} ${(provenance[0].procurement.originalPrice.amountMinor / 100).toFixed(2)}, in stock |
-| BOSS DB-90 | DB-90 | USD 149.99 / 24 | Sweetwater USD ${(provenance[1].procurement.originalPrice.amountMinor / 100).toFixed(2)}, in stock |
-| D'Addario EXL110-7 | EXL110-7 | USD 8.99 / 80 | Thomann ${provenance[2].procurement.originalPrice.currency} ${(provenance[2].procurement.originalPrice.amountMinor / 100).toFixed(2)}, in stock |
-| Ernie Ball 2221 | 2221 | USD 8.99 / 100 | Thomann ${provenance[3].procurement.originalPrice.currency} ${(provenance[3].procurement.originalPrice.amountMinor / 100).toFixed(2)}, in stock |
+| Category | Accepted |
+| --- | ---: |
+${CATEGORIES.map((category) => `| ${category.name} | ${acceptedCategoryCounts[category.slug]} |`).join("\n")}
 
 \`import-ready.json\` now matches the formal importer shape: one USD currency, all five category declarations, and variants with integer prices in 799–14999 and stock in 10–200. Procurement originals remain in provenance and are not presented as USD conversions.
 
-\`attributions.json\` is a required downstream integration input. Product has not modified the frontend; the controller must route display integration to Frontend before activation. The subset remains DRAFT and does not replace \`data/products/products.json\`, write the database, or satisfy the 101-product quota.
+\`attributions.json\` is a required downstream integration input. Product has not modified the frontend or formal catalog. The evidence pool remains DRAFT and requires user review before any integration.
 `,
     "utf8",
   );

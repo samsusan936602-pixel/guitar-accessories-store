@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-07-19T08:49:02.000Z",
+  "generatedAt": "2026-07-19T09:05:31.000Z",
   "integrationRequired": true,
   "integrationNotes": [
     "Frontend integration must render or link the applicable attribution for every displayed product image.",
@@ -810,12 +810,12 @@
       "changes": "None"
     },
     {
-      "auditId": "jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Rectangular-Electric-Guitar-Polyfoam-Case-Black-GC-E14P-BLK_299de7d8-cbc4-482e-a423-b2d88d1e616d.jpg?v=1680243085",
-      "author": "Jade MC Australia",
-      "license": "Explicit retailer catalog syndication",
-      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
-      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "auditId": "open-seiko-spm320b",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Metronom_SPM320B_firmy_Seiko.jpg",
+      "author": "http://muzyczny.pl",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Metronom_SPM320B_firmy_Seiko.jpg",
       "changes": "None"
     },
     {

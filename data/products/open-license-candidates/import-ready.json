@@ -1804,22 +1804,22 @@
       ]
     },
     {
-      "slug": "jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
-      "name": "Fretz Rectangular Electric Guitar Polyfoam Case (Black)",
-      "brand": "Fretz",
-      "categorySlug": "cases-storage",
-      "description": "Fretz Rectangular Electric Guitar Polyfoam Case (Black), documented by the manufacturer's Australian distributor catalog.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Rectangular-Electric-Guitar-Polyfoam-Case-Black-GC-E14P-BLK_299de7d8-cbc4-482e-a423-b2d88d1e616d.jpg?v=1680243085",
+      "slug": "seiko-spm320b",
+      "name": "SPM320B Pendulum Metronome, Noir Black",
+      "brand": "Seiko",
+      "categorySlug": "metronomes",
+      "description": "Mechanical pendulum metronome with 40-208 BPM tempo range and selectable bell accents.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Metronom_SPM320B_firmy_Seiko.jpg",
       "images": [
-        "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Rectangular-Electric-Guitar-Polyfoam-Case-Black-GC-E14P-BLK_299de7d8-cbc4-482e-a423-b2d88d1e616d.jpg?v=1680243085"
+        "https://upload.wikimedia.org/wikipedia/commons/3/3d/Metronom_SPM320B_firmy_Seiko.jpg"
       ],
       "status": "DRAFT",
       "variants": [
         {
-          "sku": "GC-E14P-BLK",
-          "name": "GC-E14P-BLK",
-          "priceMinor": 14995,
-          "stock": 24
+          "sku": "SPM320B",
+          "name": "SPM320B",
+          "priceMinor": 4360,
+          "stock": 12
         }
       ]
     },
@@ -3648,20 +3648,20 @@
       }
     },
     {
-      "auditId": "jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
-      "importSku": "GC-E14P-BLK",
+      "auditId": "open-seiko-spm320b",
+      "importSku": "SPM320B",
       "sitePrice": {
-        "amountMinor": 14995,
+        "amountMinor": 4360,
         "currency": "USD"
       },
       "procurement": {
-        "sourceSku": "GC-E14P-BLK",
-        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-rectangular-electric-guitar-polyfoam-case-black",
-        "observedAt": "2026-07-19T08:49:02.000Z",
+        "sourceSku": "83-4950096600379",
+        "purchaseUrl": "https://store.ishibashi.co.jp/view/item/000000131324",
+        "observedAt": "2026-07-19T09:05:31.000Z",
         "availabilityStatus": "in_stock",
         "originalPrice": {
-          "amountMinor": 14995,
-          "currency": "AUD"
+          "amountMinor": 4360,
+          "currency": "JPY"
         }
       }
     },

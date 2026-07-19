@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:49:02.000Z",
+  "generatedAt": "2026-07-19T09:05:31.000Z",
   "decisions": [
     {
       "auditId": "open-korg-ma-2",
@@ -993,14 +993,14 @@
       "reviewer": "Product agent"
     },
     {
-      "auditId": "jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
-      "sku": "GC-E14P-BLK",
-      "category": "cases-storage",
-      "imageSha256": "f0908c6cbdaf1d9f1fa9602c75ab365e0f2634c088d1086fc75b238082bd9c5c",
+      "auditId": "open-seiko-spm320b",
+      "sku": "SPM320B",
+      "category": "metronomes",
+      "imageSha256": "a7d5125cba5e0f47d5c23c6129130ff78c06f1b51cb99f2daf930d30110052ee",
       "visualDecision": "accepted",
       "cameraOrigin": "verified-photograph",
-      "observation": "Multiple photographic views show fabric weave, zipper seams, handle hardware, padded interior, and natural depth.",
-      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "observation": "The complete noir-black SPM320B is shown with its SEIKO label, pendulum, tempo scale, beat selector, winding key, glossy case reflections, and natural shadows visible.",
+      "reviewedAt": "2026-07-19T08:40:00.000Z",
       "reviewer": "Product agent"
     },
     {

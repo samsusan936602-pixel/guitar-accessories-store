@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:49:02.000Z",
+  "generatedAt": "2026-07-19T09:05:31.000Z",
   "sources": [
     {
       "id": "source-open-korg-ma-2",
@@ -5398,62 +5398,61 @@
       ]
     },
     {
-      "id": "source-jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
-      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "id": "source-open-seiko-spm320b",
+      "supplier": "Open-license evidence: Seiko SPM320B",
       "categories": [
-        "cases-storage"
+        "metronomes"
       ],
-      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
-      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
-      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Metronom_SPM320B_firmy_Seiko.jpg",
+      "rightsQuote": "CC BY-SA 4.0",
+      "auditedAt": "2026-07-18T16:41:13.000Z",
       "status": "accepted-open-license",
       "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
       "evidenceSnapshots": [
         {
-          "id": "commons-robots-jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
+          "id": "commons-robots-open-seiko-spm320b",
           "kind": "raw-robots",
-          "localPath": "evidence-snapshots/jade-robots.json",
-          "url": "https://www.jademcaustralia.com.au/robots.txt",
-          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "localPath": "evidence-snapshots/commons-robots.json",
+          "url": "https://commons.wikimedia.org/robots.txt",
+          "capturedAt": "2026-07-19T06:30:02.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "41f36a7da62ea6b98b1ccea47c4bd170afbf74f716044467276d8f34210e3db0"
         },
         {
-          "id": "procurement-robots-jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
-          "kind": "raw-robots",
-          "localPath": "evidence-snapshots/jade-robots.json",
-          "url": "https://www.jademcaustralia.com.au/robots.txt",
-          "capturedAt": "2026-07-19T07:36:06.000Z",
-          "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "id": "procurement-robots-open-seiko-spm320b",
+          "kind": "raw-robots-not-found",
+          "localPath": "evidence-snapshots/ishibashi-robots.json",
+          "url": "https://store.ishibashi.co.jp/robots.txt",
+          "capturedAt": "2026-07-19T09:05:29.000Z",
+          "httpStatus": 404,
+          "sha256": "1f8a205cbc533f627824e238cc8038eb43ac2660557f88e8a990b547ee4f7f62",
+          "interpretation": "No robots rules file exists at the origin-standard path; the product page itself was captured with HTTP 200."
         },
         {
-          "id": "raw-rights-jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
+          "id": "raw-rights-open-seiko-spm320b",
           "kind": "raw-rights",
-          "localPath": "evidence-snapshots/jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black-raw-rights.json",
-          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
-          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "localPath": "evidence-snapshots/open-seiko-spm320b-raw-rights.json",
+          "url": "https://commons.wikimedia.org/wiki/File:Metronom_SPM320B_firmy_Seiko.jpg",
+          "capturedAt": "2026-07-18T16:41:13.000Z",
           "httpStatus": 200,
-          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+          "sha256": "d0527f17d67127e01b90face31b1eb891a5bc72a5bd978fe0f1574981bd895af"
         },
         {
-          "id": "raw-procurement-jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
+          "id": "raw-procurement-open-seiko-spm320b",
           "kind": "raw-procurement",
-          "localPath": "evidence-snapshots/jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black-raw-procurement.json",
-          "url": "https://www.jademcaustralia.com.au/products/fretz-rectangular-electric-guitar-polyfoam-case-black",
-          "capturedAt": "2026-07-19T08:49:02.000Z",
+          "localPath": "evidence-snapshots/open-seiko-spm320b-raw-procurement.json",
+          "url": "https://store.ishibashi.co.jp/view/item/000000131324",
+          "capturedAt": "2026-07-19T09:05:31.000Z",
           "httpStatus": 200,
-          "sha256": "0eccd8fbed0e583c49b53532cbb691d6e3f11cd7f930076da210987461e81806"
+          "sha256": "d01c0f052345818a0fc0505b3c3bb442131f0152b0f5b9c5c01cf7939fc25669"
         },
         {
-          "id": "visual-jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
+          "id": "visual-open-seiko-spm320b",
           "kind": "visual",
-          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black.jpg",
-          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Rectangular-Electric-Guitar-Polyfoam-Case-Black-GC-E14P-BLK_299de7d8-cbc4-482e-a423-b2d88d1e616d.jpg?v=1680243085",
-          "capturedAt": "2026-07-18T19:34:53.489Z",
-          "sha256": "f0908c6cbdaf1d9f1fa9602c75ab365e0f2634c088d1086fc75b238082bd9c5c"
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-seiko-spm320b.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Metronom_SPM320B_firmy_Seiko.jpg",
+          "capturedAt": "2026-07-19T08:40:00.000Z",
+          "sha256": "a7d5125cba5e0f47d5c23c6129130ff78c06f1b51cb99f2daf930d30110052ee"
         }
       ]
     },
@@ -6169,7 +6168,7 @@
       ]
     }
   ],
-  "claimScope": "Finite four-product open-license review only; no claim of internet-wide, supplier-wide, or quota completeness is made.",
+  "claimScope": "Curated open-license and explicit-syndication evidence pool; no claim of internet-wide or supplier-wide completeness is made.",
   "reproducibility": {
     "inputs": "Raw public HTTP evidence excerpts, complete robots responses, allowlisted response headers, and full raw-body hashes are committed; image binaries remain gitignored.",
     "procedure": [
