@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T07:51:03.000Z",
+  "generatedAt": "2026-07-19T07:54:56.000Z",
   "sources": [
     {
       "id": "source-open-korg-ma-2",
@@ -1314,6 +1314,606 @@
           "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_71mm-Guitar-Picks-10-Pack-Assorted-CPP-3-10.jpg?v=1680243746",
           "capturedAt": "2026-07-18T19:34:53.489Z",
           "sha256": "2439acd6fe4f42c3d8005bb7bc26e736321d8a1586b89b5e1d642fcb59c6c307"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "procurement-robots-jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "raw-rights-jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/fretz-woodie-d-style-acoustic-guitar-capo-mahogany",
+          "capturedAt": "2026-07-19T07:54:38.000Z",
+          "httpStatus": 200,
+          "sha256": "33ba9c2fe55671d275e60a75a7d773e1e5ff03cee166afa09229112f0c0f62b7"
+        },
+        {
+          "id": "visual-jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Acoustic-Guitar-Capo-Mahogany-WC-AG-MAH_272dacb6-894c-476b-9bd3-3bcb1ebeb83a.jpg?v=1680240778",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "fb4e23c0cb3eb67fd5053f2e4a17c259891d4d68c0d4e15f78b51d6a3676bff0"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-093-martinez-deluxe-acoustic-guitar-capo-maple",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-093-martinez-deluxe-acoustic-guitar-capo-maple",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "procurement-robots-jade-093-martinez-deluxe-acoustic-guitar-capo-maple",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "raw-rights-jade-093-martinez-deluxe-acoustic-guitar-capo-maple",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-093-martinez-deluxe-acoustic-guitar-capo-maple-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-093-martinez-deluxe-acoustic-guitar-capo-maple",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-093-martinez-deluxe-acoustic-guitar-capo-maple-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/martinez-deluxe-acoustic-guitar-capo-maple",
+          "capturedAt": "2026-07-19T07:54:41.000Z",
+          "httpStatus": 200,
+          "sha256": "d629683c4ad311c1a84e225a3af767c0c03011532a1acb07d19266e99fc1f0b2"
+        },
+        {
+          "id": "visual-jade-093-martinez-deluxe-acoustic-guitar-capo-maple",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-093-martinez-deluxe-acoustic-guitar-capo-maple.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Martinez-Deluxe-Acoustic-Guitar-Capo-Maple-MGC-AG-MAP_bb2d4a23-19eb-4404-acf5-0850cdefa5e9.jpg?v=1680242053",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "ebce5f5df4dd544218e34f29a1d6bbe144c1ed5452dad9e6b0e964ce5f1c5348"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-117-crossfire-universal-acoustic-and-classical-guitar-capo-black",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-117-crossfire-universal-acoustic-and-classical-guitar-capo-black",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "procurement-robots-jade-117-crossfire-universal-acoustic-and-classical-guitar-capo-black",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "raw-rights-jade-117-crossfire-universal-acoustic-and-classical-guitar-capo-black",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-117-crossfire-universal-acoustic-and-classical-guitar-capo-black-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-117-crossfire-universal-acoustic-and-classical-guitar-capo-black",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-117-crossfire-universal-acoustic-and-classical-guitar-capo-black-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-universal-guitar-capo-to-suit-acoustic-or-classical-guitar",
+          "capturedAt": "2026-07-19T07:54:43.000Z",
+          "httpStatus": 200,
+          "sha256": "cc3efd0c7760687eb949b87f2eab316be510758b60bd8233d4b5843315126475"
+        },
+        {
+          "id": "visual-jade-117-crossfire-universal-acoustic-and-classical-guitar-capo-black",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-117-crossfire-universal-acoustic-and-classical-guitar-capo-black.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Universal-Acoustic-and-Classical-Guitar-Capo-Black-CFC-U-BLK_85867ba3-1549-475c-bd22-049e06e2c338.jpg?v=1680239431",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "697d3e029d31405fde0d90f4d654a27423c896f0b8c4454ff35d2bff73b64490"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-119-tiki-adjustable-roller-ukulele-capo-white",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-119-tiki-adjustable-roller-ukulele-capo-white",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "procurement-robots-jade-119-tiki-adjustable-roller-ukulele-capo-white",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "raw-rights-jade-119-tiki-adjustable-roller-ukulele-capo-white",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-119-tiki-adjustable-roller-ukulele-capo-white-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-119-tiki-adjustable-roller-ukulele-capo-white",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-119-tiki-adjustable-roller-ukulele-capo-white-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/tiki-ukulele-adjustable-roller-capo",
+          "capturedAt": "2026-07-19T07:54:45.000Z",
+          "httpStatus": 200,
+          "sha256": "8d01e6decc957f23fe8ab3d7c752e406f57042a5822fe153903c29e0e91ffe79"
+        },
+        {
+          "id": "visual-jade-119-tiki-adjustable-roller-ukulele-capo-white",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-119-tiki-adjustable-roller-ukulele-capo-white.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Adjustable-Roller-Ukulele-Capo-White-UC-7P-WHT_34c70452-14d8-4105-aab1-f9fa1aab02a2.jpg?v=1680239248",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "22523b9c0727c4d2f7584f23f9b9ea368ceaf18f79dbe57adfe2d190a39256dd"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-120-tiki-adjustable-roller-ukulele-capo-silver",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-120-tiki-adjustable-roller-ukulele-capo-silver",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "procurement-robots-jade-120-tiki-adjustable-roller-ukulele-capo-silver",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "raw-rights-jade-120-tiki-adjustable-roller-ukulele-capo-silver",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-120-tiki-adjustable-roller-ukulele-capo-silver-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-120-tiki-adjustable-roller-ukulele-capo-silver",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-120-tiki-adjustable-roller-ukulele-capo-silver-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/tiki-ukulele-adjustable-roller-capo-silver",
+          "capturedAt": "2026-07-19T07:54:46.000Z",
+          "httpStatus": 200,
+          "sha256": "db9c139f4c50387dcb47eab7d988f851321d2f818d896cadf0c180973dc185e6"
+        },
+        {
+          "id": "visual-jade-120-tiki-adjustable-roller-ukulele-capo-silver",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-120-tiki-adjustable-roller-ukulele-capo-silver.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Adjustable-Roller-Ukulele-Capo-Silver-UC-7P-SLV_2837cd4f-ec2f-4bdc-b647-e31312e75a45.jpg?v=1680239249",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "9adb2cb6109627ab6315fa4bb403a1067f6cd6fe428856443106e9041889bf9a"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-121-tiki-adjustable-roller-ukulele-capo-black",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-121-tiki-adjustable-roller-ukulele-capo-black",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "procurement-robots-jade-121-tiki-adjustable-roller-ukulele-capo-black",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "raw-rights-jade-121-tiki-adjustable-roller-ukulele-capo-black",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-121-tiki-adjustable-roller-ukulele-capo-black-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-121-tiki-adjustable-roller-ukulele-capo-black",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-121-tiki-adjustable-roller-ukulele-capo-black-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/tiki-ukulele-adjustable-roller-capo-black",
+          "capturedAt": "2026-07-19T07:54:49.000Z",
+          "httpStatus": 200,
+          "sha256": "05043fae4e03e458871d0d91b1ebc44a23278daa414b709c9690bcf64da3bb8e"
+        },
+        {
+          "id": "visual-jade-121-tiki-adjustable-roller-ukulele-capo-black",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-121-tiki-adjustable-roller-ukulele-capo-black.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Adjustable-Roller-Ukulele-Capo-Black-UC-7P-BLK_5388c420-c4dd-4669-bfd5-bd64f38912fe.jpg?v=1680239248",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "e4b14204d539973c3e8e8daadaa1267458014fe35e11283a428b83a13d933890"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-122-tiki-quick-grip-ukulele-capo-black",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-122-tiki-quick-grip-ukulele-capo-black",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "procurement-robots-jade-122-tiki-quick-grip-ukulele-capo-black",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "raw-rights-jade-122-tiki-quick-grip-ukulele-capo-black",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-122-tiki-quick-grip-ukulele-capo-black-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-122-tiki-quick-grip-ukulele-capo-black",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-122-tiki-quick-grip-ukulele-capo-black-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/tiki-quick-grip-ukulele-capo-black",
+          "capturedAt": "2026-07-19T07:54:51.000Z",
+          "httpStatus": 200,
+          "sha256": "49f0c480697e7192f566554a449df1668c24c1469ea4d731a855be2a48f251fa"
+        },
+        {
+          "id": "visual-jade-122-tiki-quick-grip-ukulele-capo-black",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-122-tiki-quick-grip-ukulele-capo-black.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Quick-Grip-Ukulele-Capo-Black-UC-6P-BLK_39b072d1-e9ee-490e-a9c9-5d086a990d2a.jpg?v=1680239248",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "7eb3dd2cb8dc7bab852a111f95d5f597142b034295ebca10b283b041e1dfca6a"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-123-tiki-quick-grip-ukulele-capo-white",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-123-tiki-quick-grip-ukulele-capo-white",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "procurement-robots-jade-123-tiki-quick-grip-ukulele-capo-white",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "raw-rights-jade-123-tiki-quick-grip-ukulele-capo-white",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-123-tiki-quick-grip-ukulele-capo-white-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-123-tiki-quick-grip-ukulele-capo-white",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-123-tiki-quick-grip-ukulele-capo-white-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/tiki-quick-grip-ukulele-capo-white",
+          "capturedAt": "2026-07-19T07:54:52.000Z",
+          "httpStatus": 200,
+          "sha256": "a653d5514efe2af971215101dd54ff9e0e5a9596793e0c802d0048ac54239710"
+        },
+        {
+          "id": "visual-jade-123-tiki-quick-grip-ukulele-capo-white",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-123-tiki-quick-grip-ukulele-capo-white.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Quick-Grip-Ukulele-Capo-White-UC-6P-WHT_1642d961-d062-4aee-83ce-60feb89ed876.jpg?v=1680239249",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "25187075f0d4db14f4eef5087c692919c189dbd587d55183067565b0e39276ef"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-124-crossfire-universal-acoustic-and-classical-guitar-capo-mahogany",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-124-crossfire-universal-acoustic-and-classical-guitar-capo-mahogany",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "procurement-robots-jade-124-crossfire-universal-acoustic-and-classical-guitar-capo-mahogany",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "raw-rights-jade-124-crossfire-universal-acoustic-and-classical-guitar-capo-mahogany",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-124-crossfire-universal-acoustic-and-classical-guitar-capo-mahogany-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-124-crossfire-universal-acoustic-and-classical-guitar-capo-mahogany",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-124-crossfire-universal-acoustic-and-classical-guitar-capo-mahogany-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-universal-acoustic-guitar-capo-mahogany",
+          "capturedAt": "2026-07-19T07:54:54.000Z",
+          "httpStatus": 200,
+          "sha256": "e33570ef6fa0184c2030472d414163fae8b2ca74fae6babeee421081fc9bde5b"
+        },
+        {
+          "id": "visual-jade-124-crossfire-universal-acoustic-and-classical-guitar-capo-mahogany",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-124-crossfire-universal-acoustic-and-classical-guitar-capo-mahogany.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Universal-Acoustic-and-Classical-Guitar-Capo-Mahogany-CFC-U-MAH_a6a1fcb1-a598-4d27-91ad-2355b9d74338.jpg?v=1680239090",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "c863f64c64a6b642b0f7b86c049a06daed6dbc7f927a02b8925b3a8051efbd35"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "procurement-robots-jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "raw-rights-jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-universal-acoustic-guitar-capo-silver",
+          "capturedAt": "2026-07-19T07:54:56.000Z",
+          "httpStatus": 200,
+          "sha256": "129add96e89135a11893c47960fb238495121f65c8092f6b3ee02c47bbf71b67"
+        },
+        {
+          "id": "visual-jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Universal-Acoustic-and-Classical-Guitar-Capo-Silver-CFC-U-SLV_7ea66746-f7d3-4a27-bdf1-024289e404c5.jpg?v=1680239103",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "003511c474d7dda22ecc42bf5f3b728d13cf31d75aa8c588b86110336bfad7fa"
         }
       ]
     },

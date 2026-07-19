@@ -464,6 +464,206 @@
       ]
     },
     {
+      "slug": "jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany",
+      "name": "Fretz 'Woodie' Trigger-Style Acoustic Guitar Capo (Mahogany)",
+      "brand": "Crossfire",
+      "categorySlug": "capos",
+      "description": "Fretz 'Woodie' Trigger-Style Acoustic Guitar Capo (Mahogany), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Acoustic-Guitar-Capo-Mahogany-WC-AG-MAH_272dacb6-894c-476b-9bd3-3bcb1ebeb83a.jpg?v=1680240778",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Acoustic-Guitar-Capo-Mahogany-WC-AG-MAH_272dacb6-894c-476b-9bd3-3bcb1ebeb83a.jpg?v=1680240778"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "WC-AG-MAH",
+          "name": "WC-AG-MAH",
+          "priceMinor": 3295,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-093-martinez-deluxe-acoustic-guitar-capo-maple",
+      "name": "Martinez Deluxe Acoustic Guitar Capo (Maple)",
+      "brand": "Crossfire",
+      "categorySlug": "capos",
+      "description": "Martinez Deluxe Acoustic Guitar Capo (Maple), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Martinez-Deluxe-Acoustic-Guitar-Capo-Maple-MGC-AG-MAP_bb2d4a23-19eb-4404-acf5-0850cdefa5e9.jpg?v=1680242053",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Martinez-Deluxe-Acoustic-Guitar-Capo-Maple-MGC-AG-MAP_bb2d4a23-19eb-4404-acf5-0850cdefa5e9.jpg?v=1680242053"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "MGC-AG-MAP",
+          "name": "MGC-AG-MAP",
+          "priceMinor": 3295,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-117-crossfire-universal-acoustic-and-classical-guitar-capo-black",
+      "name": "Crossfire Universal Acoustic and Classical Guitar Capo (Black)",
+      "brand": "Crossfire",
+      "categorySlug": "capos",
+      "description": "Crossfire Universal Acoustic and Classical Guitar Capo (Black), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Universal-Acoustic-and-Classical-Guitar-Capo-Black-CFC-U-BLK_85867ba3-1549-475c-bd22-049e06e2c338.jpg?v=1680239431",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Universal-Acoustic-and-Classical-Guitar-Capo-Black-CFC-U-BLK_85867ba3-1549-475c-bd22-049e06e2c338.jpg?v=1680239431"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CFC-U-BLK",
+          "name": "CFC-U-BLK",
+          "priceMinor": 2795,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-119-tiki-adjustable-roller-ukulele-capo-white",
+      "name": "Tiki Adjustable Roller Ukulele Capo (White)",
+      "brand": "Crossfire",
+      "categorySlug": "capos",
+      "description": "Tiki Adjustable Roller Ukulele Capo (White), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Adjustable-Roller-Ukulele-Capo-White-UC-7P-WHT_34c70452-14d8-4105-aab1-f9fa1aab02a2.jpg?v=1680239248",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Adjustable-Roller-Ukulele-Capo-White-UC-7P-WHT_34c70452-14d8-4105-aab1-f9fa1aab02a2.jpg?v=1680239248"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "UC-7P-WHT",
+          "name": "UC-7P-WHT",
+          "priceMinor": 2295,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-120-tiki-adjustable-roller-ukulele-capo-silver",
+      "name": "Tiki Adjustable Roller Ukulele Capo (Silver)",
+      "brand": "Crossfire",
+      "categorySlug": "capos",
+      "description": "Tiki Adjustable Roller Ukulele Capo (Silver), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Adjustable-Roller-Ukulele-Capo-Silver-UC-7P-SLV_2837cd4f-ec2f-4bdc-b647-e31312e75a45.jpg?v=1680239249",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Adjustable-Roller-Ukulele-Capo-Silver-UC-7P-SLV_2837cd4f-ec2f-4bdc-b647-e31312e75a45.jpg?v=1680239249"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "UC-7P-SLV",
+          "name": "UC-7P-SLV",
+          "priceMinor": 2295,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-121-tiki-adjustable-roller-ukulele-capo-black",
+      "name": "Tiki Adjustable Roller Ukulele Capo (Black)",
+      "brand": "Crossfire",
+      "categorySlug": "capos",
+      "description": "Tiki Adjustable Roller Ukulele Capo (Black), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Adjustable-Roller-Ukulele-Capo-Black-UC-7P-BLK_5388c420-c4dd-4669-bfd5-bd64f38912fe.jpg?v=1680239248",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Adjustable-Roller-Ukulele-Capo-Black-UC-7P-BLK_5388c420-c4dd-4669-bfd5-bd64f38912fe.jpg?v=1680239248"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "UC-7P-BLK",
+          "name": "UC-7P-BLK",
+          "priceMinor": 2295,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-122-tiki-quick-grip-ukulele-capo-black",
+      "name": "Tiki Quick-Grip Ukulele Capo (Black)",
+      "brand": "Crossfire",
+      "categorySlug": "capos",
+      "description": "Tiki Quick-Grip Ukulele Capo (Black), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Quick-Grip-Ukulele-Capo-Black-UC-6P-BLK_39b072d1-e9ee-490e-a9c9-5d086a990d2a.jpg?v=1680239248",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Quick-Grip-Ukulele-Capo-Black-UC-6P-BLK_39b072d1-e9ee-490e-a9c9-5d086a990d2a.jpg?v=1680239248"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "UC-6P-BLK",
+          "name": "UC-6P-BLK",
+          "priceMinor": 1795,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-123-tiki-quick-grip-ukulele-capo-white",
+      "name": "Tiki Quick-Grip Ukulele Capo (White)",
+      "brand": "Crossfire",
+      "categorySlug": "capos",
+      "description": "Tiki Quick-Grip Ukulele Capo (White), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Quick-Grip-Ukulele-Capo-White-UC-6P-WHT_1642d961-d062-4aee-83ce-60feb89ed876.jpg?v=1680239249",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Quick-Grip-Ukulele-Capo-White-UC-6P-WHT_1642d961-d062-4aee-83ce-60feb89ed876.jpg?v=1680239249"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "UC-6P-WHT",
+          "name": "UC-6P-WHT",
+          "priceMinor": 1795,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-124-crossfire-universal-acoustic-and-classical-guitar-capo-mahogany",
+      "name": "Crossfire Universal Acoustic and Classical Guitar Capo (Mahogany)",
+      "brand": "Crossfire",
+      "categorySlug": "capos",
+      "description": "Crossfire Universal Acoustic and Classical Guitar Capo (Mahogany), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Universal-Acoustic-and-Classical-Guitar-Capo-Mahogany-CFC-U-MAH_a6a1fcb1-a598-4d27-91ad-2355b9d74338.jpg?v=1680239090",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Universal-Acoustic-and-Classical-Guitar-Capo-Mahogany-CFC-U-MAH_a6a1fcb1-a598-4d27-91ad-2355b9d74338.jpg?v=1680239090"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CFC-U-MAH",
+          "name": "CFC-U-MAH",
+          "priceMinor": 2795,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver",
+      "name": "Crossfire Universal Acoustic and Classical Guitar Capo (Silver)",
+      "brand": "Crossfire",
+      "categorySlug": "capos",
+      "description": "Crossfire Universal Acoustic and Classical Guitar Capo (Silver), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Universal-Acoustic-and-Classical-Guitar-Capo-Silver-CFC-U-SLV_7ea66746-f7d3-4a27-bdf1-024289e404c5.jpg?v=1680239103",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Universal-Acoustic-and-Classical-Guitar-Capo-Silver-CFC-U-SLV_7ea66746-f7d3-4a27-bdf1-024289e404c5.jpg?v=1680239103"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CFC-U-SLV",
+          "name": "CFC-U-SLV",
+          "priceMinor": 2795,
+          "stock": 24
+        }
+      ]
+    },
+    {
       "slug": "kyser-kg6b",
       "name": "Quick-Change Guitar Capo, Black",
       "brand": "Kyser",
@@ -877,6 +1077,186 @@
         "availabilityStatus": "in_stock",
         "originalPrice": {
           "amountMinor": 595,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany",
+      "importSku": "WC-AG-MAH",
+      "sitePrice": {
+        "amountMinor": 3295,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "WC-AG-MAH",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-woodie-d-style-acoustic-guitar-capo-mahogany",
+        "observedAt": "2026-07-19T07:54:38.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 3295,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-093-martinez-deluxe-acoustic-guitar-capo-maple",
+      "importSku": "MGC-AG-MAP",
+      "sitePrice": {
+        "amountMinor": 3295,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "MGC-AG-MAP",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/martinez-deluxe-acoustic-guitar-capo-maple",
+        "observedAt": "2026-07-19T07:54:41.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 3295,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-117-crossfire-universal-acoustic-and-classical-guitar-capo-black",
+      "importSku": "CFC-U-BLK",
+      "sitePrice": {
+        "amountMinor": 2795,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CFC-U-BLK",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-universal-guitar-capo-to-suit-acoustic-or-classical-guitar",
+        "observedAt": "2026-07-19T07:54:43.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 2795,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-119-tiki-adjustable-roller-ukulele-capo-white",
+      "importSku": "UC-7P-WHT",
+      "sitePrice": {
+        "amountMinor": 2295,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "UC-7P-WHT",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/tiki-ukulele-adjustable-roller-capo",
+        "observedAt": "2026-07-19T07:54:45.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 2295,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-120-tiki-adjustable-roller-ukulele-capo-silver",
+      "importSku": "UC-7P-SLV",
+      "sitePrice": {
+        "amountMinor": 2295,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "UC-7P-SLV",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/tiki-ukulele-adjustable-roller-capo-silver",
+        "observedAt": "2026-07-19T07:54:46.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 2295,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-121-tiki-adjustable-roller-ukulele-capo-black",
+      "importSku": "UC-7P-BLK",
+      "sitePrice": {
+        "amountMinor": 2295,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "UC-7P-BLK",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/tiki-ukulele-adjustable-roller-capo-black",
+        "observedAt": "2026-07-19T07:54:49.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 2295,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-122-tiki-quick-grip-ukulele-capo-black",
+      "importSku": "UC-6P-BLK",
+      "sitePrice": {
+        "amountMinor": 1795,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "UC-6P-BLK",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/tiki-quick-grip-ukulele-capo-black",
+        "observedAt": "2026-07-19T07:54:51.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1795,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-123-tiki-quick-grip-ukulele-capo-white",
+      "importSku": "UC-6P-WHT",
+      "sitePrice": {
+        "amountMinor": 1795,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "UC-6P-WHT",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/tiki-quick-grip-ukulele-capo-white",
+        "observedAt": "2026-07-19T07:54:52.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1795,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-124-crossfire-universal-acoustic-and-classical-guitar-capo-mahogany",
+      "importSku": "CFC-U-MAH",
+      "sitePrice": {
+        "amountMinor": 2795,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CFC-U-MAH",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-universal-acoustic-guitar-capo-mahogany",
+        "observedAt": "2026-07-19T07:54:54.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 2795,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver",
+      "importSku": "CFC-U-SLV",
+      "sitePrice": {
+        "amountMinor": 2795,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CFC-U-SLV",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-universal-acoustic-guitar-capo-silver",
+        "observedAt": "2026-07-19T07:54:56.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 2795,
           "currency": "AUD"
         }
       }
