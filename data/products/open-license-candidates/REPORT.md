@@ -1,8 +1,8 @@
 # Open-license real-product subset
 
-Generated: 2026-07-19T07:36:52.000Z
+Generated: 2026-07-19T07:51:03.000Z
 
-This independent evidence pool contains **13 accepted exact-SKU real products** and **1 rejected candidate**. The current 10-item checkpoint added nine accepted products; Elliott McKinney was rejected because its live purchase page lacked an explicit in-stock assertion. Image binaries remain in the gitignored `.agent-runtime` cache. Jade retailer images are included only under the distributor's explicit catalog-syndication language.
+This independent evidence pool contains **23 accepted exact-SKU real products** and **1 rejected candidate**. Elliott McKinney remains rejected because its live purchase page lacked an explicit in-stock assertion. Image binaries remain in the gitignored `.agent-runtime` cache. Jade retailer images are included only under the distributor's explicit catalog-syndication language.
 
 | Product | Import SKU | Site price/stock | Procurement provenance |
 | --- | --- | --- | --- |

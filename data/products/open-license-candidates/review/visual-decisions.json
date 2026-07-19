@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T07:36:52.000Z",
+  "generatedAt": "2026-07-19T07:51:03.000Z",
   "decisions": [
     {
       "auditId": "open-korg-ma-2",
@@ -131,6 +131,116 @@
       "visualDecision": "accepted",
       "cameraOrigin": "verified-photograph",
       "observation": "Two photographic views show natural texture, hardware reflections, and case depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-018-crossfire-deltek-0-58mm-canned-guitar-picks-20-pack-assorted",
+      "sku": "CPT-D58T-20",
+      "category": "picks",
+      "imageSha256": "3149993ceb7d7ce7448a74c6d392e9168bc968099abaaa4eb43f6c3155601d98",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Twenty individually oriented picks show natural overlap, contact shadows, print variation, and textured surfaces.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-019-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted",
+      "sku": "CPP-D71-10",
+      "category": "picks",
+      "imageSha256": "477c9da58f714c10449d1ca9e3288c5cab7688685ef07c32b99d55bbd8d778c7",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Ten individually oriented picks show natural overlap, contact shadows, print variation, and textured surfaces.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-020-crossfire-deltek-0-71mm-canned-guitar-picks-20-pack-assorted",
+      "sku": "CPT-D71T-20",
+      "category": "picks",
+      "imageSha256": "99c395dddbd52cdee4211d7322e2e61f74e47432d217f0ad7bcd4853145b4468",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Twenty individually oriented picks show natural overlap, contact shadows, print variation, and textured surfaces.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-021-crossfire-deltek-0-98mm-canned-guitar-picks-20-pack-assorted",
+      "sku": "CPT-D96T-20",
+      "category": "picks",
+      "imageSha256": "9a06c3a02b03c22973d8de6d90cad1db3739ea5717d2ad1c2430c9d6ee8e086e",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Twenty individually oriented picks show natural overlap, contact shadows, print variation, and textured surfaces.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-036-crossfire-0-96mm-canned-guitar-picks-20-pack-assorted",
+      "sku": "CPT-5T-20",
+      "category": "picks",
+      "imageSha256": "786411498274b818e3e5925f127958eb5fb1c2eb0b502be994deae3c77f4a072",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Twenty individually oriented picks show natural overlap, contact shadows, print variation, and textured surfaces.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-037-crossfire-0-96mm-guitar-picks-10-pack-assorted",
+      "sku": "CPP-5-10",
+      "category": "picks",
+      "imageSha256": "0fbdf1116059b58080071cbf3a3d03c3c01f2f85e4a41a438a423b515ca900cd",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Ten individually oriented picks show natural overlap, contact shadows, print variation, and textured surfaces.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-038-crossfire-0-58mm-canned-guitar-picks-20-pack-assorted",
+      "sku": "CPT-1T-20",
+      "category": "picks",
+      "imageSha256": "38fa9220ed8f5a40e8c41d488ae4f95ea5b2c93417239f8cb4a9b1adb06a08da",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Twenty individually oriented picks show natural overlap, contact shadows, print variation, and textured surfaces.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-039-crossfire-0-58mm-guitar-picks-10-pack-assorted",
+      "sku": "CPP-1-10",
+      "category": "picks",
+      "imageSha256": "e099704bea0ca00c128c1af898af3584f9af47a18113e8dc23e85bbae0829010",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Ten individually oriented picks show natural overlap, contact shadows, print variation, and textured surfaces.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-040-crossfire-0-71mm-canned-guitar-picks-20-pack-assorted",
+      "sku": "CPT-3T-20",
+      "category": "picks",
+      "imageSha256": "58b3a08b674fde08ef08f55b9873807039722768f5120b84c498cd1108d541dd",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Twenty individually oriented picks show natural overlap, contact shadows, print variation, and textured surfaces.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-041-crossfire-0-71mm-guitar-picks-10-pack-assorted",
+      "sku": "CPP-3-10",
+      "category": "picks",
+      "imageSha256": "2439acd6fe4f42c3d8005bb7bc26e736321d8a1586b89b5e1d642fcb59c6c307",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Ten individually oriented picks show natural overlap, contact shadows, print variation, and textured surfaces.",
       "reviewedAt": "2026-07-18T19:34:53.489Z",
       "reviewer": "Product agent"
     },

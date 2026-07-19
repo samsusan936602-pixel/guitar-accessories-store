@@ -264,6 +264,206 @@
       ]
     },
     {
+      "slug": "jade-018-crossfire-deltek-0-58mm-canned-guitar-picks-20-pack-assorted",
+      "name": "Crossfire Deltek 0.58mm Canned Guitar Picks (20 Pack Assorted)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire Deltek 0.58mm Canned Guitar Picks (20 Pack Assorted), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_58mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-D58T-20.jpg?v=1680241486",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_58mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-D58T-20.jpg?v=1680241486"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CPT-D58T-20",
+          "name": "CPT-D58T-20",
+          "priceMinor": 1495,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-019-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted",
+      "name": "Crossfire Deltek 0.71mm Guitar Picks (10 Pack Assorted)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire Deltek 0.71mm Guitar Picks (10 Pack Assorted), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_71mm-Guitar-Picks-10-Pack-Assorted-CPP-D71-10.jpg?v=1680241480",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_71mm-Guitar-Picks-10-Pack-Assorted-CPP-D71-10.jpg?v=1680241480"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CPP-D71-10",
+          "name": "CPP-D71-10",
+          "priceMinor": 799,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-020-crossfire-deltek-0-71mm-canned-guitar-picks-20-pack-assorted",
+      "name": "Crossfire Deltek 0.71mm Canned Guitar Picks (20 Pack Assorted)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire Deltek 0.71mm Canned Guitar Picks (20 Pack Assorted), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_71mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-D71T-20.jpg?v=1680241481",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_71mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-D71T-20.jpg?v=1680241481"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CPT-D71T-20",
+          "name": "CPT-D71T-20",
+          "priceMinor": 1495,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-021-crossfire-deltek-0-98mm-canned-guitar-picks-20-pack-assorted",
+      "name": "Crossfire Deltek 0.98mm Canned Guitar Picks (20 Pack Assorted)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire Deltek 0.98mm Canned Guitar Picks (20 Pack Assorted), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_98mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-D96T-20.jpg?v=1680241475",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_98mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-D96T-20.jpg?v=1680241475"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CPT-D96T-20",
+          "name": "CPT-D96T-20",
+          "priceMinor": 1495,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-036-crossfire-0-96mm-canned-guitar-picks-20-pack-assorted",
+      "name": "Crossfire 0.96mm Canned Guitar Picks (20 Pack Assorted)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire 0.96mm Canned Guitar Picks (20 Pack Assorted), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_96mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-5T-20.jpg?v=1680243734",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_96mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-5T-20.jpg?v=1680243734"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CPT-5T-20",
+          "name": "CPT-5T-20",
+          "priceMinor": 1295,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-037-crossfire-0-96mm-guitar-picks-10-pack-assorted",
+      "name": "Crossfire 0.96mm Guitar Picks (10 Pack Assorted)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire 0.96mm Guitar Picks (10 Pack Assorted), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_96mm-Guitar-Picks-10-Pack-Assorted-CPP-5-10.jpg?v=1680243746",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_96mm-Guitar-Picks-10-Pack-Assorted-CPP-5-10.jpg?v=1680243746"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CPP-5-10",
+          "name": "CPP-5-10",
+          "priceMinor": 799,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-038-crossfire-0-58mm-canned-guitar-picks-20-pack-assorted",
+      "name": "Crossfire 0.58mm Canned Guitar Picks (20 Pack Assorted)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire 0.58mm Canned Guitar Picks (20 Pack Assorted), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_58mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-1T-20.jpg?v=1680243740",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_58mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-1T-20.jpg?v=1680243740"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CPT-1T-20",
+          "name": "CPT-1T-20",
+          "priceMinor": 1295,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-039-crossfire-0-58mm-guitar-picks-10-pack-assorted",
+      "name": "Crossfire 0.58mm Guitar Picks (10 Pack Assorted)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire 0.58mm Guitar Picks (10 Pack Assorted), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_58mm-Guitar-Picks-10-Pack-Assorted-CPP-1-10.jpg?v=1680243751",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_58mm-Guitar-Picks-10-Pack-Assorted-CPP-1-10.jpg?v=1680243751"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CPP-1-10",
+          "name": "CPP-1-10",
+          "priceMinor": 799,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-040-crossfire-0-71mm-canned-guitar-picks-20-pack-assorted",
+      "name": "Crossfire 0.71mm Canned Guitar Picks (20 Pack Assorted)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire 0.71mm Canned Guitar Picks (20 Pack Assorted), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_71mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-3T-20.jpg?v=1680243734",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_71mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-3T-20.jpg?v=1680243734"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CPT-3T-20",
+          "name": "CPT-3T-20",
+          "priceMinor": 1295,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-041-crossfire-0-71mm-guitar-picks-10-pack-assorted",
+      "name": "Crossfire 0.71mm Guitar Picks (10 Pack Assorted)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire 0.71mm Guitar Picks (10 Pack Assorted), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_71mm-Guitar-Picks-10-Pack-Assorted-CPP-3-10.jpg?v=1680243746",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_71mm-Guitar-Picks-10-Pack-Assorted-CPP-3-10.jpg?v=1680243746"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CPP-3-10",
+          "name": "CPP-3-10",
+          "priceMinor": 799,
+          "stock": 80
+        }
+      ]
+    },
+    {
       "slug": "kyser-kg6b",
       "name": "Quick-Change Guitar Capo, Black",
       "brand": "Kyser",
@@ -497,6 +697,186 @@
         "availabilityStatus": "in_stock",
         "originalPrice": {
           "amountMinor": 18900,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-018-crossfire-deltek-0-58mm-canned-guitar-picks-20-pack-assorted",
+      "importSku": "CPT-D58T-20",
+      "sitePrice": {
+        "amountMinor": 1495,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CPT-D58T-20",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-58mm-canned-guitar-picks-20-pack-assorted",
+        "observedAt": "2026-07-19T07:50:24.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1495,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-019-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted",
+      "importSku": "CPP-D71-10",
+      "sitePrice": {
+        "amountMinor": 799,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CPP-D71-10",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted",
+        "observedAt": "2026-07-19T07:50:28.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 695,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-020-crossfire-deltek-0-71mm-canned-guitar-picks-20-pack-assorted",
+      "importSku": "CPT-D71T-20",
+      "sitePrice": {
+        "amountMinor": 1495,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CPT-D71T-20",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-71mm-canned-guitar-picks-20-pack-assorted",
+        "observedAt": "2026-07-19T07:50:29.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1495,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-021-crossfire-deltek-0-98mm-canned-guitar-picks-20-pack-assorted",
+      "importSku": "CPT-D96T-20",
+      "sitePrice": {
+        "amountMinor": 1495,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CPT-D96T-20",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-98mm-canned-guitar-picks-20-pack-assorted",
+        "observedAt": "2026-07-19T07:51:03.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1495,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-036-crossfire-0-96mm-canned-guitar-picks-20-pack-assorted",
+      "importSku": "CPT-5T-20",
+      "sitePrice": {
+        "amountMinor": 1295,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CPT-5T-20",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-0-96mm-canned-guitar-picks-20-pack-assorted",
+        "observedAt": "2026-07-19T07:50:39.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1295,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-037-crossfire-0-96mm-guitar-picks-10-pack-assorted",
+      "importSku": "CPP-5-10",
+      "sitePrice": {
+        "amountMinor": 799,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CPP-5-10",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-0-96mm-guitar-picks-10-pack-assorted",
+        "observedAt": "2026-07-19T07:50:40.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 595,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-038-crossfire-0-58mm-canned-guitar-picks-20-pack-assorted",
+      "importSku": "CPT-1T-20",
+      "sitePrice": {
+        "amountMinor": 1295,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CPT-1T-20",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-0-58mm-canned-guitar-picks-20-pack-assorted",
+        "observedAt": "2026-07-19T07:50:42.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1295,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-039-crossfire-0-58mm-guitar-picks-10-pack-assorted",
+      "importSku": "CPP-1-10",
+      "sitePrice": {
+        "amountMinor": 799,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CPP-1-10",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-0-58mm-guitar-picks-10-pack-assorted",
+        "observedAt": "2026-07-19T07:50:45.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 595,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-040-crossfire-0-71mm-canned-guitar-picks-20-pack-assorted",
+      "importSku": "CPT-3T-20",
+      "sitePrice": {
+        "amountMinor": 1295,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CPT-3T-20",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-0-71mm-canned-guitar-picks-20-pack-assorted",
+        "observedAt": "2026-07-19T07:50:47.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1295,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-041-crossfire-0-71mm-guitar-picks-10-pack-assorted",
+      "importSku": "CPP-3-10",
+      "sitePrice": {
+        "amountMinor": 799,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CPP-3-10",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-0-71mm-guitar-picks-10-pack-assorted",
+        "observedAt": "2026-07-19T07:50:48.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 595,
           "currency": "AUD"
         }
       }

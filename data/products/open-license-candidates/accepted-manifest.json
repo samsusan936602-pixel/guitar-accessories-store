@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T07:36:52.000Z",
+  "generatedAt": "2026-07-19T07:51:03.000Z",
   "gatePassed": false,
   "candidates": [
     {
@@ -599,6 +599,506 @@
         "procurementSnapshotId": "raw-procurement-jade-049-crossfire-standard-shaped-335-style-electric-guitar-hard-case-black",
         "visualSnapshotId": "visual-jade-049-crossfire-standard-shaped-335-style-electric-guitar-hard-case-black",
         "visualImageSha256": "bda5c3488876e4e2475127d981356616dba8be247176a1ac3b8a41ca0c490e63"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-018-crossfire-deltek-0-58mm-canned-guitar-picks-20-pack-assorted",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Deltek 0.58mm Canned Guitar Picks (20 Pack Assorted)",
+      "modelOrSku": "CPT-D58T-20",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-58mm-canned-guitar-picks-20-pack-assorted",
+        "httpStatus": 200,
+        "sourceSku": "CPT-D58T-20",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1495,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:50:24.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_58mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-D58T-20.jpg?v=1680241486",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 199918,
+        "sha256": "3149993ceb7d7ce7448a74c6d392e9168bc968099abaaa4eb43f6c3155601d98"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-018-crossfire-deltek-0-58mm-canned-guitar-picks-20-pack-assorted.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-018-crossfire-deltek-0-58mm-canned-guitar-picks-20-pack-assorted",
+        "rightsSnapshotId": "raw-rights-jade-018-crossfire-deltek-0-58mm-canned-guitar-picks-20-pack-assorted",
+        "procurementSnapshotId": "raw-procurement-jade-018-crossfire-deltek-0-58mm-canned-guitar-picks-20-pack-assorted",
+        "visualSnapshotId": "visual-jade-018-crossfire-deltek-0-58mm-canned-guitar-picks-20-pack-assorted",
+        "visualImageSha256": "3149993ceb7d7ce7448a74c6d392e9168bc968099abaaa4eb43f6c3155601d98"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-019-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Deltek 0.71mm Guitar Picks (10 Pack Assorted)",
+      "modelOrSku": "CPP-D71-10",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted",
+        "httpStatus": 200,
+        "sourceSku": "CPP-D71-10",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 695,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:50:28.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_71mm-Guitar-Picks-10-Pack-Assorted-CPP-D71-10.jpg?v=1680241480",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 138728,
+        "sha256": "477c9da58f714c10449d1ca9e3288c5cab7688685ef07c32b99d55bbd8d778c7"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-019-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-019-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted",
+        "rightsSnapshotId": "raw-rights-jade-019-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted",
+        "procurementSnapshotId": "raw-procurement-jade-019-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted",
+        "visualSnapshotId": "visual-jade-019-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted",
+        "visualImageSha256": "477c9da58f714c10449d1ca9e3288c5cab7688685ef07c32b99d55bbd8d778c7"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-020-crossfire-deltek-0-71mm-canned-guitar-picks-20-pack-assorted",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Deltek 0.71mm Canned Guitar Picks (20 Pack Assorted)",
+      "modelOrSku": "CPT-D71T-20",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-71mm-canned-guitar-picks-20-pack-assorted",
+        "httpStatus": 200,
+        "sourceSku": "CPT-D71T-20",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1495,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:50:29.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_71mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-D71T-20.jpg?v=1680241481",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 184482,
+        "sha256": "99c395dddbd52cdee4211d7322e2e61f74e47432d217f0ad7bcd4853145b4468"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-020-crossfire-deltek-0-71mm-canned-guitar-picks-20-pack-assorted.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-020-crossfire-deltek-0-71mm-canned-guitar-picks-20-pack-assorted",
+        "rightsSnapshotId": "raw-rights-jade-020-crossfire-deltek-0-71mm-canned-guitar-picks-20-pack-assorted",
+        "procurementSnapshotId": "raw-procurement-jade-020-crossfire-deltek-0-71mm-canned-guitar-picks-20-pack-assorted",
+        "visualSnapshotId": "visual-jade-020-crossfire-deltek-0-71mm-canned-guitar-picks-20-pack-assorted",
+        "visualImageSha256": "99c395dddbd52cdee4211d7322e2e61f74e47432d217f0ad7bcd4853145b4468"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-021-crossfire-deltek-0-98mm-canned-guitar-picks-20-pack-assorted",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Deltek 0.98mm Canned Guitar Picks (20 Pack Assorted)",
+      "modelOrSku": "CPT-D96T-20",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-98mm-canned-guitar-picks-20-pack-assorted",
+        "httpStatus": 200,
+        "sourceSku": "CPT-D96T-20",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1495,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:51:03.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_98mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-D96T-20.jpg?v=1680241475",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 185574,
+        "sha256": "9a06c3a02b03c22973d8de6d90cad1db3739ea5717d2ad1c2430c9d6ee8e086e"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-021-crossfire-deltek-0-98mm-canned-guitar-picks-20-pack-assorted.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-021-crossfire-deltek-0-98mm-canned-guitar-picks-20-pack-assorted",
+        "rightsSnapshotId": "raw-rights-jade-021-crossfire-deltek-0-98mm-canned-guitar-picks-20-pack-assorted",
+        "procurementSnapshotId": "raw-procurement-jade-021-crossfire-deltek-0-98mm-canned-guitar-picks-20-pack-assorted",
+        "visualSnapshotId": "visual-jade-021-crossfire-deltek-0-98mm-canned-guitar-picks-20-pack-assorted",
+        "visualImageSha256": "9a06c3a02b03c22973d8de6d90cad1db3739ea5717d2ad1c2430c9d6ee8e086e"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-036-crossfire-0-96mm-canned-guitar-picks-20-pack-assorted",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire 0.96mm Canned Guitar Picks (20 Pack Assorted)",
+      "modelOrSku": "CPT-5T-20",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-0-96mm-canned-guitar-picks-20-pack-assorted",
+        "httpStatus": 200,
+        "sourceSku": "CPT-5T-20",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1295,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:50:39.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_96mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-5T-20.jpg?v=1680243734",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 169056,
+        "sha256": "786411498274b818e3e5925f127958eb5fb1c2eb0b502be994deae3c77f4a072"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-036-crossfire-0-96mm-canned-guitar-picks-20-pack-assorted.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-036-crossfire-0-96mm-canned-guitar-picks-20-pack-assorted",
+        "rightsSnapshotId": "raw-rights-jade-036-crossfire-0-96mm-canned-guitar-picks-20-pack-assorted",
+        "procurementSnapshotId": "raw-procurement-jade-036-crossfire-0-96mm-canned-guitar-picks-20-pack-assorted",
+        "visualSnapshotId": "visual-jade-036-crossfire-0-96mm-canned-guitar-picks-20-pack-assorted",
+        "visualImageSha256": "786411498274b818e3e5925f127958eb5fb1c2eb0b502be994deae3c77f4a072"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-037-crossfire-0-96mm-guitar-picks-10-pack-assorted",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire 0.96mm Guitar Picks (10 Pack Assorted)",
+      "modelOrSku": "CPP-5-10",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-0-96mm-guitar-picks-10-pack-assorted",
+        "httpStatus": 200,
+        "sourceSku": "CPP-5-10",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 595,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:50:40.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_96mm-Guitar-Picks-10-Pack-Assorted-CPP-5-10.jpg?v=1680243746",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 147862,
+        "sha256": "0fbdf1116059b58080071cbf3a3d03c3c01f2f85e4a41a438a423b515ca900cd"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-037-crossfire-0-96mm-guitar-picks-10-pack-assorted.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-037-crossfire-0-96mm-guitar-picks-10-pack-assorted",
+        "rightsSnapshotId": "raw-rights-jade-037-crossfire-0-96mm-guitar-picks-10-pack-assorted",
+        "procurementSnapshotId": "raw-procurement-jade-037-crossfire-0-96mm-guitar-picks-10-pack-assorted",
+        "visualSnapshotId": "visual-jade-037-crossfire-0-96mm-guitar-picks-10-pack-assorted",
+        "visualImageSha256": "0fbdf1116059b58080071cbf3a3d03c3c01f2f85e4a41a438a423b515ca900cd"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-038-crossfire-0-58mm-canned-guitar-picks-20-pack-assorted",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire 0.58mm Canned Guitar Picks (20 Pack Assorted)",
+      "modelOrSku": "CPT-1T-20",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-0-58mm-canned-guitar-picks-20-pack-assorted",
+        "httpStatus": 200,
+        "sourceSku": "CPT-1T-20",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1295,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:50:42.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_58mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-1T-20.jpg?v=1680243740",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 161854,
+        "sha256": "38fa9220ed8f5a40e8c41d488ae4f95ea5b2c93417239f8cb4a9b1adb06a08da"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-038-crossfire-0-58mm-canned-guitar-picks-20-pack-assorted.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-038-crossfire-0-58mm-canned-guitar-picks-20-pack-assorted",
+        "rightsSnapshotId": "raw-rights-jade-038-crossfire-0-58mm-canned-guitar-picks-20-pack-assorted",
+        "procurementSnapshotId": "raw-procurement-jade-038-crossfire-0-58mm-canned-guitar-picks-20-pack-assorted",
+        "visualSnapshotId": "visual-jade-038-crossfire-0-58mm-canned-guitar-picks-20-pack-assorted",
+        "visualImageSha256": "38fa9220ed8f5a40e8c41d488ae4f95ea5b2c93417239f8cb4a9b1adb06a08da"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-039-crossfire-0-58mm-guitar-picks-10-pack-assorted",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire 0.58mm Guitar Picks (10 Pack Assorted)",
+      "modelOrSku": "CPP-1-10",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-0-58mm-guitar-picks-10-pack-assorted",
+        "httpStatus": 200,
+        "sourceSku": "CPP-1-10",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 595,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:50:45.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_58mm-Guitar-Picks-10-Pack-Assorted-CPP-1-10.jpg?v=1680243751",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 160715,
+        "sha256": "e099704bea0ca00c128c1af898af3584f9af47a18113e8dc23e85bbae0829010"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-039-crossfire-0-58mm-guitar-picks-10-pack-assorted.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-039-crossfire-0-58mm-guitar-picks-10-pack-assorted",
+        "rightsSnapshotId": "raw-rights-jade-039-crossfire-0-58mm-guitar-picks-10-pack-assorted",
+        "procurementSnapshotId": "raw-procurement-jade-039-crossfire-0-58mm-guitar-picks-10-pack-assorted",
+        "visualSnapshotId": "visual-jade-039-crossfire-0-58mm-guitar-picks-10-pack-assorted",
+        "visualImageSha256": "e099704bea0ca00c128c1af898af3584f9af47a18113e8dc23e85bbae0829010"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-040-crossfire-0-71mm-canned-guitar-picks-20-pack-assorted",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire 0.71mm Canned Guitar Picks (20 Pack Assorted)",
+      "modelOrSku": "CPT-3T-20",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-0-71mm-canned-guitar-picks-20-pack-assorted",
+        "httpStatus": 200,
+        "sourceSku": "CPT-3T-20",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1295,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:50:47.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_71mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-3T-20.jpg?v=1680243734",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 174748,
+        "sha256": "58b3a08b674fde08ef08f55b9873807039722768f5120b84c498cd1108d541dd"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-040-crossfire-0-71mm-canned-guitar-picks-20-pack-assorted.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-040-crossfire-0-71mm-canned-guitar-picks-20-pack-assorted",
+        "rightsSnapshotId": "raw-rights-jade-040-crossfire-0-71mm-canned-guitar-picks-20-pack-assorted",
+        "procurementSnapshotId": "raw-procurement-jade-040-crossfire-0-71mm-canned-guitar-picks-20-pack-assorted",
+        "visualSnapshotId": "visual-jade-040-crossfire-0-71mm-canned-guitar-picks-20-pack-assorted",
+        "visualImageSha256": "58b3a08b674fde08ef08f55b9873807039722768f5120b84c498cd1108d541dd"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-041-crossfire-0-71mm-guitar-picks-10-pack-assorted",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire 0.71mm Guitar Picks (10 Pack Assorted)",
+      "modelOrSku": "CPP-3-10",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-0-71mm-guitar-picks-10-pack-assorted",
+        "httpStatus": 200,
+        "sourceSku": "CPP-3-10",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 595,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:50:48.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_71mm-Guitar-Picks-10-Pack-Assorted-CPP-3-10.jpg?v=1680243746",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 159689,
+        "sha256": "2439acd6fe4f42c3d8005bb7bc26e736321d8a1586b89b5e1d642fcb59c6c307"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-041-crossfire-0-71mm-guitar-picks-10-pack-assorted.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-041-crossfire-0-71mm-guitar-picks-10-pack-assorted",
+        "rightsSnapshotId": "raw-rights-jade-041-crossfire-0-71mm-guitar-picks-10-pack-assorted",
+        "procurementSnapshotId": "raw-procurement-jade-041-crossfire-0-71mm-guitar-picks-10-pack-assorted",
+        "visualSnapshotId": "visual-jade-041-crossfire-0-71mm-guitar-picks-10-pack-assorted",
+        "visualImageSha256": "2439acd6fe4f42c3d8005bb7bc26e736321d8a1586b89b5e1d642fcb59c6c307"
       },
       "decision": "accepted",
       "rejectionReasons": []
