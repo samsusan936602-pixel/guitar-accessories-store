@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 2,
-  "generatedAt": "2026-07-19T06:38:20.384Z",
+  "schemaVersion": 3,
+  "generatedAt": "2026-07-19T07:01:07.000Z",
   "sources": [
     {
       "id": "source-open-korg-ma-2",
@@ -10,27 +10,45 @@
       ],
       "rightsUrl": "https://commons.wikimedia.org/wiki/File:Korg_MA-2_Digital_Metronome_(Front_and_Side).jpg",
       "rightsQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
-      "auditedAt": "2026-07-19T06:38:20.384Z",
+      "auditedAt": "2026-07-18T19:38:19.000Z",
       "status": "accepted-open-license",
-      "rationale": "Exact-SKU real photograph has a Creative Commons license permitting commercial reuse; procurement is independently evidenced by a current public retail page.",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
       "evidenceSnapshots": [
         {
-          "id": "rights-open-korg-ma-2",
-          "kind": "rights",
-          "localPath": "evidence-snapshots/open-korg-ma-2-rights.json",
-          "url": "https://commons.wikimedia.org/wiki/File:Korg_MA-2_Digital_Metronome_(Front_and_Side).jpg",
-          "capturedAt": "2026-07-19T06:38:20.384Z",
+          "id": "commons-robots-open-korg-ma-2",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/commons-robots.json",
+          "url": "https://commons.wikimedia.org/robots.txt",
+          "capturedAt": "2026-07-19T06:30:02.000Z",
           "httpStatus": 200,
-          "sha256": "7d2bedde8e587c32b4997536f5b82fa1be20a0883a9305ee78cc06ede516ddf2"
+          "sha256": "41f36a7da62ea6b98b1ccea47c4bd170afbf74f716044467276d8f34210e3db0"
         },
         {
-          "id": "procurement-open-korg-ma-2",
-          "kind": "procurement",
-          "localPath": "evidence-snapshots/open-korg-ma-2-procurement.json",
-          "url": "https://www.korg.co.uk/collections/tuners-metronomes/products/ma2",
-          "capturedAt": "2026-07-19T06:38:20.384Z",
+          "id": "procurement-robots-open-korg-ma-2",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/korg-robots.json",
+          "url": "https://www.korg.co.uk/robots.txt",
+          "capturedAt": "2026-07-19T06:59:16.000Z",
           "httpStatus": 200,
-          "sha256": "d7d91455e260666cba60a4ae49e9f1f253d684cf629320516cdf96bafd0da004"
+          "sha256": "abbc779a47caa573b4bf84834b6bc3489dfc8d0dd3dac39e3b3841fb5e0290fe"
+        },
+        {
+          "id": "raw-rights-open-korg-ma-2",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/open-korg-ma-2-raw-rights.json",
+          "url": "https://commons.wikimedia.org/wiki/File:Korg_MA-2_Digital_Metronome_(Front_and_Side).jpg",
+          "capturedAt": "2026-07-18T19:38:19.000Z",
+          "httpStatus": 200,
+          "sha256": "543710f22917b41f1f24fb68c44da9bd3868e87876e358e201c24ca08a71f601"
+        },
+        {
+          "id": "raw-procurement-open-korg-ma-2",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/open-korg-ma-2-raw-procurement.json",
+          "url": "https://www.korg.co.uk/collections/tuners-metronomes/products/ma2",
+          "capturedAt": "2026-07-19T07:00:50.000Z",
+          "httpStatus": 200,
+          "sha256": "bafdb7180526bebe3a29da25db6358cf183017a970bff07407ee416d31b5cdca"
         },
         {
           "id": "visual-open-korg-ma-2",
@@ -50,27 +68,45 @@
       ],
       "rightsUrl": "https://commons.wikimedia.org/wiki/File:Bossmetronome.jpg",
       "rightsQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license.",
-      "auditedAt": "2026-07-19T06:38:20.384Z",
+      "auditedAt": "2026-07-18T17:22:13.000Z",
       "status": "accepted-open-license",
-      "rationale": "Exact-SKU real photograph has a Creative Commons license permitting commercial reuse; procurement is independently evidenced by a current public retail page.",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
       "evidenceSnapshots": [
         {
-          "id": "rights-open-boss-db-90",
-          "kind": "rights",
-          "localPath": "evidence-snapshots/open-boss-db-90-rights.json",
-          "url": "https://commons.wikimedia.org/wiki/File:Bossmetronome.jpg",
-          "capturedAt": "2026-07-19T06:38:20.384Z",
+          "id": "commons-robots-open-boss-db-90",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/commons-robots.json",
+          "url": "https://commons.wikimedia.org/robots.txt",
+          "capturedAt": "2026-07-19T06:30:02.000Z",
           "httpStatus": 200,
-          "sha256": "436fdf415dcf1515ad72fd1f78d5b3188caac27c69f051198abde726eb337646"
+          "sha256": "41f36a7da62ea6b98b1ccea47c4bd170afbf74f716044467276d8f34210e3db0"
         },
         {
-          "id": "procurement-open-boss-db-90",
-          "kind": "procurement",
-          "localPath": "evidence-snapshots/open-boss-db-90-procurement.json",
-          "url": "https://www.sweetwater.com/store/detail/DB90--boss-db-90-dr-beat-metronome-with-tap-tempo",
-          "capturedAt": "2026-07-19T06:38:20.384Z",
+          "id": "procurement-robots-open-boss-db-90",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/sweetwater-robots.json",
+          "url": "https://www.sweetwater.com/robots.txt",
+          "capturedAt": "2026-07-19T06:59:20.000Z",
           "httpStatus": 200,
-          "sha256": "c69340cd9641815e8b293fbed2d42a3fbe1c957347b81e1a0eab8c0415ba5739"
+          "sha256": "b5e4ab747632d2fa507e502c68efd7d5d972a77f78dd559e3589d5f075a41f5e"
+        },
+        {
+          "id": "raw-rights-open-boss-db-90",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/open-boss-db-90-raw-rights.json",
+          "url": "https://commons.wikimedia.org/wiki/File:Bossmetronome.jpg",
+          "capturedAt": "2026-07-18T17:22:13.000Z",
+          "httpStatus": 200,
+          "sha256": "44bd14bae853422a34aa11dd8307beb68e1fd5ce38f984b0c457e3818749a337"
+        },
+        {
+          "id": "raw-procurement-open-boss-db-90",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/open-boss-db-90-raw-procurement.json",
+          "url": "https://www.sweetwater.com/store/detail/DB90--boss-db-90-dr-beat-metronome-with-tap-tempo",
+          "capturedAt": "2026-07-19T07:00:56.000Z",
+          "httpStatus": 200,
+          "sha256": "39143787262830b61ece96312f445cbe6d08a43a79d2c998e43c3676d28bee49"
         },
         {
           "id": "visual-open-boss-db-90",
@@ -90,27 +126,45 @@
       ],
       "rightsUrl": "https://commons.wikimedia.org/wiki/File:D%27Addario_EXL110-7_(9897215333).jpg",
       "rightsQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 2.0 Generic license.",
-      "auditedAt": "2026-07-19T06:38:20.384Z",
+      "auditedAt": "2026-07-18T19:38:18.000Z",
       "status": "accepted-open-license",
-      "rationale": "Exact-SKU real photograph has a Creative Commons license permitting commercial reuse; procurement is independently evidenced by a current public retail page.",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
       "evidenceSnapshots": [
         {
-          "id": "rights-open-daddario-exl110-7",
-          "kind": "rights",
-          "localPath": "evidence-snapshots/open-daddario-exl110-7-rights.json",
-          "url": "https://commons.wikimedia.org/wiki/File:D%27Addario_EXL110-7_(9897215333).jpg",
-          "capturedAt": "2026-07-19T06:38:20.384Z",
+          "id": "commons-robots-open-daddario-exl110-7",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/commons-robots.json",
+          "url": "https://commons.wikimedia.org/robots.txt",
+          "capturedAt": "2026-07-19T06:30:02.000Z",
           "httpStatus": 200,
-          "sha256": "70c3c68bb572646ea8052b031fab8016d70c65020d04c84697334fa36b566a8d"
+          "sha256": "41f36a7da62ea6b98b1ccea47c4bd170afbf74f716044467276d8f34210e3db0"
         },
         {
-          "id": "procurement-open-daddario-exl110-7",
-          "kind": "procurement",
-          "localPath": "evidence-snapshots/open-daddario-exl110-7-procurement.json",
-          "url": "https://www.thomannmusic.com/daddario_exl110-7_strings.htm",
-          "capturedAt": "2026-07-19T06:38:20.384Z",
+          "id": "procurement-robots-open-daddario-exl110-7",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/thomann-robots.json",
+          "url": "https://www.thomannmusic.com/robots.txt",
+          "capturedAt": "2026-07-19T06:59:25.000Z",
           "httpStatus": 200,
-          "sha256": "d5da4c1b4813c645b42cde6d87ae40b73a53510834c3dfdc6854724904124d94"
+          "sha256": "f0f6286a00baa664b0af117c24143e3629d223533223cc5755b1eb8fae37957d"
+        },
+        {
+          "id": "raw-rights-open-daddario-exl110-7",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/open-daddario-exl110-7-raw-rights.json",
+          "url": "https://commons.wikimedia.org/wiki/File:D%27Addario_EXL110-7_(9897215333).jpg",
+          "capturedAt": "2026-07-18T19:38:18.000Z",
+          "httpStatus": 200,
+          "sha256": "2de2c792a73cca566316d539ee314f51d381b30f231009232e464b22aa058fa6"
+        },
+        {
+          "id": "raw-procurement-open-daddario-exl110-7",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/open-daddario-exl110-7-raw-procurement.json",
+          "url": "https://www.thomannmusic.com/daddario_exl110-7_strings.htm",
+          "capturedAt": "2026-07-19T07:01:01.000Z",
+          "httpStatus": 200,
+          "sha256": "53cc2f0def7828dda7194a5b635104e1ef50a41354389d854608e06b10632c9f"
         },
         {
           "id": "visual-open-daddario-exl110-7",
@@ -123,37 +177,55 @@
       ]
     },
     {
-      "id": "source-open-ernie-ball-p02221",
-      "supplier": "Open-license evidence: Ernie Ball P02221",
+      "id": "source-open-ernie-ball-2221",
+      "supplier": "Open-license evidence: Ernie Ball 2221",
       "categories": [
         "guitar-strings"
       ],
       "rightsUrl": "https://commons.wikimedia.org/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
       "rightsQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
-      "auditedAt": "2026-07-19T06:38:20.384Z",
+      "auditedAt": "2026-07-18T17:13:30.000Z",
       "status": "accepted-open-license",
-      "rationale": "Exact-SKU real photograph has a Creative Commons license permitting commercial reuse; procurement is independently evidenced by a current public retail page.",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
       "evidenceSnapshots": [
         {
-          "id": "rights-open-ernie-ball-p02221",
-          "kind": "rights",
-          "localPath": "evidence-snapshots/open-ernie-ball-p02221-rights.json",
+          "id": "commons-robots-open-ernie-ball-2221",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/commons-robots.json",
+          "url": "https://commons.wikimedia.org/robots.txt",
+          "capturedAt": "2026-07-19T06:30:02.000Z",
+          "httpStatus": 200,
+          "sha256": "41f36a7da62ea6b98b1ccea47c4bd170afbf74f716044467276d8f34210e3db0"
+        },
+        {
+          "id": "procurement-robots-open-ernie-ball-2221",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/thomann-uk-robots.json",
+          "url": "https://www.thomann.co.uk/robots.txt",
+          "capturedAt": "2026-07-19T07:06:42.000Z",
+          "httpStatus": 200,
+          "sha256": "c4785bf7bd620ecce4868f9dff12446f234246904bead7375fafc789f0354443"
+        },
+        {
+          "id": "raw-rights-open-ernie-ball-2221",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/open-ernie-ball-2221-raw-rights.json",
           "url": "https://commons.wikimedia.org/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
-          "capturedAt": "2026-07-19T06:38:20.384Z",
+          "capturedAt": "2026-07-18T17:13:30.000Z",
           "httpStatus": 200,
-          "sha256": "ce872ae0de87a4bcb6c7e471bf1ee5cad50fbaa7bcaffc809c79b711640e7a04"
+          "sha256": "f24fcd3b4de81ddb9d83968c7f5e06a5f61eb09143d9a6b5ab5d074c9db2a216"
         },
         {
-          "id": "procurement-open-ernie-ball-p02221",
-          "kind": "procurement",
-          "localPath": "evidence-snapshots/open-ernie-ball-p02221-procurement.json",
+          "id": "raw-procurement-open-ernie-ball-2221",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/open-ernie-ball-2221-raw-procurement.json",
           "url": "https://www.thomann.co.uk/ernie_ball_2221_regular_slinky.htm",
-          "capturedAt": "2026-07-19T06:38:20.384Z",
+          "capturedAt": "2026-07-19T07:01:07.000Z",
           "httpStatus": 200,
-          "sha256": "38d71605b3938ff0426e702a6cb97adbe5552a62776d5c524ddad13241080465"
+          "sha256": "a7e98a170a5a3ed942b785a7d3c9781c7721c31dba7d6f0fdb4072a90075fcc3"
         },
         {
-          "id": "visual-open-ernie-ball-p02221",
+          "id": "visual-open-ernie-ball-2221",
           "kind": "visual",
           "localPath": ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-ernie-ball-p02221.jpg",
           "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
@@ -165,13 +237,15 @@
   ],
   "claimScope": "Finite four-product open-license review only; no claim of internet-wide, supplier-wide, or quota completeness is made.",
   "reproducibility": {
-    "inputs": "Each source record binds rights, procurement, and visual evidence snapshots by SHA-256.",
+    "inputs": "Raw public HTTP evidence excerpts, complete robots responses, allowlisted response headers, and full raw-body hashes are committed; image binaries remain gitignored.",
     "procedure": [
-      "Fetch the public Commons file page and its page-linked original without authentication, respecting robots.txt and rate limits.",
-      "Verify exact SKU/model, license, author, original dimensions, photograph origin, complete subject, and absence of watermarks.",
-      "Fetch the public procurement page and require HTTP 200, exact model/SKU, positive price, ISO currency, and in-stock status.",
-      "Run the hardened positive and negative audit validators; do not copy retailer imagery."
+      "Fetch each robots.txt and confirm the exact public page path is not disallowed.",
+      "Fetch Commons and procurement pages without authentication and record HTTP status, allowlisted headers, fetchedAt, excerpt SHA-256, and full raw-body SHA-256.",
+      "Parse author/license and source SKU/price/currency/stock from those cached responses; do not hardcode evidence conclusions.",
+      "Validate exact candidate/import/attribution mappings and reject snapshot, currency, SKU, price, stock, or attribution tampering."
     ],
-    "candidateValidationCommand": "$env:OFFICIAL_AUDIT_DIR='data/products/open-license-candidates'; npx tsx scripts/import-official-product-audit-validate.ts"
+    "generatorCommand": "npx tsx scripts/import-open-license-product-batch.ts",
+    "candidateValidationCommand": "$env:OFFICIAL_AUDIT_DIR='data/products/open-license-candidates'; npx tsx scripts/import-official-product-audit-validate.ts",
+    "negativeValidationCommand": "$env:OFFICIAL_AUDIT_DIR='data/products/open-license-candidates'; npx tsx scripts/import-official-product-audit-validate-negative.ts"
   }
 }

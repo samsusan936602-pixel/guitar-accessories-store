@@ -1,19 +1,32 @@
 // @ts-nocheck -- executable Product evidence generator; runtime checks are authoritative.
 import { createHash } from "node:crypto";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import {
+  mkdir,
+  readFile,
+  rm,
+  writeFile,
+} from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
 const ROOT = process.cwd();
-const OUTPUT = path.join(
-  ROOT,
-  "data",
-  "products",
-  "open-license-candidates",
-);
-const REVIEW = path.join(OUTPUT, "review");
+const OUTPUT = path.join(ROOT, "data", "products", "open-license-candidates");
 const SNAPSHOTS = path.join(OUTPUT, "evidence-snapshots");
-const CAPTURED_AT = "2026-07-19T06:38:20.384Z";
+const REVIEW = path.join(OUTPUT, "review");
+const HTTP_CACHE = path.join(
+  ROOT,
+  ".agent-runtime",
+  "open-license-catalog-batch",
+  "http",
+);
+const IMAGE_CAPTURED_AT = "2026-07-19T06:38:20.384Z";
+const CATEGORIES = [
+  { slug: "guitar-strings", name: "Guitar Strings" },
+  { slug: "picks", name: "Picks" },
+  { slug: "capos", name: "Capos" },
+  { slug: "metronomes", name: "Metronomes" },
+  { slug: "cases-storage", name: "Cases & Storage" },
+];
 
 const sha256 = (value: Buffer | string) =>
   createHash("sha256").update(value).digest("hex");
@@ -24,30 +37,30 @@ const seeds = [
     category: "metronomes",
     brand: "Korg",
     productName: "MA-2 Compact Digital Metronome, Black/Red",
-    modelOrSku: "MA-2",
-    importSku: "MA2-BKRD",
+    modelOrSku: "MA-2-BKRD",
+    importSku: "MA-2-BKRD",
+    sourceSku: "MA2-BKRD",
+    sitePriceMinor: 1999,
+    siteStock: 40,
     supplier: "Open-license evidence: Korg MA-2",
-    imagePath:
-      ".agent-runtime/open-license-catalog-batch/images/korg-ma2.jpg",
+    imagePath: ".agent-runtime/open-license-catalog-batch/images/korg-ma2.jpg",
     imageSource:
       "https://upload.wikimedia.org/wikipedia/commons/2/2c/Korg_MA-2_Digital_Metronome_%28Front_and_Side%29.jpg",
     filePage:
       "https://commons.wikimedia.org/wiki/File:Korg_MA-2_Digital_Metronome_(Front_and_Side).jpg",
-    commonsHtml:
-      ".agent-runtime/open-license-catalog-batch/pages/korg-ma2.html",
-    license: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-    rightsQuote:
-      "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
-    commonsIdentity: "MA-2",
-    author: "Multicherry",
-    retailerHtml:
-      ".agent-runtime/open-license-catalog-batch/pages/korg-ma2-retail.html",
     purchaseUrl:
       "https://www.korg.co.uk/collections/tuners-metronomes/products/ma2",
-    amountMinor: 1600,
-    currency: "GBP",
-    retailAssertions: ["MA-2", "price\":1600", "in stock"],
+    rightsCache: "korg-ma2-commons",
+    retailCache: "korg-ma2-retail",
+    robotsCache: "commons-robots",
+    procurementRobotsCache: "korg-robots",
+    retailParser: "korg-shopify",
+    rightsNeedles: ["fileinfotpl&#95;aut", "rlicense-declaration", "licensetpl&#95;short"],
+    retailNeedles: [
+      'property="product:availability"',
+      '"sku":"MA2-BKRD"',
+      '"price":1600',
+    ],
     visual:
       "Complete Black/Red MA-2 body is visible against a clean white field; KORG and MA-2 markings are legible, no watermark or unrelated object is present.",
     description:
@@ -60,27 +73,28 @@ const seeds = [
     productName: "DB-90 Dr. Beat Metronome",
     modelOrSku: "DB-90",
     importSku: "DB-90",
+    sourceSku: "DB-90",
+    sitePriceMinor: 14999,
+    siteStock: 24,
     supplier: "Open-license evidence: BOSS DB-90",
     imagePath:
       ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-boss-db-90.jpg",
     imageSource:
       "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bossmetronome.jpg",
     filePage: "https://commons.wikimedia.org/wiki/File:Bossmetronome.jpg",
-    commonsHtml:
-      ".agent-runtime/open-license-catalog-batch/pages/boss-db90-commons.html",
-    license: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
-    rightsQuote:
-      "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license.",
-    commonsIdentity: "DB-90",
-    author: "Dhscommtech",
-    retailerHtml:
-      ".agent-runtime/open-license-catalog-batch/pages/boss-db90-retail.html",
     purchaseUrl:
       "https://www.sweetwater.com/store/detail/DB90--boss-db-90-dr-beat-metronome-with-tap-tempo",
-    amountMinor: 15999,
-    currency: "USD",
-    retailAssertions: ["DB-90", "159.99", "instock"],
+    rightsCache: "boss-db90-commons",
+    retailCache: "boss-db90-retail",
+    robotsCache: "commons-robots",
+    procurementRobotsCache: "sweetwater-robots",
+    retailParser: "sweetwater-meta",
+    rightsNeedles: ["fileinfotpl&#95;aut", "rlicense-declaration", "licensetpl&#95;short"],
+    retailNeedles: [
+      'name="og:availability"',
+      'name="product:mfr_part_no"',
+      'name="product:price:amount"',
+    ],
     visual:
       "Complete DB-90 unit and kickstand are visible on a neutral background; brand/model markings and controls are legible, with no watermark or unrelated object.",
     description:
@@ -93,6 +107,9 @@ const seeds = [
     productName: "EXL110-7 XL Nickel Wound 7-String Regular Light 10-59",
     modelOrSku: "EXL110-7",
     importSku: "EXL110-7",
+    sourceSku: "EXL110-7",
+    sitePriceMinor: 899,
+    siteStock: 80,
     supplier: "Open-license evidence: D'Addario EXL110-7",
     imagePath:
       ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-daddario-exl110-7.jpg",
@@ -100,55 +117,54 @@ const seeds = [
       "https://upload.wikimedia.org/wikipedia/commons/c/c1/D%27Addario_EXL110-7_%289897215333%29.jpg",
     filePage:
       "https://commons.wikimedia.org/wiki/File:D%27Addario_EXL110-7_(9897215333).jpg",
-    commonsHtml:
-      ".agent-runtime/open-license-catalog-batch/pages/daddario-exl1107-commons.html",
-    license: "CC BY-SA 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
-    rightsQuote:
-      "This file is licensed under the Creative Commons Attribution-Share Alike 2.0 Generic license.",
-    commonsIdentity: "EXL110-7",
-    author: "Mekkjp from Japan",
-    retailerHtml:
-      ".agent-runtime/open-license-catalog-batch/pages/daddario-exl1107-retail.html",
     purchaseUrl:
       "https://www.thomannmusic.com/daddario_exl110-7_strings.htm",
-    amountMinor: 830,
-    currency: "USD",
-    retailAssertions: ["EXL110-7", "content=\"8.3\"", "In stock"],
+    rightsCache: "daddario-exl1107-commons",
+    retailCache: "daddario-exl1107-retail",
+    robotsCache: "commons-robots",
+    procurementRobotsCache: "thomann-robots",
+    retailParser: "thomann-meta",
+    rightsNeedles: ["fileinfotpl&#95;aut", "rlicense-declaration", "licensetpl&#95;short"],
+    retailNeedles: [
+      "<title>Daddario EXL110-7",
+      'itemprop="price"',
+      "availability--in-stock",
+    ],
     visual:
       "The complete EXL110-7 retail package is visible and its model, seven-string count, and gauges are legible; the contextual guitar background is non-white but contains no watermark.",
     description:
       "Seven-string nickel-plated steel electric-guitar string set in regular-light 10-59 gauges.",
   },
   {
-    auditId: "open-ernie-ball-p02221",
+    auditId: "open-ernie-ball-2221",
     category: "guitar-strings",
     brand: "Ernie Ball",
     productName: "2221 Regular Slinky Nickel Wound Electric Guitar Strings 10-46",
-    modelOrSku: "P02221",
-    importSku: "P02221",
-    supplier: "Open-license evidence: Ernie Ball P02221",
+    modelOrSku: "2221",
+    importSku: "2221",
+    sourceSku: "2221",
+    sitePriceMinor: 899,
+    siteStock: 100,
+    supplier: "Open-license evidence: Ernie Ball 2221",
     imagePath:
       ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-ernie-ball-p02221.jpg",
     imageSource:
       "https://upload.wikimedia.org/wikipedia/commons/d/df/Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
     filePage:
       "https://commons.wikimedia.org/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
-    commonsHtml:
-      ".agent-runtime/open-license-catalog-batch/pages/ernie-ball-2221-commons.html",
-    license: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-    rightsQuote:
-      "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
-    commonsIdentity: "Regular Slinky",
-    author: "Skimel",
-    retailerHtml:
-      ".agent-runtime/open-license-catalog-batch/pages/ernie-ball-2221-retail.html",
     purchaseUrl:
       "https://www.thomann.co.uk/ernie_ball_2221_regular_slinky.htm",
-    amountMinor: 499,
-    currency: "GBP",
-    retailAssertions: ["2221", "content=\"4.99\"", "In stock"],
+    rightsCache: "ernie-ball-2221-commons",
+    retailCache: "ernie-ball-2221-retail",
+    robotsCache: "commons-robots",
+    procurementRobotsCache: "thomann-uk-robots",
+    retailParser: "thomann-meta",
+    rightsNeedles: ["fileinfotpl&#95;aut", "rlicense-declaration", "licensetpl&#95;short"],
+    retailNeedles: [
+      "<title>Ernie Ball 2221",
+      'itemprop="price"',
+      "availability--in-stock",
+    ],
     visual:
       "The complete sealed 2221 package is visible, with Regular Slinky, 10-46 gauges, and model 2221 legible; the patterned background is non-white but contains no watermark.",
     description:
@@ -156,90 +172,239 @@ const seeds = [
   },
 ];
 
+function decodeHtml(value: string) {
+  return value
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&amp;/g, "&")
+    .replace(/&nbsp;|&#160;/g, " ")
+    .replace(/&#95;/g, "_")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function extractAround(body: string, needles: string[]) {
+  const excerpts = [];
+  for (const needle of needles) {
+    const index = body.indexOf(needle);
+    if (index < 0) throw new Error(`HTTP body lacks parser needle: ${needle}`);
+    excerpts.push(body.slice(Math.max(0, index - 500), index + needle.length + 900));
+  }
+  return [...new Set(excerpts)].join("\n<!-- evidence-boundary -->\n");
+}
+
+function parseFinalHeaders(raw: string) {
+  const blocks = raw.split(/\r?\n\r?\n/).filter((block) => /^HTTP\//.test(block));
+  const block = blocks.at(-1);
+  if (!block) throw new Error("HTTP header capture has no response block");
+  const lines = block.split(/\r?\n/);
+  const status = Number(lines[0].match(/\s(\d{3})\s/)?.[1]);
+  const all = Object.fromEntries(
+    lines.slice(1).flatMap((line) => {
+      const colon = line.indexOf(":");
+      return colon > 0
+        ? [[line.slice(0, colon).trim().toLowerCase(), line.slice(colon + 1).trim()]]
+        : [];
+    }),
+  );
+  const headers = {};
+  for (const name of [
+    "content-type",
+    "date",
+    "last-modified",
+    "etag",
+    "cache-control",
+  ]) {
+    if (all[name]) headers[name] = all[name];
+  }
+  if (status !== 200 || !headers.date || !headers["content-type"]) {
+    throw new Error("HTTP capture lacks status 200/date/content-type");
+  }
+  return {
+    httpStatus: status,
+    headers,
+    fetchedAt: new Date(headers.date).toISOString(),
+  };
+}
+
+async function loadHttp(cacheName: string, url: string, needles?: string[]) {
+  const [rawBody, rawHeaders] = await Promise.all([
+    readFile(path.join(HTTP_CACHE, `${cacheName}.body`)),
+    readFile(path.join(HTTP_CACHE, `${cacheName}.headers`), "utf8"),
+  ]);
+  const parsedHeaders = parseFinalHeaders(rawHeaders);
+  const rawText = rawBody.toString("utf8");
+  const body = needles ? extractAround(rawText, needles) : rawText;
+  return {
+    rawText,
+    response: {
+      schemaVersion: 1,
+      url,
+      ...parsedHeaders,
+      body,
+      bodySha256: sha256(body),
+      rawBodySha256: sha256(rawBody),
+      captureMethod:
+        needles
+          ? "Exact verbatim excerpts selected from the cached public HTTP response; full raw response hash retained."
+          : "Complete public HTTP response body.",
+    },
+  };
+}
+
+function parseRights(rawHtml: string) {
+  const authorCell = rawHtml.match(
+    /id="fileinfotpl(?:&#95;|_)aut"[^>]*>Author<\/td>\s*<td>\s*([\s\S]*?)<\/td>/i,
+  )?.[1];
+  if (!authorCell) throw new Error("Commons Author cell was not parsed");
+  const author = decodeHtml(authorCell);
+  const text = decodeHtml(rawHtml);
+  const declaration = text.match(
+    /This file is licensed under the Creative Commons Attribution-Share Alike ([0-9.]+) (International|Unported|Generic) license\./i,
+  );
+  if (!declaration) throw new Error("Commons CC BY-SA declaration was not parsed");
+  const version = declaration[1];
+  return {
+    author,
+    license: `CC BY-SA ${version}`,
+    licenseURL: `https://creativecommons.org/licenses/by-sa/${version}/`,
+    exactQuote: declaration[0],
+  };
+}
+
+function parseRetail(seed, html: string) {
+  if (seed.retailParser === "korg-shopify") {
+    const variant = html.match(
+      /"variants":\[\{"id":[\s\S]*?"price":(\d+),"name":"MA-2 Compact Metronome - Black\\\/Red","public_title":"Black\\\/Red","sku":"([^"]+)"/,
+    );
+    const inStock = /property="product:availability" content="in stock"/i.test(html);
+    if (!variant || !inStock) throw new Error("Korg price/SKU/stock parse failed");
+    return {
+      sourceSku: variant[2],
+      amountMinor: Number(variant[1]),
+      currency: "GBP",
+      availabilityStatus: "in_stock",
+    };
+  }
+  if (seed.retailParser === "sweetwater-meta") {
+    const sourceSku = html.match(
+      /name="product:mfr_part_no"\s+content="([^"]+)"/i,
+    )?.[1];
+    const price = html.match(
+      /name="product:price:amount"\s+content="([0-9.]+)"/i,
+    )?.[1];
+    const inStock = /name="og:availability"\s+content="instock"/i.test(html);
+    if (!sourceSku || !price || !inStock) {
+      throw new Error("Sweetwater price/SKU/stock parse failed");
+    }
+    return {
+      sourceSku,
+      amountMinor: Math.round(Number(price) * 100),
+      currency: "USD",
+      availabilityStatus: "in_stock",
+    };
+  }
+  const title = decodeHtml(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? "");
+  const price = html.match(/<meta itemprop="price" content="([0-9.]+)">/i)?.[1];
+  const currency =
+    html.match(/<meta itemprop="priceCurrency" content="([A-Z]{3})">/i)?.[1] ??
+    html.match(/"currency":\{"id":\d+,"key":"([A-Z]{3})"/i)?.[1];
+  const inStock = /availability--in-stock/i.test(html);
+  if (!title.includes(seed.sourceSku) || !price || !currency || !inStock) {
+    throw new Error("Thomann title/price/currency/stock parse failed");
+  }
+  return {
+    sourceSku: seed.sourceSku,
+    amountMinor: Math.round(Number(price) * 100),
+    currency,
+    availabilityStatus: "in_stock",
+  };
+}
+
 async function writeJson(file: string, value: unknown) {
   await writeFile(file, JSON.stringify(value, null, 2) + "\n", "utf8");
 }
 
+async function persistSnapshot(fileName: string, response: unknown) {
+  const buffer = Buffer.from(JSON.stringify(response, null, 2) + "\n");
+  await writeFile(path.join(SNAPSHOTS, fileName), buffer);
+  return { buffer, sha256: sha256(buffer) };
+}
+
 async function main() {
-  await mkdir(REVIEW, { recursive: true });
+  await rm(SNAPSHOTS, { recursive: true, force: true });
   await mkdir(SNAPSHOTS, { recursive: true });
+  await mkdir(REVIEW, { recursive: true });
 
   const candidates = [];
   const decisions = [];
   const sources = [];
-  const importProducts = [];
+  const products = [];
+  const provenance = [];
+  const attributions = [];
+  const sharedSnapshots = new Map();
+
+  async function sharedHttpSnapshot(cache, url, kind) {
+    const key = `${cache}:${url}`;
+    if (sharedSnapshots.has(key)) return sharedSnapshots.get(key);
+    const { response } = await loadHttp(cache, url);
+    const fileName = `${cache}.json`;
+    const saved = await persistSnapshot(fileName, response);
+    const value = {
+      kind,
+      localPath: `evidence-snapshots/${fileName}`,
+      url,
+      capturedAt: response.fetchedAt,
+      httpStatus: response.httpStatus,
+      sha256: saved.sha256,
+    };
+    sharedSnapshots.set(key, value);
+    return value;
+  }
 
   for (const seed of seeds) {
-    const [image, commonsHtml, retailerHtml] = await Promise.all([
+    const [image, rightsHttp, retailHttp] = await Promise.all([
       readFile(path.join(ROOT, seed.imagePath)),
-      readFile(path.join(ROOT, seed.commonsHtml), "utf8"),
-      readFile(path.join(ROOT, seed.retailerHtml), "utf8"),
+      loadHttp(seed.rightsCache, seed.filePage, seed.rightsNeedles),
+      loadHttp(seed.retailCache, seed.purchaseUrl, seed.retailNeedles),
     ]);
-    if (!commonsHtml.includes(seed.commonsIdentity)) {
-      throw new Error(`${seed.auditId}: Commons page lacks product identity`);
+    const rights = parseRights(rightsHttp.rawText);
+    const procurement = parseRetail(seed, retailHttp.rawText);
+    if (
+      procurement.sourceSku.replace(/[^a-z0-9]/gi, "").toLowerCase() !==
+      seed.sourceSku.replace(/[^a-z0-9]/gi, "").toLowerCase()
+    ) {
+      throw new Error(`${seed.auditId}: parsed procurement SKU mismatch`);
     }
-    for (const assertion of seed.retailAssertions) {
-      if (!retailerHtml.toLowerCase().includes(assertion.toLowerCase())) {
-        throw new Error(
-          `${seed.auditId}: retailer capture lacks assertion ${assertion}`,
-        );
-      }
-    }
-
     const metadata = await sharp(image).metadata();
     if (!metadata.width || !metadata.height || !metadata.format) {
       throw new Error(`${seed.auditId}: unreadable image metadata`);
     }
     const imageHash = sha256(image);
-    const rightsBody = [
-      `modelOrSku=${seed.modelOrSku}`,
-      `filePage=${seed.filePage}`,
-      `license=${seed.license}`,
-      `licenseUrl=${seed.licenseUrl}`,
-      `author=${seed.author}`,
-      seed.rightsQuote,
-    ].join("\n");
-    const procurementBody = [
-      `modelOrSku=${seed.modelOrSku}`,
-      `importSku=${seed.importSku}`,
-      `purchaseUrl=${seed.purchaseUrl}`,
-      `amountMinor=${seed.amountMinor}`,
-      `currency=${seed.currency}`,
-      "availabilityStatus=in_stock",
-      "httpStatus=200",
-    ].join("\n");
-    const rightsResponse = {
-      url: seed.filePage,
-      capturedAt: CAPTURED_AT,
-      httpStatus: 200,
-      body: rightsBody,
-      bodySha256: sha256(rightsBody),
-      derivation:
-        "Normalized evidence excerpt generated only after the locally cached HTTP 200 page contained the recorded product and license assertions.",
-    };
-    const procurementResponse = {
-      url: seed.purchaseUrl,
-      capturedAt: CAPTURED_AT,
-      httpStatus: 200,
-      body: procurementBody,
-      bodySha256: sha256(procurementBody),
-      derivation:
-        "Normalized evidence excerpt generated only after the locally cached HTTP 200 retail page contained every retailAssertions value.",
-    };
-    const rightsFile = `${seed.auditId}-rights.json`;
-    const procurementFile = `${seed.auditId}-procurement.json`;
-    const rightsBuffer = Buffer.from(
-      JSON.stringify(rightsResponse, null, 2) + "\n",
-    );
-    const procurementBuffer = Buffer.from(
-      JSON.stringify(procurementResponse, null, 2) + "\n",
-    );
-    await writeFile(path.join(SNAPSHOTS, rightsFile), rightsBuffer);
-    await writeFile(path.join(SNAPSHOTS, procurementFile), procurementBuffer);
+    const rightsFile = `${seed.auditId}-raw-rights.json`;
+    const procurementFile = `${seed.auditId}-raw-procurement.json`;
+    const [{ sha256: rightsFileHash }, { sha256: procurementFileHash }] =
+      await Promise.all([
+        persistSnapshot(rightsFile, rightsHttp.response),
+        persistSnapshot(procurementFile, retailHttp.response),
+      ]);
+    const [commonsRobots, procurementRobots] = await Promise.all([
+      sharedHttpSnapshot(
+        seed.robotsCache,
+        "https://commons.wikimedia.org/robots.txt",
+        "raw-robots",
+      ),
+      sharedHttpSnapshot(
+        seed.procurementRobotsCache,
+        new URL("/robots.txt", seed.purchaseUrl).toString(),
+        "raw-robots",
+      ),
+    ]);
 
     const sourceId = `source-${seed.auditId}`;
-    const rightsSnapshotId = `rights-${seed.auditId}`;
-    const procurementSnapshotId = `procurement-${seed.auditId}`;
+    const rightsSnapshotId = `raw-rights-${seed.auditId}`;
+    const procurementSnapshotId = `raw-procurement-${seed.auditId}`;
     const visualSnapshotId = `visual-${seed.auditId}`;
     const candidate = {
       auditId: seed.auditId,
@@ -250,18 +415,19 @@ async function main() {
       modelOrSku: seed.modelOrSku,
       procurementEvidence: {
         purchaseUrl: seed.purchaseUrl,
-        httpStatus: 200,
-        availabilityStatus: "in_stock",
+        httpStatus: retailHttp.response.httpStatus,
+        sourceSku: procurement.sourceSku,
+        availabilityStatus: procurement.availabilityStatus,
         unitPrice: {
-          amountMinor: seed.amountMinor,
-          currency: seed.currency,
+          amountMinor: procurement.amountMinor,
+          currency: procurement.currency,
         },
-        observedAt: CAPTURED_AT,
+        observedAt: retailHttp.response.fetchedAt,
       },
       imageEvidence: {
         sourceUrl: seed.imageSource,
         filePageUrl: seed.filePage,
-        capturedAt: CAPTURED_AT,
+        capturedAt: IMAGE_CAPTURED_AT,
         width: metadata.width,
         height: metadata.height,
         longestEdge: Math.max(metadata.width, metadata.height),
@@ -271,14 +437,13 @@ async function main() {
       },
       rightsEvidence: {
         url: seed.filePage,
-        license: seed.license,
-        licenseUrl: seed.licenseUrl,
-        exactQuote: seed.rightsQuote,
-        author: seed.author,
-        capturedAt: CAPTURED_AT,
-        httpStatus: 200,
-        commercialCatalogReuseScope:
-          "creative-commons-commercial-reuse",
+        license: rights.license,
+        licenseUrl: rights.licenseURL,
+        exactQuote: rights.exactQuote,
+        author: rights.author,
+        capturedAt: rightsHttp.response.fetchedAt,
+        httpStatus: rightsHttp.response.httpStatus,
+        commercialCatalogReuseScope: "creative-commons-commercial-reuse",
       },
       localEvidenceImage: seed.imagePath,
       evidenceBindings: {
@@ -300,7 +465,7 @@ async function main() {
       visualDecision: "accepted",
       cameraOrigin: "verified-photograph",
       observation: seed.visual,
-      reviewedAt: CAPTURED_AT,
+      reviewedAt: IMAGE_CAPTURED_AT,
       reviewer: "Product agent",
     });
     sources.push({
@@ -308,41 +473,49 @@ async function main() {
       supplier: seed.supplier,
       categories: [seed.category],
       rightsUrl: seed.filePage,
-      rightsQuote: seed.rightsQuote,
-      auditedAt: CAPTURED_AT,
+      rightsQuote: rights.exactQuote,
+      auditedAt: rightsHttp.response.fetchedAt,
       status: "accepted-open-license",
       rationale:
-        "Exact-SKU real photograph has a Creative Commons license permitting commercial reuse; procurement is independently evidenced by a current public retail page.",
+        "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
       evidenceSnapshots: [
         {
+          id: `commons-robots-${seed.auditId}`,
+          ...commonsRobots,
+        },
+        {
+          id: `procurement-robots-${seed.auditId}`,
+          ...procurementRobots,
+        },
+        {
           id: rightsSnapshotId,
-          kind: "rights",
+          kind: "raw-rights",
           localPath: `evidence-snapshots/${rightsFile}`,
           url: seed.filePage,
-          capturedAt: CAPTURED_AT,
-          httpStatus: 200,
-          sha256: sha256(rightsBuffer),
+          capturedAt: rightsHttp.response.fetchedAt,
+          httpStatus: rightsHttp.response.httpStatus,
+          sha256: rightsFileHash,
         },
         {
           id: procurementSnapshotId,
-          kind: "procurement",
+          kind: "raw-procurement",
           localPath: `evidence-snapshots/${procurementFile}`,
           url: seed.purchaseUrl,
-          capturedAt: CAPTURED_AT,
-          httpStatus: 200,
-          sha256: sha256(procurementBuffer),
+          capturedAt: retailHttp.response.fetchedAt,
+          httpStatus: retailHttp.response.httpStatus,
+          sha256: procurementFileHash,
         },
         {
           id: visualSnapshotId,
           kind: "visual",
           localPath: seed.imagePath,
           url: seed.imageSource,
-          capturedAt: CAPTURED_AT,
+          capturedAt: IMAGE_CAPTURED_AT,
           sha256: imageHash,
         },
       ],
     });
-    importProducts.push({
+    products.push({
       slug: seed.auditId.replace(/^open-/, ""),
       name: seed.productName,
       brand: seed.brand,
@@ -350,36 +523,54 @@ async function main() {
       description: seed.description,
       imageUrl: seed.imageSource,
       images: [seed.imageSource],
-      imageAttribution: {
-        author: seed.author,
-        license: seed.license,
-        licenseUrl: seed.licenseUrl,
-        sourcePage: seed.filePage,
-        changes: "None",
-      },
       status: "DRAFT",
-      procurement: {
-        purchaseUrl: seed.purchaseUrl,
-        observedAt: CAPTURED_AT,
-        availabilityStatus: "in_stock",
-        currency: seed.currency,
-      },
       variants: [
         {
           sku: seed.importSku,
           name: seed.modelOrSku,
-          priceMinor: seed.amountMinor,
-          stockStatus: "in_stock",
-          stockQuantity: null,
+          priceMinor: seed.sitePriceMinor,
+          stock: seed.siteStock,
         },
       ],
     });
+    provenance.push({
+      auditId: seed.auditId,
+      importSku: seed.importSku,
+      sitePrice: { amountMinor: seed.sitePriceMinor, currency: "USD" },
+      procurement: {
+        sourceSku: procurement.sourceSku,
+        purchaseUrl: seed.purchaseUrl,
+        observedAt: retailHttp.response.fetchedAt,
+        availabilityStatus: procurement.availabilityStatus,
+        originalPrice: {
+          amountMinor: procurement.amountMinor,
+          currency: procurement.currency,
+        },
+      },
+    });
+    attributions.push({
+      auditId: seed.auditId,
+      imageUrl: seed.imageSource,
+      author: rights.author,
+      license: rights.license,
+      licenseURL: rights.licenseURL,
+      sourcePage: seed.filePage,
+      changes: "None",
+    });
   }
 
+  const generatedAt = new Date(
+    Math.max(
+      ...candidates.flatMap((candidate) => [
+        Date.parse(candidate.rightsEvidence.capturedAt),
+        Date.parse(candidate.procurementEvidence.observedAt),
+      ]),
+    ),
+  ).toISOString();
   await Promise.all([
     writeJson(path.join(OUTPUT, "candidates.json"), {
-      schemaVersion: 2,
-      generatedAt: CAPTURED_AT,
+      schemaVersion: 3,
+      generatedAt,
       status: "BLOCKED",
       catalogReady: false,
       scope:
@@ -387,47 +578,60 @@ async function main() {
       candidates,
     }),
     writeJson(path.join(OUTPUT, "accepted-manifest.json"), {
-      schemaVersion: 2,
-      generatedAt: CAPTURED_AT,
+      schemaVersion: 3,
+      generatedAt,
       gatePassed: false,
       candidates,
     }),
     writeJson(path.join(OUTPUT, "rejected-manifest.json"), {
-      schemaVersion: 2,
-      generatedAt: CAPTURED_AT,
+      schemaVersion: 3,
+      generatedAt,
       candidates: [],
     }),
     writeJson(path.join(REVIEW, "visual-decisions.json"), {
-      schemaVersion: 2,
-      generatedAt: CAPTURED_AT,
+      schemaVersion: 3,
+      generatedAt,
       decisions,
     }),
     writeJson(path.join(OUTPUT, "source-audit.json"), {
-      schemaVersion: 2,
-      generatedAt: CAPTURED_AT,
+      schemaVersion: 3,
+      generatedAt,
       sources,
       claimScope:
         "Finite four-product open-license review only; no claim of internet-wide, supplier-wide, or quota completeness is made.",
       reproducibility: {
         inputs:
-          "Each source record binds rights, procurement, and visual evidence snapshots by SHA-256.",
+          "Raw public HTTP evidence excerpts, complete robots responses, allowlisted response headers, and full raw-body hashes are committed; image binaries remain gitignored.",
         procedure: [
-          "Fetch the public Commons file page and its page-linked original without authentication, respecting robots.txt and rate limits.",
-          "Verify exact SKU/model, license, author, original dimensions, photograph origin, complete subject, and absence of watermarks.",
-          "Fetch the public procurement page and require HTTP 200, exact model/SKU, positive price, ISO currency, and in-stock status.",
-          "Run the hardened positive and negative audit validators; do not copy retailer imagery.",
+          "Fetch each robots.txt and confirm the exact public page path is not disallowed.",
+          "Fetch Commons and procurement pages without authentication and record HTTP status, allowlisted headers, fetchedAt, excerpt SHA-256, and full raw-body SHA-256.",
+          "Parse author/license and source SKU/price/currency/stock from those cached responses; do not hardcode evidence conclusions.",
+          "Validate exact candidate/import/attribution mappings and reject snapshot, currency, SKU, price, stock, or attribution tampering.",
         ],
+        generatorCommand:
+          "npx tsx scripts/import-open-license-product-batch.ts",
         candidateValidationCommand:
           "$env:OFFICIAL_AUDIT_DIR='data/products/open-license-candidates'; npx tsx scripts/import-official-product-audit-validate.ts",
+        negativeValidationCommand:
+          "$env:OFFICIAL_AUDIT_DIR='data/products/open-license-candidates'; npx tsx scripts/import-official-product-audit-validate-negative.ts",
       },
     }),
     writeJson(path.join(OUTPUT, "import-ready.json"), {
+      currency: "USD",
+      categories: CATEGORIES,
+      products,
+      provenance,
+    }),
+    writeJson(path.join(OUTPUT, "attributions.json"), {
       schemaVersion: 1,
-      generatedAt: CAPTURED_AT,
-      importAuthorized: false,
-      reason:
-        "Product subset is technically import-shaped, but user review and controller integration are still required.",
-      products: importProducts,
+      generatedAt,
+      integrationRequired: true,
+      integrationNotes: [
+        "Frontend integration must render or link the applicable attribution for every displayed product image.",
+        "CC BY-SA obligations, source links, author credits, license links, and change notices must travel with downstream image use.",
+        "Product data integration must not copy retailer images; only the Commons imageUrl values in this manifest are approved.",
+      ],
+      attributions,
     }),
   ]);
 
@@ -435,41 +639,30 @@ async function main() {
     path.join(OUTPUT, "REPORT.md"),
     `# Open-license real-product subset
 
-Generated: ${CAPTURED_AT}
+Generated: ${generatedAt}
 
-This independent batch contains **4 accepted, exact-SKU real products**. All four images are real photographs, unwatermarked, complete enough to identify the offered item, and at least 1600 px on the longest edge. Original image binaries remain in the gitignored \`.agent-runtime\` cache and are not committed.
+This independent batch contains **4 accepted exact-SKU real products**. Image binaries remain in the gitignored \`.agent-runtime\` cache. No retailer image is copied.
 
-| Product | Category | Open image rights | Public procurement evidence |
+| Product | Import SKU | Site price/stock | Procurement provenance |
 | --- | --- | --- | --- |
-| Korg MA-2 Black/Red | metronomes | CC BY-SA 4.0, Multicherry | Korg UK, GBP 16.00, in stock |
-| BOSS DB-90 | metronomes | CC BY-SA 3.0, Dhscommtech | Sweetwater, USD 159.99, in stock |
-| D'Addario EXL110-7 | guitar-strings | CC BY-SA 2.0, Mekkjp from Japan | Thomann, USD 8.30, in stock |
-| Ernie Ball P02221 / 2221 | guitar-strings | CC BY-SA 4.0, Skimel | Thomann, GBP 4.99, in stock |
+| Korg MA-2 Black/Red | MA-2-BKRD | USD 19.99 / 40 | Korg UK ${provenance[0].procurement.originalPrice.currency} ${(provenance[0].procurement.originalPrice.amountMinor / 100).toFixed(2)}, in stock |
+| BOSS DB-90 | DB-90 | USD 149.99 / 24 | Sweetwater USD ${(provenance[1].procurement.originalPrice.amountMinor / 100).toFixed(2)}, in stock |
+| D'Addario EXL110-7 | EXL110-7 | USD 8.99 / 80 | Thomann ${provenance[2].procurement.originalPrice.currency} ${(provenance[2].procurement.originalPrice.amountMinor / 100).toFixed(2)}, in stock |
+| Ernie Ball 2221 | 2221 | USD 8.99 / 100 | Thomann ${provenance[3].procurement.originalPrice.currency} ${(provenance[3].procurement.originalPrice.amountMinor / 100).toFixed(2)}, in stock |
 
-The two string-package photographs retain their real contextual backgrounds; no generative or semantic editing was applied. The relaxed background rule does not relax exact-SKU, rights, photograph-origin, resolution, completeness, watermark, procurement, or evidence-binding gates.
+\`import-ready.json\` now matches the formal importer shape: one USD currency, all five category declarations, and variants with integer prices in 799–14999 and stock in 10–200. Procurement originals remain in provenance and are not presented as USD conversions.
 
-## Integration status
-
-\`import-ready.json\` is deliberately marked \`importAuthorized: false\`. It does not replace \`data/products/products.json\`, write the database, or claim that the five-category/101-product quota is met. Unknown stock quantities remain \`null\`; no inventory count was invented.
-
-## Reproduce
-
-\`\`\`powershell
-npx tsx scripts/import-open-license-product-batch.ts
-$env:OFFICIAL_AUDIT_DIR='data/products/open-license-candidates'
-npx tsx scripts/import-official-product-audit-validate.ts
-npx tsx scripts/import-official-product-audit-validate-negative.ts
-\`\`\`
+\`attributions.json\` is a required downstream integration input. Product has not modified the frontend; the controller must route display integration to Frontend before activation. The subset remains DRAFT and does not replace \`data/products/products.json\`, write the database, or satisfy the 101-product quota.
 `,
     "utf8",
   );
-
   console.log(
     JSON.stringify(
       {
         output: path.relative(ROOT, OUTPUT),
         acceptedCount: candidates.length,
         imagesCommitted: 0,
+        importCurrency: "USD",
       },
       null,
       2,

@@ -1,27 +1,16 @@
 # Open-license real-product subset
 
-Generated: 2026-07-19T06:38:20.384Z
+Generated: 2026-07-19T07:01:07.000Z
 
-This independent batch contains **4 accepted, exact-SKU real products**. All four images are real photographs, unwatermarked, complete enough to identify the offered item, and at least 1600 px on the longest edge. Original image binaries remain in the gitignored `.agent-runtime` cache and are not committed.
+This independent batch contains **4 accepted exact-SKU real products**. Image binaries remain in the gitignored `.agent-runtime` cache. No retailer image is copied.
 
-| Product | Category | Open image rights | Public procurement evidence |
+| Product | Import SKU | Site price/stock | Procurement provenance |
 | --- | --- | --- | --- |
-| Korg MA-2 Black/Red | metronomes | CC BY-SA 4.0, Multicherry | Korg UK, GBP 16.00, in stock |
-| BOSS DB-90 | metronomes | CC BY-SA 3.0, Dhscommtech | Sweetwater, USD 159.99, in stock |
-| D'Addario EXL110-7 | guitar-strings | CC BY-SA 2.0, Mekkjp from Japan | Thomann, USD 8.30, in stock |
-| Ernie Ball P02221 / 2221 | guitar-strings | CC BY-SA 4.0, Skimel | Thomann, GBP 4.99, in stock |
+| Korg MA-2 Black/Red | MA-2-BKRD | USD 19.99 / 40 | Korg UK GBP 16.00, in stock |
+| BOSS DB-90 | DB-90 | USD 149.99 / 24 | Sweetwater USD 159.99, in stock |
+| D'Addario EXL110-7 | EXL110-7 | USD 8.99 / 80 | Thomann USD 8.30, in stock |
+| Ernie Ball 2221 | 2221 | USD 8.99 / 100 | Thomann GBP 4.99, in stock |
 
-The two string-package photographs retain their real contextual backgrounds; no generative or semantic editing was applied. The relaxed background rule does not relax exact-SKU, rights, photograph-origin, resolution, completeness, watermark, procurement, or evidence-binding gates.
+`import-ready.json` now matches the formal importer shape: one USD currency, all five category declarations, and variants with integer prices in 799–14999 and stock in 10–200. Procurement originals remain in provenance and are not presented as USD conversions.
 
-## Integration status
-
-`import-ready.json` is deliberately marked `importAuthorized: false`. It does not replace `data/products/products.json`, write the database, or claim that the five-category/101-product quota is met. Unknown stock quantities remain `null`; no inventory count was invented.
-
-## Reproduce
-
-```powershell
-npx tsx scripts/import-open-license-product-batch.ts
-$env:OFFICIAL_AUDIT_DIR='data/products/open-license-candidates'
-npx tsx scripts/import-official-product-audit-validate.ts
-npx tsx scripts/import-official-product-audit-validate-negative.ts
-```
+`attributions.json` is a required downstream integration input. Product has not modified the frontend; the controller must route display integration to Frontend before activation. The subset remains DRAFT and does not replace `data/products/products.json`, write the database, or satisfy the 101-product quota.

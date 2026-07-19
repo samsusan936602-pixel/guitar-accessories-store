@@ -1,10 +1,10 @@
 {
-  "schemaVersion": 2,
-  "generatedAt": "2026-07-19T06:38:20.384Z",
+  "schemaVersion": 3,
+  "generatedAt": "2026-07-19T07:01:07.000Z",
   "decisions": [
     {
       "auditId": "open-korg-ma-2",
-      "sku": "MA-2",
+      "sku": "MA-2-BKRD",
       "category": "metronomes",
       "imageSha256": "98832a9d4626cd3b3c5144f1e476ea19422c095b30068fcf4e61bad6a10ddd25",
       "visualDecision": "accepted",
@@ -36,8 +36,8 @@
       "reviewer": "Product agent"
     },
     {
-      "auditId": "open-ernie-ball-p02221",
-      "sku": "P02221",
+      "auditId": "open-ernie-ball-2221",
+      "sku": "2221",
       "category": "guitar-strings",
       "imageSha256": "7cb949fbb197cda893acd56f06f03f4ac93aeb690678764d44b0c698544f15fe",
       "visualDecision": "accepted",

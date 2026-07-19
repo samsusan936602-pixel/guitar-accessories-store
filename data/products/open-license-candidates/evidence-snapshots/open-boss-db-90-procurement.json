@@ -1,8 +1,0 @@
-{
-  "url": "https://www.sweetwater.com/store/detail/DB90--boss-db-90-dr-beat-metronome-with-tap-tempo",
-  "capturedAt": "2026-07-19T06:38:20.384Z",
-  "httpStatus": 200,
-  "body": "modelOrSku=DB-90\nimportSku=DB-90\npurchaseUrl=https://www.sweetwater.com/store/detail/DB90--boss-db-90-dr-beat-metronome-with-tap-tempo\namountMinor=15999\ncurrency=USD\navailabilityStatus=in_stock\nhttpStatus=200",
-  "bodySha256": "3f37564b71e3a7184305a573283eea7662407ecde2367e30bf9247ba01273dc4",
-  "derivation": "Normalized evidence excerpt generated only after the locally cached HTTP 200 retail page contained every retailAssertions value."
-}

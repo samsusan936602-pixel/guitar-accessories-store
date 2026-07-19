@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "url": "https://www.thomann.co.uk/robots.txt",
+  "httpStatus": 200,
+  "headers": {
+    "content-type": "text/plain;charset=UTF-8",
+    "date": "Sun, 19 Jul 2026 07:06:42 GMT",
+    "last-modified": "Wed, 15 Jul 2026 10:57:41 GMT",
+    "etag": "W/\"a9e3a7920237a7d7758de864d1f15a0d\""
+  },
+  "fetchedAt": "2026-07-19T07:06:42.000Z",
+  "body": "User-agent: *\nDisallow: */classified_category*?wghky\nDisallow: */classified_category*&wghky\nDisallow: */classified_search.html\nDisallow: /pics/classified/\nDisallow: /thumb/*/pics/classified/\nDisallow: */basket_add.html\nDisallow: */basket_edit.html\nDisallow: */basket_del.html\nDisallow: /intl/\nDisallow: */cableguy.html\nDisallow: */woodpicker.html\nDisallow: */wishlist.html\nDisallow: /static/wa/*\nDisallow: *?filter=\nDisallow: *&filter=\nDisallow: /casefactory*?*cid=\nDisallow: */prod_cbundle_*.html\nDisallow: */cat_rank.html?ar=\nAllow: */classified_category*?pg=\n\nUser-agent: Storebot-Google\nUser-agent: Mediapartners-Google\nUser-agent: AdsBot-Google\nUser-agent: AdsBot-Google-Mobile-Apps\nAllow: /intl/\n\nUser-agent: DataForSeoBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nSitemap: https://www.thomann.co.uk/sitemap.xml",
+  "bodySha256": "b029cee7acbdf447b9ebbdfcb056ccbf84ed8e475caf0637a8cf730f4743c272",
+  "rawBodySha256": "b029cee7acbdf447b9ebbdfcb056ccbf84ed8e475caf0637a8cf730f4743c272",
+  "captureMethod": "Complete public HTTP response body."
+}

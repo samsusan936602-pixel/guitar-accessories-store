@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "url": "https://www.sweetwater.com/robots.txt",
+  "httpStatus": 200,
+  "headers": {
+    "content-type": "text/plain;charset=UTF-8",
+    "date": "Sun, 19 Jul 2026 06:59:20 GMT",
+    "cache-control": "private, no-cache, no-store, must-revalidate"
+  },
+  "fetchedAt": "2026-07-19T06:59:20.000Z",
+  "body": "# /robots.txt file for https://www.sweetwater.com/\n# seo tool robots editor\n# mail webmaster@sweetwater.com for specific information\n# last updated 06-03-26 GJT\n\n# See https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt\n# See https://www.lumar.io/blog/best-practice/common-robots-txt-mistakes/\n# Trailing wildcards (*) are ignored (except when specificity is needed over another rule)\n# Paths should begin with a slash (/)\n# Use $ to signify end of path when necessary\n# Only end with a slash (/) to block single directory level, leave off the end for true wildcard\n# User agents can be stacked to apply a single rule\n\nUser-agent: *\nDisallow: /store/best/computer_interfaces?params=\nDisallow: /store/best/footpedals?params=\nDisallow: /store/best/guitar_amp_stacks?params=\nDisallow: /store/best/half-stacks\nDisallow: /store/best/recording_interfaces?params=\nDisallow: /store/cart.php\nDisallow: /store/checkout\nDisallow: /affirmthanks\nDisallow: /myaccount\nDisallow: /store/addreview\nDisallow: /store/wishlist\nDisallow: /webservices_sw\nDisallow: /custom/westone/*?\nDisallow: /custom/mesa-boogie/*?\nDisallow: /customizer/64audio/*/\nDisallow: /shop/24-fret-electric-guitars/*?\nDisallow: /shop/eligible-for-special-financing/*?\nDisallow: /sale/early-black-friday-2020\nDisallow: /*Color+Code=\nDisallow: /*Color%20Code=\nDisallow: /view-as-webpage/*\nDisallow: /category\n\nAllow: /*/reviews$\nAllow: /webservices_sw/content/cards/\nAllow: /webservices_sw/items/\n\nUser-agent: bingbot\nUser-agent: msnbot\nUser-agent: Pinterestbot\nCrawl-delay: 1.0\n\n# Googlebot does not respect Crawl-delay\n# See https://developers.google.com/search/docs/crawling-indexing/reduce-crawl-rate\nUser-agent: Googlebot\nDisallow: /store/search?s=wall\n\nSitemap: https://www.sweetwater.com/sitemap.xml\nSitemap: https://www.sweetwater.com/brand-sitemap.xml\nSitemap: https://www.sweetwater.com/sweetcare/sitemap.xml\nSitemap: https://www.sweetwater.com/insync/sitemap.xml\nSitemap: https://www.sweetwater.com/insync/videos_sitemap.xml\nSitemap: https://www.sweetwater.com/used/sitemap.xml \nSitemap: https://www.sweetwater.com/sitemap_newproductssitemap_1.xml",
+  "bodySha256": "32afcc047045c56da00dab018bff70a58ca397e34f25dc1e9aaaefe34b0dc619",
+  "rawBodySha256": "32afcc047045c56da00dab018bff70a58ca397e34f25dc1e9aaaefe34b0dc619",
+  "captureMethod": "Complete public HTTP response body."
+}

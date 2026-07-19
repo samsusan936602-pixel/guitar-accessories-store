@@ -1,8 +1,0 @@
-{
-  "url": "https://commons.wikimedia.org/wiki/File:Bossmetronome.jpg",
-  "capturedAt": "2026-07-19T06:38:20.384Z",
-  "httpStatus": 200,
-  "body": "modelOrSku=DB-90\nfilePage=https://commons.wikimedia.org/wiki/File:Bossmetronome.jpg\nlicense=CC BY-SA 3.0\nlicenseUrl=https://creativecommons.org/licenses/by-sa/3.0/\nauthor=Dhscommtech\nThis file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license.",
-  "bodySha256": "364c646f05d5b2dc725c8008bbf132e47145d70f8d809e13c693fdbe77861c9e",
-  "derivation": "Normalized evidence excerpt generated only after the locally cached HTTP 200 page contained the recorded product and license assertions."
-}

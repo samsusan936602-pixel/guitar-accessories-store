@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-19T07:01:07.000Z",
+  "integrationRequired": true,
+  "integrationNotes": [
+    "Frontend integration must render or link the applicable attribution for every displayed product image.",
+    "CC BY-SA obligations, source links, author credits, license links, and change notices must travel with downstream image use.",
+    "Product data integration must not copy retailer images; only the Commons imageUrl values in this manifest are approved."
+  ],
+  "attributions": [
+    {
+      "auditId": "open-korg-ma-2",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Korg_MA-2_Digital_Metronome_%28Front_and_Side%29.jpg",
+      "author": "Multicherry",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Korg_MA-2_Digital_Metronome_(Front_and_Side).jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-boss-db-90",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bossmetronome.jpg",
+      "author": "Dhscommtech at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bossmetronome.jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-daddario-exl110-7",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/D%27Addario_EXL110-7_%289897215333%29.jpg",
+      "author": "Mekkjp from Japan",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:D%27Addario_EXL110-7_(9897215333).jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-ernie-ball-2221",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
+      "author": "Skimel",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
+      "changes": "None"
+    }
+  ]
+}

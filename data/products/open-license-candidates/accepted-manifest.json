@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 2,
-  "generatedAt": "2026-07-19T06:38:20.384Z",
+  "schemaVersion": 3,
+  "generatedAt": "2026-07-19T07:01:07.000Z",
   "gatePassed": false,
   "candidates": [
     {
@@ -9,16 +9,17 @@
       "supplier": "Open-license evidence: Korg MA-2",
       "brand": "Korg",
       "productName": "MA-2 Compact Digital Metronome, Black/Red",
-      "modelOrSku": "MA-2",
+      "modelOrSku": "MA-2-BKRD",
       "procurementEvidence": {
         "purchaseUrl": "https://www.korg.co.uk/collections/tuners-metronomes/products/ma2",
         "httpStatus": 200,
+        "sourceSku": "MA2-BKRD",
         "availabilityStatus": "in_stock",
         "unitPrice": {
           "amountMinor": 1600,
           "currency": "GBP"
         },
-        "observedAt": "2026-07-19T06:38:20.384Z"
+        "observedAt": "2026-07-19T07:00:50.000Z"
       },
       "imageEvidence": {
         "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Korg_MA-2_Digital_Metronome_%28Front_and_Side%29.jpg",
@@ -37,15 +38,15 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "exactQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
         "author": "Multicherry",
-        "capturedAt": "2026-07-19T06:38:20.384Z",
+        "capturedAt": "2026-07-18T19:38:19.000Z",
         "httpStatus": 200,
         "commercialCatalogReuseScope": "creative-commons-commercial-reuse"
       },
       "localEvidenceImage": ".agent-runtime/open-license-catalog-batch/images/korg-ma2.jpg",
       "evidenceBindings": {
         "sourceAuditId": "source-open-korg-ma-2",
-        "rightsSnapshotId": "rights-open-korg-ma-2",
-        "procurementSnapshotId": "procurement-open-korg-ma-2",
+        "rightsSnapshotId": "raw-rights-open-korg-ma-2",
+        "procurementSnapshotId": "raw-procurement-open-korg-ma-2",
         "visualSnapshotId": "visual-open-korg-ma-2",
         "visualImageSha256": "98832a9d4626cd3b3c5144f1e476ea19422c095b30068fcf4e61bad6a10ddd25"
       },
@@ -62,12 +63,13 @@
       "procurementEvidence": {
         "purchaseUrl": "https://www.sweetwater.com/store/detail/DB90--boss-db-90-dr-beat-metronome-with-tap-tempo",
         "httpStatus": 200,
+        "sourceSku": "DB-90",
         "availabilityStatus": "in_stock",
         "unitPrice": {
           "amountMinor": 15999,
           "currency": "USD"
         },
-        "observedAt": "2026-07-19T06:38:20.384Z"
+        "observedAt": "2026-07-19T07:00:56.000Z"
       },
       "imageEvidence": {
         "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bossmetronome.jpg",
@@ -85,16 +87,16 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "exactQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license.",
-        "author": "Dhscommtech",
-        "capturedAt": "2026-07-19T06:38:20.384Z",
+        "author": "Dhscommtech at English Wikipedia",
+        "capturedAt": "2026-07-18T17:22:13.000Z",
         "httpStatus": 200,
         "commercialCatalogReuseScope": "creative-commons-commercial-reuse"
       },
       "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-boss-db-90.jpg",
       "evidenceBindings": {
         "sourceAuditId": "source-open-boss-db-90",
-        "rightsSnapshotId": "rights-open-boss-db-90",
-        "procurementSnapshotId": "procurement-open-boss-db-90",
+        "rightsSnapshotId": "raw-rights-open-boss-db-90",
+        "procurementSnapshotId": "raw-procurement-open-boss-db-90",
         "visualSnapshotId": "visual-open-boss-db-90",
         "visualImageSha256": "a65f2be02e7fb22989e4f7a7c748e3fab4e8224c4fe27bdc12fb77999def2b6d"
       },
@@ -111,12 +113,13 @@
       "procurementEvidence": {
         "purchaseUrl": "https://www.thomannmusic.com/daddario_exl110-7_strings.htm",
         "httpStatus": 200,
+        "sourceSku": "EXL110-7",
         "availabilityStatus": "in_stock",
         "unitPrice": {
           "amountMinor": 830,
           "currency": "USD"
         },
-        "observedAt": "2026-07-19T06:38:20.384Z"
+        "observedAt": "2026-07-19T07:01:01.000Z"
       },
       "imageEvidence": {
         "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/D%27Addario_EXL110-7_%289897215333%29.jpg",
@@ -135,15 +138,15 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
         "exactQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 2.0 Generic license.",
         "author": "Mekkjp from Japan",
-        "capturedAt": "2026-07-19T06:38:20.384Z",
+        "capturedAt": "2026-07-18T19:38:18.000Z",
         "httpStatus": 200,
         "commercialCatalogReuseScope": "creative-commons-commercial-reuse"
       },
       "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-daddario-exl110-7.jpg",
       "evidenceBindings": {
         "sourceAuditId": "source-open-daddario-exl110-7",
-        "rightsSnapshotId": "rights-open-daddario-exl110-7",
-        "procurementSnapshotId": "procurement-open-daddario-exl110-7",
+        "rightsSnapshotId": "raw-rights-open-daddario-exl110-7",
+        "procurementSnapshotId": "raw-procurement-open-daddario-exl110-7",
         "visualSnapshotId": "visual-open-daddario-exl110-7",
         "visualImageSha256": "42f8033aa7696de28646c0dc137b33593a75a103d4151f4777780e8521b3f539"
       },
@@ -151,21 +154,22 @@
       "rejectionReasons": []
     },
     {
-      "auditId": "open-ernie-ball-p02221",
+      "auditId": "open-ernie-ball-2221",
       "category": "guitar-strings",
-      "supplier": "Open-license evidence: Ernie Ball P02221",
+      "supplier": "Open-license evidence: Ernie Ball 2221",
       "brand": "Ernie Ball",
       "productName": "2221 Regular Slinky Nickel Wound Electric Guitar Strings 10-46",
-      "modelOrSku": "P02221",
+      "modelOrSku": "2221",
       "procurementEvidence": {
         "purchaseUrl": "https://www.thomann.co.uk/ernie_ball_2221_regular_slinky.htm",
         "httpStatus": 200,
+        "sourceSku": "2221",
         "availabilityStatus": "in_stock",
         "unitPrice": {
           "amountMinor": 499,
           "currency": "GBP"
         },
-        "observedAt": "2026-07-19T06:38:20.384Z"
+        "observedAt": "2026-07-19T07:01:07.000Z"
       },
       "imageEvidence": {
         "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
@@ -184,16 +188,16 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "exactQuote": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
         "author": "Skimel",
-        "capturedAt": "2026-07-19T06:38:20.384Z",
+        "capturedAt": "2026-07-18T17:13:30.000Z",
         "httpStatus": 200,
         "commercialCatalogReuseScope": "creative-commons-commercial-reuse"
       },
       "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-ernie-ball-p02221.jpg",
       "evidenceBindings": {
-        "sourceAuditId": "source-open-ernie-ball-p02221",
-        "rightsSnapshotId": "rights-open-ernie-ball-p02221",
-        "procurementSnapshotId": "procurement-open-ernie-ball-p02221",
-        "visualSnapshotId": "visual-open-ernie-ball-p02221",
+        "sourceAuditId": "source-open-ernie-ball-2221",
+        "rightsSnapshotId": "raw-rights-open-ernie-ball-2221",
+        "procurementSnapshotId": "raw-procurement-open-ernie-ball-2221",
+        "visualSnapshotId": "visual-open-ernie-ball-2221",
         "visualImageSha256": "7cb949fbb197cda893acd56f06f03f4ac93aeb690678764d44b0c698544f15fe"
       },
       "decision": "accepted",

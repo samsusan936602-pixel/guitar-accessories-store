@@ -1,8 +1,0 @@
-{
-  "url": "https://www.korg.co.uk/collections/tuners-metronomes/products/ma2",
-  "capturedAt": "2026-07-19T06:38:20.384Z",
-  "httpStatus": 200,
-  "body": "modelOrSku=MA-2\nimportSku=MA2-BKRD\npurchaseUrl=https://www.korg.co.uk/collections/tuners-metronomes/products/ma2\namountMinor=1600\ncurrency=GBP\navailabilityStatus=in_stock\nhttpStatus=200",
-  "bodySha256": "fed0904e6426dda7119c83d4fd91cc48e07663aaae986117c12ae68fcafccd93",
-  "derivation": "Normalized evidence excerpt generated only after the locally cached HTTP 200 retail page contained every retailAssertions value."
-}

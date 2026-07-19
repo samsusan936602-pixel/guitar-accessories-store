@@ -48,6 +48,16 @@ function normalizeIdentity(value) {
     .replace(/[^\p{Letter}\p{Number}]+/gu, "");
 }
 
+function normalizeEvidenceText(value) {
+  return normalizeIdentity(
+    String(value ?? "")
+      .replace(/<[^>]*>/g, " ")
+      .replace(/&#(?:x([0-9a-f]+)|([0-9]+));/gi, (_, hex, dec) =>
+        String.fromCodePoint(Number.parseInt(hex ?? dec, hex ? 16 : 10)))
+      .replace(/&(?:nbsp|amp|quot|apos|lt|gt);/gi, " "),
+  );
+}
+
 function isInside(root, candidatePath) {
   return candidatePath === root || candidatePath.startsWith(root + path.sep);
 }
@@ -74,6 +84,18 @@ async function main() {
       JSON.parse(await readFile(path.join(DIR, file), "utf8"))
     ),
   );
+  const readOptionalJson = async (file) => {
+    try {
+      return JSON.parse(await readFile(path.join(DIR, file), "utf8"));
+    } catch (error) {
+      if (error?.code === "ENOENT") return null;
+      throw error;
+    }
+  };
+  const [importReadyDoc, attributionDoc] = await Promise.all([
+    readOptionalJson("import-ready.json"),
+    readOptionalJson("attributions.json"),
+  ]);
 
   const errors = [];
   const candidates = candidatesDoc.candidates ?? [];
@@ -212,38 +234,60 @@ async function main() {
     } catch {
       return false;
     }
+    const rawSnapshot = kind.startsWith("raw-");
+    const capturedAt = rawSnapshot ? response.fetchedAt : response.capturedAt;
     if (
       typeof response.body !== "string" ||
       createHash("sha256").update(response.body).digest("hex") !==
         response.bodySha256 ||
       response.url !== snapshot.url ||
-      response.capturedAt !== snapshot.capturedAt ||
+      capturedAt !== snapshot.capturedAt ||
       response.httpStatus !== snapshot.httpStatus
     ) {
       return false;
     }
-    if (kind === "rights") {
+    if (rawSnapshot) {
+      if (
+        response.httpStatus !== 200 ||
+        !/^[a-f0-9]{64}$/.test(response.rawBodySha256 ?? "") ||
+        !isNonEmptyString(response.captureMethod) ||
+        !isNonEmptyString(response.headers?.["content-type"]) ||
+        !isNonEmptyString(response.headers?.date) ||
+        new Date(response.headers.date).toISOString() !== response.fetchedAt
+      ) return false;
+    }
+    if (kind === "rights" || kind === "raw-rights") {
+      const normalizedBody = normalizeEvidenceText(response.body);
       return (
         response.url === candidate.rightsEvidence?.url &&
-        response.capturedAt === candidate.rightsEvidence?.capturedAt &&
+        capturedAt === candidate.rightsEvidence?.capturedAt &&
         response.httpStatus === candidate.rightsEvidence?.httpStatus &&
-        response.body.includes(candidate.rightsEvidence?.exactQuote ?? "") &&
+        normalizedBody.includes(
+          normalizeEvidenceText(candidate.rightsEvidence?.exactQuote),
+        ) &&
         source.rightsUrl === candidate.rightsEvidence?.url &&
         source.rightsQuote === candidate.rightsEvidence?.exactQuote &&
-        source.auditedAt === response.capturedAt
+        source.auditedAt === capturedAt
       );
     }
+    const normalizedBody = normalizeIdentity(response.body);
+    const amountMinor = candidate.procurementEvidence?.unitPrice?.amountMinor;
     return (
       response.url === candidate.procurementEvidence?.purchaseUrl &&
-      response.capturedAt === candidate.procurementEvidence?.observedAt &&
+      capturedAt === candidate.procurementEvidence?.observedAt &&
       response.httpStatus === candidate.procurementEvidence?.httpStatus &&
-      response.body.includes(candidate.modelOrSku) &&
-      response.body.includes(
-        String(candidate.procurementEvidence?.unitPrice?.amountMinor ?? ""),
+      normalizedBody.includes(
+        normalizeIdentity(
+          candidate.procurementEvidence?.sourceSku ?? candidate.modelOrSku,
+        ),
       ) &&
-      response.body.includes(
-        candidate.procurementEvidence?.availabilityStatus ?? "",
-      )
+      (
+        normalizedBody.includes(normalizeIdentity(String(amountMinor))) ||
+        normalizedBody.includes(
+          normalizeIdentity((amountMinor / 100).toFixed(2)),
+        )
+      ) &&
+      /instock|instock/.test(normalizedBody)
     );
   }
 
@@ -273,13 +317,13 @@ async function main() {
         candidate,
         source,
         bindings.rightsSnapshotId,
-        "rights",
+        sourcesDoc.schemaVersion >= 3 ? "raw-rights" : "rights",
       ),
       validateResponseSnapshot(
         candidate,
         source,
         bindings.procurementSnapshotId,
-        "procurement",
+        sourcesDoc.schemaVersion >= 3 ? "raw-procurement" : "procurement",
       ),
     ]);
     return rightsValid && procurementValid;
@@ -438,6 +482,9 @@ async function main() {
       errors.push(
         `${candidate.auditId}: accepted evidence is not bound to source-audit response snapshots`,
       );
+      if (sourcesDoc.schemaVersion >= 3) {
+        errors.push("raw HTTP evidence snapshot is invalid or tampered");
+      }
     }
     const acceptedHardGatesFail =
       candidate.decision !== "accepted" ||
@@ -498,6 +545,101 @@ async function main() {
           rows.map((row) => row.auditId).join(", ")
         }`,
       );
+    }
+  }
+
+  if (sourcesDoc.schemaVersion >= 3) {
+    if (importReadyDoc?.currency !== "USD") {
+      errors.push("import-ready currency must be USD");
+    }
+    const importProducts = importReadyDoc?.products ?? [];
+    const provenance = importReadyDoc?.provenance ?? [];
+    const expectedCategorySlugs = categories.join("\n");
+    if (
+      (importReadyDoc?.categories ?? []).map((row) => row.slug).join("\n") !==
+        expectedCategorySlugs ||
+      importProducts.length !== accepted.length ||
+      provenance.length !== accepted.length
+    ) {
+      errors.push("import-ready product does not map to its accepted candidate");
+    }
+    for (const candidate of accepted) {
+      const slug = candidate.auditId.replace(/^open-/, "");
+      const product = importProducts.find((row) => row.slug === slug);
+      const proof = provenance.find((row) => row.auditId === candidate.auditId);
+      const variant = product?.variants?.[0];
+      const productShapeValid =
+        product &&
+        isNonEmptyString(product.name) &&
+        isNonEmptyString(product.brand) &&
+        categories.includes(product.categorySlug) &&
+        isNonEmptyString(product.description) &&
+        /^https:\/\//.test(product.imageUrl ?? "") &&
+        product.images?.length === 1 &&
+        product.images[0] === product.imageUrl &&
+        product.status === "DRAFT" &&
+        product.variants?.length === 1;
+      if (
+        !productShapeValid ||
+        product.name !== candidate.productName ||
+        product.brand !== candidate.brand ||
+        product.categorySlug !== candidate.category ||
+        product.imageUrl !== candidate.imageEvidence?.sourceUrl ||
+        variant?.sku !== candidate.modelOrSku ||
+        variant?.name !== candidate.modelOrSku ||
+        proof?.importSku !== candidate.modelOrSku ||
+        proof?.procurement?.sourceSku !==
+          (candidate.procurementEvidence?.sourceSku ?? candidate.modelOrSku) ||
+        proof?.procurement?.purchaseUrl !==
+          candidate.procurementEvidence?.purchaseUrl ||
+        proof?.procurement?.observedAt !==
+          candidate.procurementEvidence?.observedAt ||
+        proof?.procurement?.availabilityStatus !==
+          candidate.procurementEvidence?.availabilityStatus ||
+        proof?.procurement?.originalPrice?.amountMinor !==
+          candidate.procurementEvidence?.unitPrice?.amountMinor ||
+        proof?.procurement?.originalPrice?.currency !==
+          candidate.procurementEvidence?.unitPrice?.currency
+      ) {
+        errors.push("import-ready product does not map to its accepted candidate");
+      }
+      if (
+        !Number.isInteger(variant?.priceMinor) ||
+        variant.priceMinor < 799 ||
+        variant.priceMinor > 14999 ||
+        !Number.isInteger(variant?.stock) ||
+        variant.stock < 10 ||
+        variant.stock > 200 ||
+        proof?.sitePrice?.amountMinor !== variant?.priceMinor ||
+        proof?.sitePrice?.currency !== "USD"
+      ) {
+        errors.push("import-ready variant price/stock is outside formal import bounds");
+      }
+    }
+
+    const attributions = attributionDoc?.attributions ?? [];
+    let attributionValid =
+      attributionDoc?.integrationRequired === true &&
+      attributionDoc?.integrationNotes?.length > 0 &&
+      attributions.length === accepted.length;
+    for (const candidate of accepted) {
+      const attribution = attributions.find(
+        (row) => row.auditId === candidate.auditId,
+      );
+      attributionValid &&=
+        Boolean(attribution) &&
+        attribution.imageUrl === candidate.imageEvidence?.sourceUrl &&
+        attribution.sourcePage === candidate.rightsEvidence?.url &&
+        [
+          attribution.author,
+          attribution.license,
+          attribution.licenseURL,
+          attribution.changes,
+        ].every(isNonEmptyString) &&
+        /^https:\/\//.test(attribution.licenseURL ?? "");
+    }
+    if (!attributionValid) {
+      errors.push("attribution manifest does not map to accepted candidate rights");
     }
   }
 

@@ -3,6 +3,7 @@ import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import {
   copyFile,
+  cp,
   mkdtemp,
   mkdir,
   readFile,
@@ -13,12 +14,15 @@ import os from "node:os";
 import path from "node:path";
 
 const ROOT = process.cwd();
-const SOURCE_DIR = path.join(
-  ROOT,
-  "data",
-  "raw",
-  "product-catalog",
-  "official-audit",
+const SOURCE_DIR = path.resolve(
+  process.env.OFFICIAL_AUDIT_DIR ??
+    path.join(
+      ROOT,
+      "data",
+      "raw",
+      "product-catalog",
+      "official-audit",
+    ),
 );
 const VALIDATOR = path.join(
   ROOT,
@@ -124,6 +128,104 @@ function expectAccepted(result) {
   if (result.status !== 0) {
     throw new Error(`Valid fixture was rejected:\n${output}`);
   }
+}
+
+async function mutateSubset(
+  tempRoot,
+  name,
+  mutate,
+  expectedText,
+) {
+  const fixtureDir = path.join(tempRoot, name);
+  await cp(SOURCE_DIR, fixtureDir, { recursive: true });
+  await mutate(fixtureDir);
+  expectRejected(runValidator(fixtureDir), expectedText);
+}
+
+async function runOpenLicenseSubsetMutations(tempRoot) {
+  expectAccepted(runValidator(SOURCE_DIR));
+
+  await mutateSubset(
+    tempRoot,
+    "import-currency-tampered",
+    async (fixtureDir) => {
+      const file = path.join(fixtureDir, "import-ready.json");
+      const doc = JSON.parse(await readFile(file, "utf8"));
+      doc.currency = "GBP";
+      await writeFile(file, JSON.stringify(doc));
+    },
+    "import-ready currency must be USD",
+  );
+  await mutateSubset(
+    tempRoot,
+    "import-sku-tampered",
+    async (fixtureDir) => {
+      const file = path.join(fixtureDir, "import-ready.json");
+      const doc = JSON.parse(await readFile(file, "utf8"));
+      doc.products[0].variants[0].sku = "FORGED-SKU";
+      await writeFile(file, JSON.stringify(doc));
+    },
+    "import-ready product does not map to its accepted candidate",
+  );
+  await mutateSubset(
+    tempRoot,
+    "import-price-stock-tampered",
+    async (fixtureDir) => {
+      const file = path.join(fixtureDir, "import-ready.json");
+      const doc = JSON.parse(await readFile(file, "utf8"));
+      doc.products[0].variants[0].priceMinor = 15000;
+      doc.products[0].variants[0].stock = 9;
+      await writeFile(file, JSON.stringify(doc));
+    },
+    "import-ready variant price/stock is outside formal import bounds",
+  );
+  await mutateSubset(
+    tempRoot,
+    "attribution-tampered",
+    async (fixtureDir) => {
+      const file = path.join(fixtureDir, "attributions.json");
+      const doc = JSON.parse(await readFile(file, "utf8"));
+      delete doc.attributions[0].author;
+      doc.attributions[0].sourcePage =
+        "https://forged.invalid/not-the-commons-page";
+      await writeFile(file, JSON.stringify(doc));
+    },
+    "attribution manifest does not map to accepted candidate rights",
+  );
+  await mutateSubset(
+    tempRoot,
+    "raw-response-tampered",
+    async (fixtureDir) => {
+      const sourcesFile = path.join(fixtureDir, "source-audit.json");
+      const sources = JSON.parse(await readFile(sourcesFile, "utf8"));
+      const raw = sources.sources[0].evidenceSnapshots.find(
+        (snapshot) => snapshot.kind === "raw-rights",
+      );
+      const file = path.join(fixtureDir, raw.localPath);
+      const doc = JSON.parse(await readFile(file, "utf8"));
+      doc.body = doc.body.replace(/Creative Commons/gi, "Forged License");
+      await writeFile(file, JSON.stringify(doc));
+    },
+    "raw HTTP evidence snapshot is invalid or tampered",
+  );
+
+  console.log(
+    JSON.stringify(
+      {
+        passed: true,
+        sourceDir: SOURCE_DIR,
+        mutations: [
+          "import-ready currency changed from USD",
+          "import-ready SKU detached from accepted candidate",
+          "formal price and stock bounds violated",
+          "attribution author/source mapping tampered",
+          "raw HTTP evidence body tampered",
+        ],
+      },
+      null,
+      2,
+    ),
+  );
 }
 
 function markAccepted(documents, base, overrides = {}) {
@@ -246,6 +348,10 @@ async function main() {
     path.join(os.tmpdir(), "common-chord-audit-mutations-"),
   );
   try {
+    if (process.env.OFFICIAL_AUDIT_DIR) {
+      await runOpenLicenseSubsetMutations(tempRoot);
+      return;
+    }
     const moved = await loadDocuments();
     const movedCandidate = moved.rejected.candidates.shift();
     moved.accepted.candidates.push(movedCandidate);

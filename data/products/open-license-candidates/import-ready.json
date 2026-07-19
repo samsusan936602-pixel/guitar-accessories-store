@@ -1,8 +1,27 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-07-19T06:38:20.384Z",
-  "importAuthorized": false,
-  "reason": "Product subset is technically import-shaped, but user review and controller integration are still required.",
+  "currency": "USD",
+  "categories": [
+    {
+      "slug": "guitar-strings",
+      "name": "Guitar Strings"
+    },
+    {
+      "slug": "picks",
+      "name": "Picks"
+    },
+    {
+      "slug": "capos",
+      "name": "Capos"
+    },
+    {
+      "slug": "metronomes",
+      "name": "Metronomes"
+    },
+    {
+      "slug": "cases-storage",
+      "name": "Cases & Storage"
+    }
+  ],
   "products": [
     {
       "slug": "korg-ma-2",
@@ -14,27 +33,13 @@
       "images": [
         "https://upload.wikimedia.org/wikipedia/commons/2/2c/Korg_MA-2_Digital_Metronome_%28Front_and_Side%29.jpg"
       ],
-      "imageAttribution": {
-        "author": "Multicherry",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Korg_MA-2_Digital_Metronome_(Front_and_Side).jpg",
-        "changes": "None"
-      },
       "status": "DRAFT",
-      "procurement": {
-        "purchaseUrl": "https://www.korg.co.uk/collections/tuners-metronomes/products/ma2",
-        "observedAt": "2026-07-19T06:38:20.384Z",
-        "availabilityStatus": "in_stock",
-        "currency": "GBP"
-      },
       "variants": [
         {
-          "sku": "MA2-BKRD",
-          "name": "MA-2",
-          "priceMinor": 1600,
-          "stockStatus": "in_stock",
-          "stockQuantity": null
+          "sku": "MA-2-BKRD",
+          "name": "MA-2-BKRD",
+          "priceMinor": 1999,
+          "stock": 40
         }
       ]
     },
@@ -48,27 +53,13 @@
       "images": [
         "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bossmetronome.jpg"
       ],
-      "imageAttribution": {
-        "author": "Dhscommtech",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Bossmetronome.jpg",
-        "changes": "None"
-      },
       "status": "DRAFT",
-      "procurement": {
-        "purchaseUrl": "https://www.sweetwater.com/store/detail/DB90--boss-db-90-dr-beat-metronome-with-tap-tempo",
-        "observedAt": "2026-07-19T06:38:20.384Z",
-        "availabilityStatus": "in_stock",
-        "currency": "USD"
-      },
       "variants": [
         {
           "sku": "DB-90",
           "name": "DB-90",
-          "priceMinor": 15999,
-          "stockStatus": "in_stock",
-          "stockQuantity": null
+          "priceMinor": 14999,
+          "stock": 24
         }
       ]
     },
@@ -82,32 +73,18 @@
       "images": [
         "https://upload.wikimedia.org/wikipedia/commons/c/c1/D%27Addario_EXL110-7_%289897215333%29.jpg"
       ],
-      "imageAttribution": {
-        "author": "Mekkjp from Japan",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:D%27Addario_EXL110-7_(9897215333).jpg",
-        "changes": "None"
-      },
       "status": "DRAFT",
-      "procurement": {
-        "purchaseUrl": "https://www.thomannmusic.com/daddario_exl110-7_strings.htm",
-        "observedAt": "2026-07-19T06:38:20.384Z",
-        "availabilityStatus": "in_stock",
-        "currency": "USD"
-      },
       "variants": [
         {
           "sku": "EXL110-7",
           "name": "EXL110-7",
-          "priceMinor": 830,
-          "stockStatus": "in_stock",
-          "stockQuantity": null
+          "priceMinor": 899,
+          "stock": 80
         }
       ]
     },
     {
-      "slug": "ernie-ball-p02221",
+      "slug": "ernie-ball-2221",
       "name": "2221 Regular Slinky Nickel Wound Electric Guitar Strings 10-46",
       "brand": "Ernie Ball",
       "categorySlug": "guitar-strings",
@@ -116,29 +93,89 @@
       "images": [
         "https://upload.wikimedia.org/wikipedia/commons/d/df/Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg"
       ],
-      "imageAttribution": {
-        "author": "Skimel",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
-        "changes": "None"
-      },
       "status": "DRAFT",
-      "procurement": {
-        "purchaseUrl": "https://www.thomann.co.uk/ernie_ball_2221_regular_slinky.htm",
-        "observedAt": "2026-07-19T06:38:20.384Z",
-        "availabilityStatus": "in_stock",
-        "currency": "GBP"
-      },
       "variants": [
         {
-          "sku": "P02221",
-          "name": "P02221",
-          "priceMinor": 499,
-          "stockStatus": "in_stock",
-          "stockQuantity": null
+          "sku": "2221",
+          "name": "2221",
+          "priceMinor": 899,
+          "stock": 100
         }
       ]
+    }
+  ],
+  "provenance": [
+    {
+      "auditId": "open-korg-ma-2",
+      "importSku": "MA-2-BKRD",
+      "sitePrice": {
+        "amountMinor": 1999,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "MA2-BKRD",
+        "purchaseUrl": "https://www.korg.co.uk/collections/tuners-metronomes/products/ma2",
+        "observedAt": "2026-07-19T07:00:50.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1600,
+          "currency": "GBP"
+        }
+      }
+    },
+    {
+      "auditId": "open-boss-db-90",
+      "importSku": "DB-90",
+      "sitePrice": {
+        "amountMinor": 14999,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "DB-90",
+        "purchaseUrl": "https://www.sweetwater.com/store/detail/DB90--boss-db-90-dr-beat-metronome-with-tap-tempo",
+        "observedAt": "2026-07-19T07:00:56.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 15999,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "auditId": "open-daddario-exl110-7",
+      "importSku": "EXL110-7",
+      "sitePrice": {
+        "amountMinor": 899,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "EXL110-7",
+        "purchaseUrl": "https://www.thomannmusic.com/daddario_exl110-7_strings.htm",
+        "observedAt": "2026-07-19T07:01:01.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 830,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "auditId": "open-ernie-ball-2221",
+      "importSku": "2221",
+      "sitePrice": {
+        "amountMinor": 899,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "2221",
+        "purchaseUrl": "https://www.thomann.co.uk/ernie_ball_2221_regular_slinky.htm",
+        "observedAt": "2026-07-19T07:01:07.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 499,
+          "currency": "GBP"
+        }
+      }
     }
   ]
 }

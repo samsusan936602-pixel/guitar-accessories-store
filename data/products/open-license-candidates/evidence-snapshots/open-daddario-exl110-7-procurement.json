@@ -1,8 +1,0 @@
-{
-  "url": "https://www.thomannmusic.com/daddario_exl110-7_strings.htm",
-  "capturedAt": "2026-07-19T06:38:20.384Z",
-  "httpStatus": 200,
-  "body": "modelOrSku=EXL110-7\nimportSku=EXL110-7\npurchaseUrl=https://www.thomannmusic.com/daddario_exl110-7_strings.htm\namountMinor=830\ncurrency=USD\navailabilityStatus=in_stock\nhttpStatus=200",
-  "bodySha256": "63d93f13e7113e9f9415f77df83c7d4b83140868017c32037ede6e9fbd394c18",
-  "derivation": "Normalized evidence excerpt generated only after the locally cached HTTP 200 retail page contained every retailAssertions value."
-}
