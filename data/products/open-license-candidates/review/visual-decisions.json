@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T07:01:07.000Z",
+  "generatedAt": "2026-07-19T07:36:52.000Z",
   "decisions": [
     {
       "auditId": "open-korg-ma-2",
@@ -44,6 +44,116 @@
       "cameraOrigin": "verified-photograph",
       "observation": "The complete sealed 2221 package is visible, with Regular Slinky, 10-46 gauges, and model 2221 legible; the patterned background is non-white but contains no watermark.",
       "reviewedAt": "2026-07-19T06:38:20.384Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-035-crossfire-finger-picks-3-pack",
+      "sku": "CGA-FP",
+      "category": "picks",
+      "imageSha256": "dcb1bc50b059901ed9ecd06e44e702812abebd110af2cb014a84e33b69745f81",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Three translucent resin finger picks show natural reflections, contact shadows, and small material irregularities.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-042-crossfire-metal-picks-12-pack",
+      "sku": "CGA-MGP-12",
+      "category": "picks",
+      "imageSha256": "78ca6f733e8b6fe9520d4f502763adaa537b3397abe4cf532a18e021d7e30fb6",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The twelve metal picks have photographic scratches, reflections, and contact shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-046-crossfire-thumb-picks-3-pack",
+      "sku": "CGA-TP",
+      "category": "picks",
+      "imageSha256": "15681a45f432ce8c2a2f46c9c82736e8b0b8658c7f08dc9b481cea74fbcdc5cc",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Three resin thumb picks show natural highlights, shadows, and molded material variation.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-027-crossfire-deluxe-padded-electric-guitar-gig-bag-black",
+      "sku": "XFGB-DE-BLK",
+      "category": "cases-storage",
+      "imageSha256": "4ad814df51e29f208bdadc942186accd37fd8e1c16265ce95b31faa9682ae30c",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Multiple real product views show fabric wrinkles, seams, zippers, and natural shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-030-crossfire-deluxe-shaped-st-style-electric-guitar-hard-case-paisley-black",
+      "sku": "XFC-DST-PASBLK",
+      "category": "cases-storage",
+      "imageSha256": "08f3775f500d5cfa6f6a67df4f91f6cedaa122300be8d914bdea97ee5daa1491",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The case has photographic embossed texture and naturally irregular handle and latch highlights.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-034-crossfire-standard-padded-electric-guitar-gig-bag-black",
+      "sku": "XFGB-SE-BLK",
+      "category": "cases-storage",
+      "imageSha256": "bb918f6f76fd95b4810bf5eadc3b21d5c5006b4faeedc868bd4676aea47cf378",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Multiple real views show fabric texture, wrinkles, seams, and natural shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-048-crossfire-standard-shaped-lp-style-electric-guitar-hard-case-black",
+      "sku": "XFC-LP-BLK",
+      "category": "cases-storage",
+      "imageSha256": "a5f9508835385d1497fe25bdbaf466dc57de34eaa22b782fb544cfe87dfe2562",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The hard case shows real covering texture, latch and handle irregularities, and a contact shadow.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-049-crossfire-standard-shaped-335-style-electric-guitar-hard-case-black",
+      "sku": "XFC-SAG-BLK",
+      "category": "cases-storage",
+      "imageSha256": "bda5c3488876e4e2475127d981356616dba8be247176a1ac3b8a41ca0c490e63",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Two photographic views show natural texture, hardware reflections, and case depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "open-kyser-kg6b",
+      "sku": "KG6B",
+      "category": "capos",
+      "imageSha256": "a486c1c0223256978e8a8f8e2061d7f2b8ec026ffb7fd14c88379db1a179ad42",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Complete black trigger capo is visible with photographic texture and legible Kyser branding.",
+      "reviewedAt": "2026-07-19T07:36:03.000Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "open-elliott-mckinney",
+      "sku": "Guitar McKinney",
+      "category": "capos",
+      "imageSha256": "256fc26a60d1b3675b84cd54b0a50d10bd967d2245ef16cd9456ce8c90c1176b",
+      "visualDecision": "rejected",
+      "cameraOrigin": "verified-photograph",
+      "observation": "A real polished McKinney capo is shown installed on a guitar, with natural reflections and no watermark; rejected because the page has Buy Now but no explicit in-stock assertion.",
+      "reviewedAt": "2026-07-19T07:36:03.000Z",
       "reviewer": "Product agent"
     }
   ]

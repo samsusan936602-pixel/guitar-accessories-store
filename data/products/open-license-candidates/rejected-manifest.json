@@ -1,5 +1,58 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T07:01:07.000Z",
-  "candidates": []
+  "generatedAt": "2026-07-19T07:36:52.000Z",
+  "candidates": [
+    {
+      "auditId": "open-elliott-mckinney",
+      "category": "capos",
+      "supplier": "Open-license evidence: Elliott McKinney",
+      "brand": "Elliott",
+      "productName": "McKinney-Elliott Guitar Capo",
+      "modelOrSku": "Guitar McKinney",
+      "procurementEvidence": {
+        "purchaseUrl": "https://elliottcapo.com/shop/item.aspx?itemid=25",
+        "httpStatus": 200,
+        "sourceSku": "Guitar McKinney",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 23000,
+          "currency": "USD"
+        },
+        "observedAt": "2026-07-19T07:36:52.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/McKinny_capo.jpg",
+        "filePageUrl": "https://commons.wikimedia.org/wiki/File:McKinny_capo.jpg",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "width": 2736,
+        "height": 3648,
+        "longestEdge": 3648,
+        "format": "jpeg",
+        "bytes": 5304179,
+        "sha256": "256fc26a60d1b3675b84cd54b0a50d10bd967d2245ef16cd9456ce8c90c1176b"
+      },
+      "rightsEvidence": {
+        "url": "https://commons.wikimedia.org/wiki/File:McKinny_capo.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "exactQuote": "This file is licensed under the Creative Commons Attribution 2.0 Generic license.",
+        "author": "Larry Jacobsen (ljguitar)",
+        "capturedAt": "2026-07-18T16:40:40.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "creative-commons-commercial-reuse"
+      },
+      "localEvidenceImage": ".agent-runtime/open-license-catalog-batch/images-batch2/mckinney-capo.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-open-elliott-mckinney",
+        "rightsSnapshotId": "raw-rights-open-elliott-mckinney",
+        "procurementSnapshotId": "raw-procurement-open-elliott-mckinney",
+        "visualSnapshotId": "visual-open-elliott-mckinney",
+        "visualImageSha256": "256fc26a60d1b3675b84cd54b0a50d10bd967d2245ef16cd9456ce8c90c1176b"
+      },
+      "decision": "rejected",
+      "rejectionReasons": [
+        "current-procurement-evidence-incomplete"
+      ]
+    }
+  ]
 }

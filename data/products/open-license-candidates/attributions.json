@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-07-19T07:01:07.000Z",
+  "generatedAt": "2026-07-19T07:36:52.000Z",
   "integrationRequired": true,
   "integrationNotes": [
     "Frontend integration must render or link the applicable attribution for every displayed product image.",
@@ -42,6 +42,87 @@
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-035-crossfire-finger-picks-3-pack",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Finger-Picks-3-Pack-CGA-FP_4338db8b-6e83-42ab-a55e-c1134b60fb02.jpg?v=1680241493",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-042-crossfire-metal-picks-12-pack",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Metal-Picks-12-Pack-CGA-MGP-12_971240ac-b744-4f32-8f62-3d053077e2ab.jpg?v=1680241530",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-046-crossfire-thumb-picks-3-pack",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Thumb-Picks-3-Pack-CGA-TP_ca6631cd-deac-444f-bdec-689dfa6207d4.jpg?v=1680241492",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-027-crossfire-deluxe-padded-electric-guitar-gig-bag-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Padded-Electric-Guitar-Gig-Bag-Black-XFGB-DE-BLK_b9e8f7db-79c1-4379-a2e8-e41e90ebba07.jpg?v=1680243967",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-030-crossfire-deluxe-shaped-st-style-electric-guitar-hard-case-paisley-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Shaped-ST-Style-Electric-Guitar-Hard-Case-Paisley-Black-XFC-DST-PASBLK_78ff199d-ce8e-47ce-913d-f9f505b13fb8.jpg?v=1680244128",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-034-crossfire-standard-padded-electric-guitar-gig-bag-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Padded-Electric-Guitar-Gig-Bag-Black-XFGB-SE-BLK_601b9dc6-a05a-40ca-8c3e-8295af81b90c.jpg?v=1680243902",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-048-crossfire-standard-shaped-lp-style-electric-guitar-hard-case-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Shaped-LP-Style-Electric-Guitar-Hard-Case-Black-XFC-LP-BLK_13e8a42d-4b02-41d3-8d08-93eade9c4a77.jpg?v=1680242074",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-049-crossfire-standard-shaped-335-style-electric-guitar-hard-case-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Shaped-335-Style-Electric-Guitar-Hard-Case-Black-XFC-SAG-BLK_c4d1e2fb-91af-49e9-ace3-de34b1880189.jpg?v=1680242087",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-kyser-kg6b",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/A9_-_Light_Tent_%E2%80%94_Kyser_capo.jpg",
+      "author": "Rosy Zimmerli",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:A9_-_Light_Tent_%E2%80%94_Kyser_capo.jpg",
       "changes": "None"
     }
   ]

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "url": "https://www.gearmusic.com/robots.txt",
+  "httpStatus": 200,
+  "headers": {
+    "content-type": "text/plain",
+    "date": "Sun, 19 Jul 2026 07:36:48 GMT",
+    "last-modified": "Thu, 26 Mar 2026 23:41:21 GMT",
+    "etag": "\"12d-64df5ebff5190\"",
+    "cache-control": "max-age=604800"
+  },
+  "fetchedAt": "2026-07-19T07:36:48.000Z",
+  "body": "Sitemap: https://www.gearmusic.com/sitemap\n\nUser-agent: *\nDisallow: /store/cart\nDisallow: /store/search\nDisallow: /admin/\nDisallow: /minicms/\nDisallow: /includes/\nAllow: /includes/js/\nAllow: /includes/cssmenu/\nAllow: /includes/lightslider/\nAllow: /includes/fontawesome/\nAllow: /includes/lightgallery/\n",
+  "bodySha256": "dc47acd156e75c9938264e595a529c26516dd2fd317c381cbd85ad513b45c35b",
+  "rawBodySha256": "dc47acd156e75c9938264e595a529c26516dd2fd317c381cbd85ad513b45c35b",
+  "captureMethod": "Complete public HTTP response body."
+}

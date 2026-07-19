@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "url": "https://elliottcapo.com/robots.txt",
+  "httpStatus": 404,
+  "headers": {
+    "content-type": "text/html",
+    "date": "Sun, 19 Jul 2026 07:36:55 GMT"
+  },
+  "fetchedAt": "2026-07-19T07:36:55.000Z",
+  "body": "<HTML>\r\n<HEAD>\r\n<TITLE>404 Not Found</TITLE>\r\n</HEAD>\r\n<body style=\"background:#03030F; color: #FFFFFF; font-size:medium;\" >\r\n\r\n<H1>Not Found</H1>\r\nThe requested document was not found on this server.\r\n<P>\r\n<HR>\r\n<ADDRESS>\r\nWeb Server at &#116;&#101;&#115;&#116;&#46;&#99;&#111;&#109;\r\n</ADDRESS>\r\n</BODY>\r\n</HTML>\r\n\r\n<!--\r\n   - Unfortunately, Microsoft has added a clever new\r\n   - \"feature\" to Internet Explorer. If the text of\r\n   - an error's message is \"too small\", specifically\r\n   - less than 512 bytes, Internet Explorer returns\r\n   - its own error message. You can turn that off,\r\n   - but it's pretty tricky to find switch called\r\n   - \"smart error messages\". That means, of course,\r\n   - that short error messages are censored by default.\r\n   - IIS always returns error messages that are long\r\n   - enough to make Internet Explorer happy. The\r\n   - workaround is pretty simple: pad the error\r\n   - message with a big comment like this to push it\r\n   - over the five hundred and twelve bytes minimum.\r\n   - Of course, that's exactly what you're reading\r\n   - right now.\r\n   -->\r\n",
+  "bodySha256": "9c0938a4e818e3bc78db6d2425daf90718fbf03c9dc7671add2808c6f5bc2723",
+  "rawBodySha256": "9c0938a4e818e3bc78db6d2425daf90718fbf03c9dc7671add2808c6f5bc2723",
+  "captureMethod": "Complete public HTTP response body."
+}

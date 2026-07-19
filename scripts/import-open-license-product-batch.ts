@@ -27,6 +27,75 @@ const CATEGORIES = [
   { slug: "metronomes", name: "Metronomes" },
   { slug: "cases-storage", name: "Cases & Storage" },
 ];
+const JADE_RIGHTS_URL =
+  "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers";
+
+function jadeSeed(
+  auditId,
+  category,
+  productName,
+  sku,
+  priceMinor,
+  purchaseUrl,
+  imageSource,
+  visual,
+) {
+  return {
+    auditId,
+    category,
+    brand: "Crossfire",
+    productName,
+    modelOrSku: sku,
+    importSku: sku,
+    sourceSku: sku,
+    sitePriceMinor:
+      category === "picks" ? Math.max(799, priceMinor) : Math.min(14999, priceMinor),
+    siteStock: category === "picks" ? 80 : 24,
+    supplier: "Explicit retailer catalog syndication: Jade MC Australia",
+    imagePath: `.agent-runtime/product-media-audit-cache/official-audit/evidence-images/${auditId}.jpg`,
+    imageSource,
+    filePage: JADE_RIGHTS_URL,
+    purchaseUrl,
+    rightsCache: "jade-rights",
+    retailCache: `${auditId.slice(0, 8)}-retail`,
+    robotsCache: "jade-robots",
+    rightsRobotsUrl: "https://www.jademcaustralia.com.au/robots.txt",
+    procurementRobotsCache: "jade-robots",
+    retailParser: "jade-shopify",
+    rightsType: "jade-retailer",
+    rightsScope: "explicit-retailer-catalog-syndication",
+    rightsNeedles: [
+      "great resource for retailers",
+      "made it easy for you to sell our products online",
+      "High quality images",
+    ],
+    retailNeedles: [`"sku":"${sku}"`, `"price":${priceMinor}`, "Add to cart"],
+    imageCapturedAt: "2026-07-18T19:34:53.489Z",
+    visual,
+    description: `${productName}, documented by the manufacturer's Australian distributor catalog.`,
+  };
+}
+
+const incrementalSeeds = [
+  jadeSeed("jade-035-crossfire-finger-picks-3-pack", "picks", "Crossfire Finger Picks (3 Pack)", "CGA-FP", 895, "https://www.jademcaustralia.com.au/products/crossfire-finger-picks-3-pack", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Finger-Picks-3-Pack-CGA-FP_4338db8b-6e83-42ab-a55e-c1134b60fb02.jpg?v=1680241493", "Three translucent resin finger picks show natural reflections, contact shadows, and small material irregularities."),
+  jadeSeed("jade-042-crossfire-metal-picks-12-pack", "picks", "Crossfire Metal Picks (12 Pack)", "CGA-MGP-12", 995, "https://www.jademcaustralia.com.au/products/crossfire-metal-picks-12-pack", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Metal-Picks-12-Pack-CGA-MGP-12_971240ac-b744-4f32-8f62-3d053077e2ab.jpg?v=1680241530", "The twelve metal picks have photographic scratches, reflections, and contact shadows."),
+  jadeSeed("jade-046-crossfire-thumb-picks-3-pack", "picks", "Crossfire Thumb Picks (3 Pack)", "CGA-TP", 895, "https://www.jademcaustralia.com.au/products/crossfire-thumb-picks-3-pack", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Thumb-Picks-3-Pack-CGA-TP_ca6631cd-deac-444f-bdec-689dfa6207d4.jpg?v=1680241492", "Three resin thumb picks show natural highlights, shadows, and molded material variation."),
+  jadeSeed("jade-027-crossfire-deluxe-padded-electric-guitar-gig-bag-black", "cases-storage", "Crossfire Deluxe Padded Electric Guitar Gig Bag (Black)", "XFGB-DE-BLK", 7996, "https://www.jademcaustralia.com.au/products/crossfire-electric-guitar-deluxe-padded-gig-bag", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Padded-Electric-Guitar-Gig-Bag-Black-XFGB-DE-BLK_b9e8f7db-79c1-4379-a2e8-e41e90ebba07.jpg?v=1680243967", "Multiple real product views show fabric wrinkles, seams, zippers, and natural shadows."),
+  jadeSeed("jade-030-crossfire-deluxe-shaped-st-style-electric-guitar-hard-case-paisley-black", "cases-storage", "Crossfire Deluxe Shaped ST-Style Electric Guitar Hard Case (Paisley Black)", "XFC-DST-PASBLK", 18900, "https://www.jademcaustralia.com.au/products/crossfire-deluxe-shaped-st-style-guitar-hard-case", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Shaped-ST-Style-Electric-Guitar-Hard-Case-Paisley-Black-XFC-DST-PASBLK_78ff199d-ce8e-47ce-913d-f9f505b13fb8.jpg?v=1680244128", "The case has photographic embossed texture and naturally irregular handle and latch highlights."),
+  jadeSeed("jade-034-crossfire-standard-padded-electric-guitar-gig-bag-black", "cases-storage", "Crossfire Standard Padded Electric Guitar Gig Bag (Black)", "XFGB-SE-BLK", 5995, "https://www.jademcaustralia.com.au/products/crossfire-electric-guitar-standard-padded-gig-bag", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Padded-Electric-Guitar-Gig-Bag-Black-XFGB-SE-BLK_601b9dc6-a05a-40ca-8c3e-8295af81b90c.jpg?v=1680243902", "Multiple real views show fabric texture, wrinkles, seams, and natural shadows."),
+  jadeSeed("jade-048-crossfire-standard-shaped-lp-style-electric-guitar-hard-case-black", "cases-storage", "Crossfire Standard Shaped LP-Style Electric Guitar Hard Case (Black)", "XFC-LP-BLK", 18900, "https://www.jademcaustralia.com.au/products/crossfire-standard-shaped-lp-style-guitar-hard-case", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Shaped-LP-Style-Electric-Guitar-Hard-Case-Black-XFC-LP-BLK_13e8a42d-4b02-41d3-8d08-93eade9c4a77.jpg?v=1680242074", "The hard case shows real covering texture, latch and handle irregularities, and a contact shadow."),
+  jadeSeed("jade-049-crossfire-standard-shaped-335-style-electric-guitar-hard-case-black", "cases-storage", "Crossfire Standard Shaped 335-Style Electric Guitar Hard Case (Black)", "XFC-SAG-BLK", 18900, "https://www.jademcaustralia.com.au/products/crossfire-standard-shaped-335-style-guitar-hard-case", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Shaped-335-Style-Electric-Guitar-Hard-Case-Black-XFC-SAG-BLK_c4d1e2fb-91af-49e9-ace3-de34b1880189.jpg?v=1680242087", "Two photographic views show natural texture, hardware reflections, and case depth."),
+  {
+    auditId: "open-kyser-kg6b", category: "capos", brand: "Kyser", productName: "Quick-Change Guitar Capo, Black", modelOrSku: "KG6B", importSku: "KG6B", sourceSku: "KG6B", sitePriceMinor: 2499, siteStock: 48, supplier: "Open-license evidence: Kyser KG6B",
+    imagePath: ".agent-runtime/open-license-catalog-batch/images-batch2/kyser-capo.jpg", imageSource: "https://upload.wikimedia.org/wikipedia/commons/b/b0/A9_-_Light_Tent_%E2%80%94_Kyser_capo.jpg", filePage: "https://commons.wikimedia.org/wiki/File:A9_-_Light_Tent_%E2%80%94_Kyser_capo.jpg", purchaseUrl: "https://www.gearmusic.com/store/product/kyser-guitar-capo-black?sku=KG6B",
+    rightsCache: "kyser-commons", retailCache: "kyser-retail", robotsCache: "commons-robots", procurementRobotsCache: "gearmusic-robots", retailParser: "gearmusic-jsonld", rightsNeedles: ["fileinfotpl&#95;aut", "rlicense-declaration", "licensetpl&#95;short"], retailNeedles: ['"sku": "KG6B"', '"price": "29.99"', '"availability": "http://schema.org/InStock"'], imageCapturedAt: "2026-07-19T07:36:03.000Z", visual: "Complete black trigger capo is visible with photographic texture and legible Kyser branding.", description: "Black spring-loaded quick-change capo for six-string guitar.",
+  },
+  {
+    auditId: "open-elliott-mckinney", category: "capos", brand: "Elliott", productName: "McKinney-Elliott Guitar Capo", modelOrSku: "Guitar McKinney", importSku: "ELLIOTT-MCKINNEY", sourceSku: "Guitar McKinney", sitePriceMinor: 14999, siteStock: 20, supplier: "Open-license evidence: Elliott McKinney",
+    imagePath: ".agent-runtime/open-license-catalog-batch/images-batch2/mckinney-capo.jpg", imageSource: "https://upload.wikimedia.org/wikipedia/commons/0/00/McKinny_capo.jpg", filePage: "https://commons.wikimedia.org/wiki/File:McKinny_capo.jpg", purchaseUrl: "https://elliottcapo.com/shop/item.aspx?itemid=25",
+    rightsCache: "mckinney-commons", retailCache: "mckinney-retail", robotsCache: "commons-robots", procurementRobotsCache: "elliott-robots", procurementRobotsStatuses: [404], retailParser: "elliott-item", rightsNeedles: ["fileinfotpl&#95;aut", "rlicense-declaration", "licensetpl&#95;short"], retailNeedles: ["Guitar McKinney", "$230.00", "Buy Now"], imageCapturedAt: "2026-07-19T07:36:03.000Z", rejectionReason: "current-procurement-evidence-incomplete", visual: "A real polished McKinney capo is shown installed on a guitar, with natural reflections and no watermark; rejected because the page has Buy Now but no explicit in-stock assertion.", description: "Hand-crafted stainless-steel guitar capo with McKinney saddle and bail-latch top bar.",
+  },
+];
 
 const sha256 = (value: Buffer | string) =>
   createHash("sha256").update(value).digest("hex");
@@ -170,6 +239,7 @@ const seeds = [
     description:
       "Six-string nickel-wound electric-guitar string set in Regular Slinky 10-46 gauges.",
   },
+  ...incrementalSeeds,
 ];
 
 function decodeHtml(value: string) {
@@ -194,7 +264,7 @@ function extractAround(body: string, needles: string[]) {
   return [...new Set(excerpts)].join("\n<!-- evidence-boundary -->\n");
 }
 
-function parseFinalHeaders(raw: string) {
+function parseFinalHeaders(raw: string, allowedStatuses = [200]) {
   const blocks = raw.split(/\r?\n\r?\n/).filter((block) => /^HTTP\//.test(block));
   const block = blocks.at(-1);
   if (!block) throw new Error("HTTP header capture has no response block");
@@ -218,8 +288,8 @@ function parseFinalHeaders(raw: string) {
   ]) {
     if (all[name]) headers[name] = all[name];
   }
-  if (status !== 200 || !headers.date || !headers["content-type"]) {
-    throw new Error("HTTP capture lacks status 200/date/content-type");
+  if (!allowedStatuses.includes(status) || !headers.date || !headers["content-type"]) {
+    throw new Error(`HTTP capture lacks allowed status/date/content-type: ${status}`);
   }
   return {
     httpStatus: status,
@@ -228,12 +298,17 @@ function parseFinalHeaders(raw: string) {
   };
 }
 
-async function loadHttp(cacheName: string, url: string, needles?: string[]) {
+async function loadHttp(
+  cacheName: string,
+  url: string,
+  needles?: string[],
+  allowedStatuses = [200],
+) {
   const [rawBody, rawHeaders] = await Promise.all([
     readFile(path.join(HTTP_CACHE, `${cacheName}.body`)),
     readFile(path.join(HTTP_CACHE, `${cacheName}.headers`), "utf8"),
   ]);
-  const parsedHeaders = parseFinalHeaders(rawHeaders);
+  const parsedHeaders = parseFinalHeaders(rawHeaders, allowedStatuses);
   const rawText = rawBody.toString("utf8");
   const body = needles ? extractAround(rawText, needles) : rawText;
   return {
@@ -253,22 +328,40 @@ async function loadHttp(cacheName: string, url: string, needles?: string[]) {
   };
 }
 
-function parseRights(rawHtml: string) {
+function parseRights(seed, rawHtml: string) {
+  if (seed.rightsType === "jade-retailer") {
+    const exactQuote =
+      "made it easy for you to sell our products online by providing you with a number of 'must haves'";
+    if (!rawHtml.includes(exactQuote) || !rawHtml.includes("High quality images")) {
+      throw new Error("Jade retailer syndication language was not parsed");
+    }
+    return {
+      author: "Jade MC Australia",
+      license: "Explicit retailer catalog syndication",
+      licenseURL: JADE_RIGHTS_URL,
+      exactQuote,
+    };
+  }
   const authorCell = rawHtml.match(
     /id="fileinfotpl(?:&#95;|_)aut"[^>]*>Author<\/td>\s*<td>\s*([\s\S]*?)<\/td>/i,
   )?.[1];
   if (!authorCell) throw new Error("Commons Author cell was not parsed");
   const author = decodeHtml(authorCell);
   const text = decodeHtml(rawHtml);
-  const declaration = text.match(
+  const shareAlike = text.match(
     /This file is licensed under the Creative Commons Attribution-Share Alike ([0-9.]+) (International|Unported|Generic) license\./i,
   );
-  if (!declaration) throw new Error("Commons CC BY-SA declaration was not parsed");
+  const attribution = text.match(
+    /This file is licensed under the Creative Commons Attribution ([0-9.]+) (International|Unported|Generic) license\./i,
+  );
+  const declaration = shareAlike ?? attribution;
+  if (!declaration) throw new Error("Commons commercial CC declaration was not parsed");
   const version = declaration[1];
+  const family = shareAlike ? "by-sa" : "by";
   return {
     author,
-    license: `CC BY-SA ${version}`,
-    licenseURL: `https://creativecommons.org/licenses/by-sa/${version}/`,
+    license: `${shareAlike ? "CC BY-SA" : "CC BY"} ${version}`,
+    licenseURL: `https://creativecommons.org/licenses/${family}/${version}/`,
     exactQuote: declaration[0],
   };
 }
@@ -304,6 +397,25 @@ function parseRetail(seed, html: string) {
       currency: "USD",
       availabilityStatus: "in_stock",
     };
+  }
+  if (seed.retailParser === "jade-shopify") {
+    const escapedSku = seed.sourceSku.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const variant = html.match(
+      new RegExp(`"price":(\\d+),"name":"[^"]+","public_title":[^,]+,"sku":"${escapedSku}"`),
+    );
+    const inStock = /"availability":"https?:\\?\/\\?\/schema\.org\\?\/InStock"|Add to cart/i.test(html);
+    if (!variant || !inStock) throw new Error("Jade price/SKU/stock parse failed");
+    return { sourceSku: seed.sourceSku, amountMinor: Number(variant[1]), currency: "AUD", availabilityStatus: "in_stock" };
+  }
+  if (seed.retailParser === "gearmusic-jsonld") {
+    const price = html.match(/"price":\s*"([0-9.]+)"/)?.[1];
+    if (!html.includes(`"sku": "${seed.sourceSku}"`) || !price || !/schema\.org\/InStock/.test(html)) throw new Error("Gear Music parse failed");
+    return { sourceSku: seed.sourceSku, amountMinor: Math.round(Number(price) * 100), currency: "CAD", availabilityStatus: "in_stock" };
+  }
+  if (seed.retailParser === "elliott-item") {
+    const price = html.match(/<div class="price">\s*\$([0-9.]+)<\/div>/i)?.[1];
+    if (!html.includes(seed.sourceSku) || !price || !/value="Buy Now"/i.test(html)) throw new Error("Elliott item parse failed");
+    return { sourceSku: seed.sourceSku, amountMinor: Math.round(Number(price) * 100), currency: "USD", availabilityStatus: "in_stock" };
   }
   const title = decodeHtml(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? "");
   const price = html.match(/<meta itemprop="price" content="([0-9.]+)">/i)?.[1];
@@ -369,7 +481,7 @@ async function main() {
       loadHttp(seed.rightsCache, seed.filePage, seed.rightsNeedles),
       loadHttp(seed.retailCache, seed.purchaseUrl, seed.retailNeedles),
     ]);
-    const rights = parseRights(rightsHttp.rawText);
+    const rights = parseRights(seed, rightsHttp.rawText);
     const procurement = parseRetail(seed, retailHttp.rawText);
     if (
       procurement.sourceSku.replace(/[^a-z0-9]/gi, "").toLowerCase() !==
@@ -392,14 +504,36 @@ async function main() {
     const [commonsRobots, procurementRobots] = await Promise.all([
       sharedHttpSnapshot(
         seed.robotsCache,
-        "https://commons.wikimedia.org/robots.txt",
+        seed.rightsRobotsUrl ?? "https://commons.wikimedia.org/robots.txt",
         "raw-robots",
       ),
-      sharedHttpSnapshot(
-        seed.procurementRobotsCache,
-        new URL("/robots.txt", seed.purchaseUrl).toString(),
-        "raw-robots",
-      ),
+      (async () => {
+        const url = new URL("/robots.txt", seed.purchaseUrl).toString();
+        const key = `${seed.procurementRobotsCache}:${url}`;
+        if (sharedSnapshots.has(key)) return sharedSnapshots.get(key);
+        const { response } = await loadHttp(
+          seed.procurementRobotsCache,
+          url,
+          undefined,
+          seed.procurementRobotsStatuses ?? [200],
+        );
+        const fileName = `${seed.procurementRobotsCache}.json`;
+        const saved = await persistSnapshot(fileName, response);
+        const value = {
+          kind: response.httpStatus === 404 ? "raw-robots-not-found" : "raw-robots",
+          localPath: `evidence-snapshots/${fileName}`,
+          url,
+          capturedAt: response.fetchedAt,
+          httpStatus: response.httpStatus,
+          sha256: saved.sha256,
+          interpretation:
+            response.httpStatus === 404
+              ? "No robots rules file exists at the origin-standard path; the product page itself was captured with HTTP 200."
+              : "Origin robots rules captured verbatim.",
+        };
+        sharedSnapshots.set(key, value);
+        return value;
+      })(),
     ]);
 
     const sourceId = `source-${seed.auditId}`;
@@ -427,7 +561,7 @@ async function main() {
       imageEvidence: {
         sourceUrl: seed.imageSource,
         filePageUrl: seed.filePage,
-        capturedAt: IMAGE_CAPTURED_AT,
+        capturedAt: seed.imageCapturedAt ?? IMAGE_CAPTURED_AT,
         width: metadata.width,
         height: metadata.height,
         longestEdge: Math.max(metadata.width, metadata.height),
@@ -443,7 +577,8 @@ async function main() {
         author: rights.author,
         capturedAt: rightsHttp.response.fetchedAt,
         httpStatus: rightsHttp.response.httpStatus,
-        commercialCatalogReuseScope: "creative-commons-commercial-reuse",
+        commercialCatalogReuseScope:
+          seed.rightsScope ?? "creative-commons-commercial-reuse",
       },
       localEvidenceImage: seed.imagePath,
       evidenceBindings: {
@@ -453,8 +588,8 @@ async function main() {
         visualSnapshotId,
         visualImageSha256: imageHash,
       },
-      decision: "accepted",
-      rejectionReasons: [],
+      decision: seed.rejectionReason ? "rejected" : "accepted",
+      rejectionReasons: seed.rejectionReason ? [seed.rejectionReason] : [],
     };
     candidates.push(candidate);
     decisions.push({
@@ -462,10 +597,10 @@ async function main() {
       sku: seed.modelOrSku,
       category: seed.category,
       imageSha256: imageHash,
-      visualDecision: "accepted",
+      visualDecision: seed.rejectionReason ? "rejected" : "accepted",
       cameraOrigin: "verified-photograph",
       observation: seed.visual,
-      reviewedAt: IMAGE_CAPTURED_AT,
+      reviewedAt: seed.imageCapturedAt ?? IMAGE_CAPTURED_AT,
       reviewer: "Product agent",
     });
     sources.push({
@@ -510,12 +645,12 @@ async function main() {
           kind: "visual",
           localPath: seed.imagePath,
           url: seed.imageSource,
-          capturedAt: IMAGE_CAPTURED_AT,
+          capturedAt: seed.imageCapturedAt ?? IMAGE_CAPTURED_AT,
           sha256: imageHash,
         },
       ],
     });
-    products.push({
+    if (!seed.rejectionReason) products.push({
       slug: seed.auditId.replace(/^open-/, ""),
       name: seed.productName,
       brand: seed.brand,
@@ -533,7 +668,7 @@ async function main() {
         },
       ],
     });
-    provenance.push({
+    if (!seed.rejectionReason) provenance.push({
       auditId: seed.auditId,
       importSku: seed.importSku,
       sitePrice: { amountMinor: seed.sitePriceMinor, currency: "USD" },
@@ -548,7 +683,7 @@ async function main() {
         },
       },
     });
-    attributions.push({
+    if (!seed.rejectionReason) attributions.push({
       auditId: seed.auditId,
       imageUrl: seed.imageSource,
       author: rights.author,
@@ -567,6 +702,12 @@ async function main() {
       ]),
     ),
   ).toISOString();
+  const acceptedCandidates = candidates.filter(
+    (candidate) => candidate.decision === "accepted",
+  );
+  const rejectedCandidates = candidates.filter(
+    (candidate) => candidate.decision === "rejected",
+  );
   await Promise.all([
     writeJson(path.join(OUTPUT, "candidates.json"), {
       schemaVersion: 3,
@@ -581,12 +722,12 @@ async function main() {
       schemaVersion: 3,
       generatedAt,
       gatePassed: false,
-      candidates,
+      candidates: acceptedCandidates,
     }),
     writeJson(path.join(OUTPUT, "rejected-manifest.json"), {
       schemaVersion: 3,
       generatedAt,
-      candidates: [],
+      candidates: rejectedCandidates,
     }),
     writeJson(path.join(REVIEW, "visual-decisions.json"), {
       schemaVersion: 3,
@@ -641,7 +782,7 @@ async function main() {
 
 Generated: ${generatedAt}
 
-This independent batch contains **4 accepted exact-SKU real products**. Image binaries remain in the gitignored \`.agent-runtime\` cache. No retailer image is copied.
+This independent evidence pool contains **${acceptedCandidates.length} accepted exact-SKU real products** and **${rejectedCandidates.length} rejected candidate**. The current 10-item checkpoint added nine accepted products; Elliott McKinney was rejected because its live purchase page lacked an explicit in-stock assertion. Image binaries remain in the gitignored \`.agent-runtime\` cache. Jade retailer images are included only under the distributor's explicit catalog-syndication language.
 
 | Product | Import SKU | Site price/stock | Procurement provenance |
 | --- | --- | --- | --- |
@@ -660,7 +801,7 @@ This independent batch contains **4 accepted exact-SKU real products**. Image bi
     JSON.stringify(
       {
         output: path.relative(ROOT, OUTPUT),
-        acceptedCount: candidates.length,
+        acceptedCount: acceptedCandidates.length,
         imagesCommitted: 0,
         importCurrency: "USD",
       },
