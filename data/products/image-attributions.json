@@ -1,0 +1,923 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-19T09:05:31.000Z",
+  "integrationRequired": true,
+  "integrationNotes": [
+    "Frontend integration must render or link the applicable attribution for every displayed product image.",
+    "CC BY-SA obligations, source links, author credits, license links, and change notices must travel with downstream image use.",
+    "Product data integration must not copy retailer images; only the Commons imageUrl values in this manifest are approved."
+  ],
+  "attributions": [
+    {
+      "auditId": "open-korg-ma-2",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Korg_MA-2_Digital_Metronome_%28Front_and_Side%29.jpg",
+      "author": "Multicherry",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Korg_MA-2_Digital_Metronome_(Front_and_Side).jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-boss-db-90",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bossmetronome.jpg",
+      "author": "Dhscommtech at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bossmetronome.jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-daddario-exl110-7",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/D%27Addario_EXL110-7_%289897215333%29.jpg",
+      "author": "Mekkjp from Japan",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:D%27Addario_EXL110-7_(9897215333).jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-ernie-ball-2221",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
+      "author": "Skimel",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-035-crossfire-finger-picks-3-pack",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Finger-Picks-3-Pack-CGA-FP_4338db8b-6e83-42ab-a55e-c1134b60fb02.jpg?v=1680241493",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-042-crossfire-metal-picks-12-pack",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Metal-Picks-12-Pack-CGA-MGP-12_971240ac-b744-4f32-8f62-3d053077e2ab.jpg?v=1680241530",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-046-crossfire-thumb-picks-3-pack",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Thumb-Picks-3-Pack-CGA-TP_ca6631cd-deac-444f-bdec-689dfa6207d4.jpg?v=1680241492",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-027-crossfire-deluxe-padded-electric-guitar-gig-bag-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Padded-Electric-Guitar-Gig-Bag-Black-XFGB-DE-BLK_b9e8f7db-79c1-4379-a2e8-e41e90ebba07.jpg?v=1680243967",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-030-crossfire-deluxe-shaped-st-style-electric-guitar-hard-case-paisley-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Shaped-ST-Style-Electric-Guitar-Hard-Case-Paisley-Black-XFC-DST-PASBLK_78ff199d-ce8e-47ce-913d-f9f505b13fb8.jpg?v=1680244128",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-034-crossfire-standard-padded-electric-guitar-gig-bag-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Padded-Electric-Guitar-Gig-Bag-Black-XFGB-SE-BLK_601b9dc6-a05a-40ca-8c3e-8295af81b90c.jpg?v=1680243902",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-048-crossfire-standard-shaped-lp-style-electric-guitar-hard-case-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Shaped-LP-Style-Electric-Guitar-Hard-Case-Black-XFC-LP-BLK_13e8a42d-4b02-41d3-8d08-93eade9c4a77.jpg?v=1680242074",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-049-crossfire-standard-shaped-335-style-electric-guitar-hard-case-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Shaped-335-Style-Electric-Guitar-Hard-Case-Black-XFC-SAG-BLK_c4d1e2fb-91af-49e9-ace3-de34b1880189.jpg?v=1680242087",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-018-crossfire-deltek-0-58mm-canned-guitar-picks-20-pack-assorted",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_58mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-D58T-20.jpg?v=1680241486",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-019-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_71mm-Guitar-Picks-10-Pack-Assorted-CPP-D71-10.jpg?v=1680241480",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-020-crossfire-deltek-0-71mm-canned-guitar-picks-20-pack-assorted",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_71mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-D71T-20.jpg?v=1680241481",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-021-crossfire-deltek-0-98mm-canned-guitar-picks-20-pack-assorted",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deltek-0_98mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-D96T-20.jpg?v=1680241475",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-036-crossfire-0-96mm-canned-guitar-picks-20-pack-assorted",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_96mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-5T-20.jpg?v=1680243734",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-037-crossfire-0-96mm-guitar-picks-10-pack-assorted",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_96mm-Guitar-Picks-10-Pack-Assorted-CPP-5-10.jpg?v=1680243746",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-038-crossfire-0-58mm-canned-guitar-picks-20-pack-assorted",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_58mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-1T-20.jpg?v=1680243740",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-039-crossfire-0-58mm-guitar-picks-10-pack-assorted",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_58mm-Guitar-Picks-10-Pack-Assorted-CPP-1-10.jpg?v=1680243751",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-040-crossfire-0-71mm-canned-guitar-picks-20-pack-assorted",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_71mm-Canned-Guitar-Picks-20-Pack-Assorted-CPT-3T-20.jpg?v=1680243734",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-041-crossfire-0-71mm-guitar-picks-10-pack-assorted",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-0_71mm-Guitar-Picks-10-Pack-Assorted-CPP-3-10.jpg?v=1680243746",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Acoustic-Guitar-Capo-Mahogany-WC-AG-MAH_272dacb6-894c-476b-9bd3-3bcb1ebeb83a.jpg?v=1680240778",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-093-martinez-deluxe-acoustic-guitar-capo-maple",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Martinez-Deluxe-Acoustic-Guitar-Capo-Maple-MGC-AG-MAP_bb2d4a23-19eb-4404-acf5-0850cdefa5e9.jpg?v=1680242053",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-117-crossfire-universal-acoustic-and-classical-guitar-capo-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Universal-Acoustic-and-Classical-Guitar-Capo-Black-CFC-U-BLK_85867ba3-1549-475c-bd22-049e06e2c338.jpg?v=1680239431",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-119-tiki-adjustable-roller-ukulele-capo-white",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Adjustable-Roller-Ukulele-Capo-White-UC-7P-WHT_34c70452-14d8-4105-aab1-f9fa1aab02a2.jpg?v=1680239248",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-120-tiki-adjustable-roller-ukulele-capo-silver",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Adjustable-Roller-Ukulele-Capo-Silver-UC-7P-SLV_2837cd4f-ec2f-4bdc-b647-e31312e75a45.jpg?v=1680239249",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-121-tiki-adjustable-roller-ukulele-capo-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Adjustable-Roller-Ukulele-Capo-Black-UC-7P-BLK_5388c420-c4dd-4669-bfd5-bd64f38912fe.jpg?v=1680239248",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-122-tiki-quick-grip-ukulele-capo-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Quick-Grip-Ukulele-Capo-Black-UC-6P-BLK_39b072d1-e9ee-490e-a9c9-5d086a990d2a.jpg?v=1680239248",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-123-tiki-quick-grip-ukulele-capo-white",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Tiki-Quick-Grip-Ukulele-Capo-White-UC-6P-WHT_1642d961-d062-4aee-83ce-60feb89ed876.jpg?v=1680239249",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-124-crossfire-universal-acoustic-and-classical-guitar-capo-mahogany",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Universal-Acoustic-and-Classical-Guitar-Capo-Mahogany-CFC-U-MAH_a6a1fcb1-a598-4d27-91ad-2355b9d74338.jpg?v=1680239090",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Universal-Acoustic-and-Classical-Guitar-Capo-Silver-CFC-U-SLV_7ea66746-f7d3-4a27-bdf1-024289e404c5.jpg?v=1680239103",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-022-crossfire-deluxe-shaped-12-string-acoustic-guitar-hard-case-paisley-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Shaped-12-String-Acoustic-Guitar-Hard-Case-Paisley-Black-XFC-DA12-PASBLK_177db8b2-c9cc-48e8-85e4-a120cd605849.jpg?v=1680240954",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-023-crossfire-deluxe-shaped-classical-guitar-hard-case-paisley-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Shaped-Classical-Guitar-Hard-Case-Paisley-Black-XFC-DC-PASBLK_34d2c042-acab-4300-9f4c-c0d92f71aaf6.jpg?v=1680244141",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-024-crossfire-deluxe-shaped-small-body-acoustic-guitar-hard-case-paisley-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Shaped-Small-Body-Acoustic-Guitar-Hard-Case-Paisley-Black-XFC-DF-PASBLK_02a83ecb-4801-4dbc-9d5b-88207bfeff5a.jpg?v=1680240960",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-025-crossfire-deluxe-padded-classical-guitar-gig-bag-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Padded-Classical-Guitar-Gig-Bag-Black-XFGB-DC-BLK_4491243c-78e1-420c-a40d-4bfdc6705daf.jpg?v=1680241860",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-026-crossfire-deluxe-padded-electric-bass-guitar-gig-bag-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Padded-Electric-Bass-Guitar-Gig-Bag-Black-XFGB-DB-BLK_f20a420e-b8fd-4219-980e-412ab9236e41.jpg?v=1680241873",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-028-crossfire-deluxe-shaped-335-style-electric-guitar-hard-case-paisley-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Shaped-335-Style-Electric-Guitar-Hard-Case-Paisley-Black-XFC-DSAG-PASBLK_6e878557-ac79-4a82-9d72-457befcef12c.jpg?v=1680240972",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-029-crossfire-deluxe-shaped-lp-style-electric-guitar-hard-case-paisley-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Shaped-LP-Style-Electric-Guitar-Hard-Case-Paisley-Black-XFC-DLP-PASBLK_b634144c-4cb3-47b9-8dfe-f19f96f7ea9e.jpg?v=1680244094",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-033-crossfire-standard-padded-electric-bass-guitar-gig-bag-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Padded-Electric-Bass-Guitar-Gig-Bag-Black-XFGB-SB-BLK_aedf0de0-8ecd-4434-b0d5-fb2fac966ebe.jpg?v=1680243905",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-044-crossfire-standard-shaped-classical-guitar-hard-case-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Shaped-Classical-Guitar-Hard-Case-Black-XFC-C-BLK_76b8241c-d65a-4339-91ef-1a4b2c494497.jpg?v=1680240954",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-045-crossfire-standard-shaped-st-style-electric-guitar-hard-case-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Shaped-ST-Style-Electric-Guitar-Hard-Case-Black-XFC-ST-BLK_27474857-93e4-4ee8-8198-e1b6f564e201.jpg?v=1680241157",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-053-crown-mini-metronome-white",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Mini-Metronome-White-CMM-3-WHT_af6a0778-6f04-4b67-8986-80db3f185105.jpg?v=1680243855",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-054-crown-mini-metronome-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Mini-Metronome-Black-CMM-3-BLK_54167b09-c158-425a-806c-ae777db9df29.jpg?v=1680242846",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-101-timberidge-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings-10-47",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-Long-Life-Coated-12-String-Acoustic-Guitar-Strings-10-47-TCS-APB-12L_6aa6e209-9e11-4cf0-8fea-721c661e8a17.jpg?v=1680240906",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-102-timberidge-2-pack-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-2-Pack-Light-Phosphor-Bronze-Long-Life-Coated-12-String-Acoustic-Guitar-Strings-10-47-TCS-APB-12L-2P_bab1bc4b-9d59-4713-be02-03ecab22eb09.jpg?v=1680244167",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-103-timberidge-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11-52",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Custom-Light-Phosphor-Bronze-Long-Life-Coated-Acoustic-Guitar-Strings-11-52-TCS-APB-CL_7fdebecf-01e9-43a1-a228-6ef9b47d160c.jpg?v=1680244212",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-104-timberidge-3-pack-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-3-Pack-Custom-Light-Phosphor-Bronze-Long-Life-Coated-Acoustic-Guitar-Strings-11-52-TCS-APB-CL-3P_640f161f-bbce-485f-b316-94f0b96ebc2a.jpg?v=1680240900",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-105-timberidge-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-Long-Life-Coated-Acoustic-Guitar-Strings-10-47-TCS-APB-L_91ed9352-835f-47d1-b5ee-58421efd9d86.jpg?v=1680244236",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-106-timberidge-3-pack-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-3-Pack-Light-Phosphor-Bronze-Long-Life-Coated-Acoustic-Guitar-Strings-10-47-TCS-APB-L-3P_cbfb17a2-ebb6-461c-9389-e83fb686ae02.jpg?v=1680244236",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-107-timberidge-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Medium-Phosphor-Bronze-Long-Life-Coated-Acoustic-Guitar-Strings-12-53-TCS-APB-M_75c5e43a-ac90-4b63-83c9-e7991dc6e7cc.jpg?v=1680244222",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-108-timberidge-3-pack-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-3-Pack-Medium-Phosphor-Bronze-Long-Life-Coated-Acoustic-Guitar-Strings-12-53-TCS-APB-M-3P_58883422-27d9-4640-9776-505230b96679.jpg?v=1680244205",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-055-crown-mini-metronome-red",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Mini-Metronome-Red-CMM-3-RED_92128ec9-2662-4f2f-b808-ff25023d4c6b.jpg?v=1680242846",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-006-crossfire-strap-style-acoustic-guitar-capo",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Strap-Style-Acoustic-Guitar-Capo-CFC-SA_3405e7fa-60f0-419b-afaf-0e8bd674416f.jpg?v=1680243826",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Classical-Guitar-Capo-Mahogany-WC-CG-MAH_1b1aac85-a004-4050-bdf4-2da4eeaf5040.jpg?v=1680238552",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-132-fretz-woodie-trigger-style-ukulele-capo-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Ukulele-Capo-Black-WC-UKE-BLK_3b73004d-2d02-43e4-805e-534f2ef3b44d.jpg?v=1680237791",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Ukulele-Capo-Mahogany-WC-UKE-MAH_94e8773b-9ae7-4351-a877-13d985de9f35.jpg?v=1680245238",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-134-fretz-woodie-trigger-style-ukulele-capo-maple",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Ukulele-Capo-Maple-WC-UKE-MAP_451b44ae-fa19-4ebe-aa03-9b0c039a1721.jpg?v=1680237792",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-136-crossfire-trigger-style-classical-guitar-capo-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Trigger-Style-Classical-Guitar-Capo-Black-CFC-TC-B_01e9c51c-859e-4376-965d-5f97544e7e59.jpg?v=1680245971",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Acoustic-Guitar-Capo-Maple-WC-AG-MAP_38ac76b8-f57b-496d-8463-4b2fde2ca493.jpg?v=1680235728",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Trigger-Style-Skull-Acoustic-Guitar-Capo-Antique-Bronze-CFSC-AG-PB.png?v=1680233342",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Deluxe-Acoustic-Guitar-Gig-Bag-Black-FGB-A10PE-BLK_a8c9e1dc-2eef-4550-bfd2-3835d77dd712.jpg?v=1680240803",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-201-timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-12-String-Acoustic-Guitar-Strings-10-47-TS-APB-12L_8ebdf6cd-5c89-4f8a-8644-d4d2249a5b82.jpg?v=1680242723",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-202-timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Medium-Phosphor-Bronze-Acoustic-Guitar-Strings-12-53-TS-APB-M_d2ebf246-52ca-45e7-8f83-84d7604fc0e7.jpg?v=1680242729",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-203-timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Custom-Light-Phosphor-Bronze-Acoustic-Guitar-Strings-11-52-TS-APB-CL_1e717bf1-837f-41d0-bfc1-5f14d78f32ce.jpg?v=1680242742",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-204-timberidge-classical-guitar-strings-normal-tension",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Classical-Guitar-Strings-Normal-Tension-TS-MC-M_44d9dc35-48cc-41d1-b85b-0ae55fa134f0.jpg?v=1680242748",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-205-timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-Acoustic-Guitar-Strings-10-47-TS-APB-L_60e1ff03-4a77-4bbb-b87a-a905e52f3265.jpg?v=1680242742",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-206-crossfire-regular-light-bass-guitar-strings-45-100",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Regular-Light-Bass-Guitar-Strings-45-100-CS-BX-R_83ccd6ac-fb13-4a09-9541-c954d5ff6c8e.jpg?v=1680243797",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-207-crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-8020-Bronze-Acoustic-Guitar-Strings-10-47-CS-A82-L_3ea1bc09-8e74-42e7-97a9-038c6cecc1b6.jpg?v=1680243797",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-208-crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Medium-8020-Bronze-Acoustic-Guitar-Strings-12-53-CS-A82-M_71be4ecf-2fbf-456b-9b27-3d0ca77409ed.jpg?v=1680243797",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-209-crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-8020-Bronze-12-String-Acoustic-Guitar-Strings-10-47-CS-A82-12L_6f2e32b6-fe2f-4e3a-9989-8efd340f1318.jpg?v=1680243791",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-210-crossfire-light-electric-guitar-strings-10-46",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-Electric-Guitar-Strings-10-46-CS-EX-SL_da3bdbe3-2410-4d1c-97a5-e0abfdbcd0ba.jpg?v=1680243787",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-211-crown-traditional-metronome-light-teak",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Light-Teak-Wood-Look-Finish-CM-28-LTK_2db80e8b-65f8-4706-8f48-2b8dc249b4d0.jpg?v=1680242888",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-212-crown-traditional-metronome-white",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-White-CM-18-WHT_f1c9509b-adf5-463a-bbcd-adab663518cb.jpg?v=1680242833",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-213-crown-traditional-metronome-red",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Red-CM-18-RED_a0fce37d-7bfd-49ca-a7eb-99b17fac661f.jpg?v=1680242839",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-214-crown-traditional-metronome-transparent-purple",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Transparent-Purple-CMT-19-LPU_997a3842-0124-49ca-afac-cb83dfa50876.jpg?v=1680242846",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-215-crown-traditional-metronome-transparent-pink",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Transparent-Pink-CMT-19-LPK_b56d1756-5225-410c-bf1c-4c7d55b2b924.jpg?v=1680242883",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-216-crossfire-chromatic-tuner-digital-metronome-white",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Chromatic-Tuner-and-Digital-Metronome-White-CMT-100-WHT_fb541089-4151-4d8c-8bbc-487ab75b8852.jpg?v=1680243757",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-217-crossfire-chromatic-tuner-digital-metronome-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Chromatic-Tuner-and-Digital-Metronome-Black-CMT-100-BLK_9e11b736-5d91-4bf2-9118-879cf26256f0.jpg?v=1680243757",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-218-crossfire-thumb-picks-3-pack-copy",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/39312cb0-3adb-9c1c-02e6-0a6f6659c077.jpg?v=1779143273",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/35e7a411-380a-9968-b177-2e1ce7ae84e3.jpg?v=1779150336",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/de00a257-e13a-e057-1472-a9ff450a32ac-1.jpg?v=1779140240",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/IMG_0015.jpg?v=1662954038",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Guitar-Pick-Container-Pack-180-Mixed-Picks-CPB-180_d2cdeeb0-7e47-411b-8060-81d0aa25d656.jpg?v=1680243734",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Stick-On-Guitar-Pick-Holder-2-Pack-CPH-6-TP_5c5141f0-244d-4d43-84f5-2acfd5189e0a.jpg?v=1680243733",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-224-crossfire-mic-stand-pick-holder-5-pack",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Mic-Stand-Pick-Holder-5-Pack-CMSPH-5P-BLK_8658a606-20f8-4186-8f8e-84374bf5a8eb.jpg?v=1680241475",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-225-crossfire-strap-style-classical-guitar-capo",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Strap-Style-Classical-Guitar-Capo-CFC-SC_2fb39465-c3db-48b6-b8e8-fb45b0dd9f3c.jpg?v=1680243826",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Shaped-Dreadnought-Acoustic-Guitar-Polyfoam-Case-Black-GC-A14P-BLK_d8771001-84c4-4bf7-b56d-3e0f4f9f6ac8.jpg?v=1680243238",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-066-fretz-rectangular-electric-bass-guitar-polyfoam-case-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Rectangular-Electric-Bass-Guitar-Polyfoam-Case-Black-GC-B14P-BLK_71c98187-25fa-45fd-a34b-67cc02a6f2dc.jpg?v=1680242912",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-seiko-spm320b",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Metronom_SPM320B_firmy_Seiko.jpg",
+      "author": "http://muzyczny.pl",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Metronom_SPM320B_firmy_Seiko.jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-korg-tm-40",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Korg_TM-40_metronome.jpg",
+      "author": "Ziongarage",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Korg_TM-40_metronome.jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-korg-ma-30",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Digital_metronome_2.jpg",
+      "author": "Obli ( talk ) ( Uploads )",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Digital_metronome_2.jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-seiko-sq50",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Metronom_SQ50_firmy_Seiko.jpg",
+      "author": "http://muzyczny.pl",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Metronom_SQ50_firmy_Seiko.jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-wittner-832",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Taktell_Piccolo_Metronoom.jpg",
+      "author": "Henk Albert de Klerk",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Taktell_Piccolo_Metronoom.jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-wittner-836",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Metronome_Wittner_Taktell.jpg",
+      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Benoît Prieur (1975&#8211;)",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Metronome_Wittner_Taktell.jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-wittner-qm2",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Electronic-metronome.jpg",
+      "author": "Langec",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Electronic-metronome.jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-boss-tu-80",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Tuner%26Metronome.jpg",
+      "author": "Tired time",
+      "license": "Public domain (PD-self)",
+      "licenseURL": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-059-fretz-a-frame-folding-electric-guitar-stand-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-A-Frame-Folding-Electric-Guitar-Stand-Black-FGS-2E-BLK_856d9bce-1889-4524-bbc5-b7dcdd1684d4.jpg?v=1680243617",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-060-fretz-deluxe-classical-guitar-gig-bag-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Deluxe-Classical-Guitar-Gig-Bag-Black-FGB-C10PE-BLK_cb62e99b-8e69-499f-9dff-2e43316e35fc.jpg?v=1680240741",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-061-fretz-deluxe-electric-guitar-gig-bag-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Deluxe-Electric-Guitar-Gig-Bag-Black-FGB-E10PE-BLK_e818feab-e0db-4f46-bb05-67b3fe298ca4.jpg?v=1680240741",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "open-kyser-kg6b",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/A9_-_Light_Tent_%E2%80%94_Kyser_capo.jpg",
+      "author": "Rosy Zimmerli",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:A9_-_Light_Tent_%E2%80%94_Kyser_capo.jpg",
+      "changes": "None"
+    }
+  ],
+  "catalogFile": "data/products/products.json",
+  "generatedFrom": "data/products/open-license-candidates/accepted-manifest.json"
+}
