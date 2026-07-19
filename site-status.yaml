@@ -1,16 +1,16 @@
 schema_version: "1.0.0"
-revision: 13
+revision: 14
 run_id: null
 site_id: SITE-12
-state: FIXING
+state: USER_REVIEW
 interrupted_status: null
-status_reason: acquiring-real-products-from-public-license-and-procurement-sources
+status_reason: real-product-catalog-integrated-verified-and-ready-for-user-review
 contract:
   version: 1
   commit: pending
   sha256: CE9A9A3DAD73C4AE89A78BC91A5709952038E2530481467BDC654C140B6E4263
 started_at: "2026-07-17T00:00:00Z"
-updated_at: "2026-07-19T05:15:00+08:00"
+updated_at: "2026-07-19T17:29:01+08:00"
 updated_by: site-controller
 budgets:
   wall_clock_limit_minutes: 240
@@ -48,8 +48,8 @@ tasks:
     description: Visual, responsive, accessibility, and shopping-flow verification
   - id: T-PROD-IMAGES-001
     agent: product
-    status: RUNNING
-    description: Replace placeholder catalog records with verifiable real, currently procurable SKUs and matching commercially reusable photographs
+    status: DONE
+    description: Replaced the catalog with 101 verifiable real products, unique matching photographs, realistic prices and stock, and complete image attribution
 blockers: []
 evidence_refs:
   - reports/qa-self-review.md
@@ -67,3 +67,8 @@ evidence_refs:
   - data/raw/product-catalog/official-audit/rejected-manifest.json
   - scripts/import-official-product-audit-validate.ts
   - scripts/import-official-product-audit-validate-negative.ts
+  - data/products/products.json
+  - data/products/image-attributions.json
+  - data/products/open-license-candidates/accepted-manifest.json
+  - data/products/open-license-candidates/import-ready.json
+  - src/app/image-credits/page.tsx
