@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:28:24.000Z",
+  "generatedAt": "2026-07-19T08:49:12.000Z",
   "status": "BLOCKED",
   "catalogReady": false,
   "scope": "Independent trustworthy subset; blocked only on the full 101-product/five-category quota.",
@@ -4453,6 +4453,406 @@
         "procurementSnapshotId": "raw-procurement-jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
         "visualSnapshotId": "visual-jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
         "visualImageSha256": "487116d9091399f7712f0ae4e7670e4b452808d76415706e92da9c7f85cd98f1"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-066-fretz-rectangular-electric-bass-guitar-polyfoam-case-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz Rectangular Electric Bass Guitar Polyfoam Case (Black)",
+      "modelOrSku": "GC-B14P-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-rectangular-electric-bass-guitar-polyfoam-case-black",
+        "httpStatus": 200,
+        "sourceSku": "GC-B14P-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 16900,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:49:00.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Rectangular-Electric-Bass-Guitar-Polyfoam-Case-Black-GC-B14P-BLK_71c98187-25fa-45fd-a34b-67cc02a6f2dc.jpg?v=1680242912",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 120257,
+        "sha256": "f4a408a6d61e30c670aafdb0917cfb5ae797d927622943393e6e2e1ca172848e"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-066-fretz-rectangular-electric-bass-guitar-polyfoam-case-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-066-fretz-rectangular-electric-bass-guitar-polyfoam-case-black",
+        "rightsSnapshotId": "raw-rights-jade-066-fretz-rectangular-electric-bass-guitar-polyfoam-case-black",
+        "procurementSnapshotId": "raw-procurement-jade-066-fretz-rectangular-electric-bass-guitar-polyfoam-case-black",
+        "visualSnapshotId": "visual-jade-066-fretz-rectangular-electric-bass-guitar-polyfoam-case-black",
+        "visualImageSha256": "f4a408a6d61e30c670aafdb0917cfb5ae797d927622943393e6e2e1ca172848e"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz Rectangular Electric Guitar Polyfoam Case (Black)",
+      "modelOrSku": "GC-E14P-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-rectangular-electric-guitar-polyfoam-case-black",
+        "httpStatus": 200,
+        "sourceSku": "GC-E14P-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 14995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:49:02.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Rectangular-Electric-Guitar-Polyfoam-Case-Black-GC-E14P-BLK_299de7d8-cbc4-482e-a423-b2d88d1e616d.jpg?v=1680243085",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 121437,
+        "sha256": "f0908c6cbdaf1d9f1fa9602c75ab365e0f2634c088d1086fc75b238082bd9c5c"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
+        "rightsSnapshotId": "raw-rights-jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
+        "procurementSnapshotId": "raw-procurement-jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
+        "visualSnapshotId": "visual-jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
+        "visualImageSha256": "f0908c6cbdaf1d9f1fa9602c75ab365e0f2634c088d1086fc75b238082bd9c5c"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-068-fretz-heavy-duty-self-locking-tripod-guitar-stand-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz Heavy Duty Self-Locking Tripod Guitar Stand (Black)",
+      "modelOrSku": "FGS-33-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-heavy-duty-self-locking-yoke-tripod-guitar-stand",
+        "httpStatus": 200,
+        "sourceSku": "FGS-33-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 5995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:49:04.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Heavy-Duty-Self-Locking-Tripod-Guitar-Stand-Black-FGS-33-BLK_9d84d9b1-c320-4c42-9d79-b276b8fc33a2.jpg?v=1680244721",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 40088,
+        "sha256": "1a221620adb137ef22030e4ae1aa85511b0bc448b3b277cc046e6d2326aa73a1"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-068-fretz-heavy-duty-self-locking-tripod-guitar-stand-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-068-fretz-heavy-duty-self-locking-tripod-guitar-stand-black",
+        "rightsSnapshotId": "raw-rights-jade-068-fretz-heavy-duty-self-locking-tripod-guitar-stand-black",
+        "procurementSnapshotId": "raw-procurement-jade-068-fretz-heavy-duty-self-locking-tripod-guitar-stand-black",
+        "visualSnapshotId": "visual-jade-068-fretz-heavy-duty-self-locking-tripod-guitar-stand-black",
+        "visualImageSha256": "1a221620adb137ef22030e4ae1aa85511b0bc448b3b277cc046e6d2326aa73a1"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-073-fretz-short-self-securing-wall-mounted-guitar-hanger-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz Short Self-Securing Wall-Mounted Guitar Hanger (Black)",
+      "modelOrSku": "FGH-01SWY-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-short-wall-mounted-guitar-hanger-black",
+        "httpStatus": 200,
+        "sourceSku": "FGH-01SWY-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 2295,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:49:06.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Short-Self-Securing-Wall-Mounted-Guitar-Hanger-Black-FGH-01SWY-BLK_45586621-a7d4-4c68-a9b6-d0021c71e541.jpg?v=1680241088",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 3116,
+        "height": 3116,
+        "longestEdge": 3116,
+        "format": "jpeg",
+        "bytes": 390564,
+        "sha256": "88575f7ec6742781d61347f6c783085d16432b92eb74c4bb000679bd5d36e602"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-073-fretz-short-self-securing-wall-mounted-guitar-hanger-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-073-fretz-short-self-securing-wall-mounted-guitar-hanger-black",
+        "rightsSnapshotId": "raw-rights-jade-073-fretz-short-self-securing-wall-mounted-guitar-hanger-black",
+        "procurementSnapshotId": "raw-procurement-jade-073-fretz-short-self-securing-wall-mounted-guitar-hanger-black",
+        "visualSnapshotId": "visual-jade-073-fretz-short-self-securing-wall-mounted-guitar-hanger-black",
+        "visualImageSha256": "88575f7ec6742781d61347f6c783085d16432b92eb74c4bb000679bd5d36e602"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-077-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-natural",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz 'Woodie 1' Wooden Folding Acoustic Guitar Stand (Natural)",
+      "modelOrSku": "GS-FWA1-NAT",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-woodie-1-wooden-folding-acoustic-guitar-stand-natural",
+        "httpStatus": 200,
+        "sourceSku": "GS-FWA1-NAT",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 4995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:49:07.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-1-Wooden-Folding-Acoustic-Guitar-Stand-Natural-GS-FWA1-NAT_a4ac5d39-e0e0-40a6-a741-e157d0421b58.jpg?v=1680244080",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 142036,
+        "sha256": "5fbdfb34076949c3ee5888d9c5fb6d46ecf50db6d55e573d6dc597861f4913ed"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-077-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-natural.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-077-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-natural",
+        "rightsSnapshotId": "raw-rights-jade-077-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-natural",
+        "procurementSnapshotId": "raw-procurement-jade-077-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-natural",
+        "visualSnapshotId": "visual-jade-077-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-natural",
+        "visualImageSha256": "5fbdfb34076949c3ee5888d9c5fb6d46ecf50db6d55e573d6dc597861f4913ed"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-078-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-wine-red-stain",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz 'Woodie 1' Wooden Folding Acoustic Guitar Stand (Wine Red Stain)",
+      "modelOrSku": "GS-FWA1-STN",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-woodie-1-wooden-folding-acoustic-guitar-stand-wine-red-stain",
+        "httpStatus": 200,
+        "sourceSku": "GS-FWA1-STN",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 4995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:49:09.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-1-Wooden-Folding-Acoustic-Guitar-Stand-Wine-Red-Stain-GS-FWA1-STN_96ebbe0f-cf7b-4aad-919a-0e38e9205860.jpg?v=1680241248",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 169745,
+        "sha256": "9a5d90ea15216e64ce5ca4c1a15378f51f3d271040c37b47f720fab53f5e44b3"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-078-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-wine-red-stain.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-078-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-wine-red-stain",
+        "rightsSnapshotId": "raw-rights-jade-078-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-wine-red-stain",
+        "procurementSnapshotId": "raw-procurement-jade-078-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-wine-red-stain",
+        "visualSnapshotId": "visual-jade-078-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-wine-red-stain",
+        "visualImageSha256": "9a5d90ea15216e64ce5ca4c1a15378f51f3d271040c37b47f720fab53f5e44b3"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-079-fretz-woodie-2-wooden-folding-electric-guitar-stand-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz 'Woodie 2' Wooden Folding Electric Guitar Stand (Black)",
+      "modelOrSku": "GS-FWE2-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-woodie-2-wooden-folding-electric-guitar-stand-black",
+        "httpStatus": 200,
+        "sourceSku": "GS-FWE2-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 4995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:49:11.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-2-Wooden-Folding-Electric-Guitar-Stand-Black-GS-FWE2-BLK_c62afb0c-658b-4eab-a781-e70a4b12d9a0.jpg?v=1680243617",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 168600,
+        "sha256": "1042210466f7658d510562b2c7acc8a03fe91708963604cbd67c0f941e253bb5"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-079-fretz-woodie-2-wooden-folding-electric-guitar-stand-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-079-fretz-woodie-2-wooden-folding-electric-guitar-stand-black",
+        "rightsSnapshotId": "raw-rights-jade-079-fretz-woodie-2-wooden-folding-electric-guitar-stand-black",
+        "procurementSnapshotId": "raw-procurement-jade-079-fretz-woodie-2-wooden-folding-electric-guitar-stand-black",
+        "visualSnapshotId": "visual-jade-079-fretz-woodie-2-wooden-folding-electric-guitar-stand-black",
+        "visualImageSha256": "1042210466f7658d510562b2c7acc8a03fe91708963604cbd67c0f941e253bb5"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-080-fretz-woodie-2-wooden-folding-electric-guitar-stand-blue",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz 'Woodie 2' Wooden Folding Electric Guitar Stand (Blue)",
+      "modelOrSku": "GS-FWE2-BLU",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-woodie-2-wooden-folding-electric-guitar-stand-blue",
+        "httpStatus": 200,
+        "sourceSku": "GS-FWE2-BLU",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 4995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:49:12.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-2-Wooden-Folding-Electric-Guitar-Stand-Blue-GS-FWE2-BLU_6a64514b-a455-4ff7-b06d-5f2e657cab65.jpg?v=1680243612",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 166036,
+        "sha256": "cb20bb18cdd166336494b319bd56520a4ae9c5537b83b3064c74d8551ed42f95"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-080-fretz-woodie-2-wooden-folding-electric-guitar-stand-blue.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-080-fretz-woodie-2-wooden-folding-electric-guitar-stand-blue",
+        "rightsSnapshotId": "raw-rights-jade-080-fretz-woodie-2-wooden-folding-electric-guitar-stand-blue",
+        "procurementSnapshotId": "raw-procurement-jade-080-fretz-woodie-2-wooden-folding-electric-guitar-stand-blue",
+        "visualSnapshotId": "visual-jade-080-fretz-woodie-2-wooden-folding-electric-guitar-stand-blue",
+        "visualImageSha256": "cb20bb18cdd166336494b319bd56520a4ae9c5537b83b3064c74d8551ed42f95"
       },
       "decision": "accepted",
       "rejectionReasons": []

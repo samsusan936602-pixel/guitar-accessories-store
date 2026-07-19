@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:28:24.000Z",
+  "generatedAt": "2026-07-19T08:49:12.000Z",
   "decisions": [
     {
       "auditId": "open-korg-ma-2",
@@ -978,6 +978,94 @@
       "visualDecision": "accepted",
       "cameraOrigin": "verified-photograph",
       "observation": "Multiple photographic views show fabric weave, zipper seams, handle hardware, padded interior, and natural depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-066-fretz-rectangular-electric-bass-guitar-polyfoam-case-black",
+      "sku": "GC-B14P-BLK",
+      "category": "cases-storage",
+      "imageSha256": "f4a408a6d61e30c670aafdb0917cfb5ae797d927622943393e6e2e1ca172848e",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Multiple photographic views show fabric weave, zipper seams, handle hardware, padded interior, and natural depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black",
+      "sku": "GC-E14P-BLK",
+      "category": "cases-storage",
+      "imageSha256": "f0908c6cbdaf1d9f1fa9602c75ab365e0f2634c088d1086fc75b238082bd9c5c",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Multiple photographic views show fabric weave, zipper seams, handle hardware, padded interior, and natural depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-068-fretz-heavy-duty-self-locking-tripod-guitar-stand-black",
+      "sku": "FGS-33-BLK",
+      "category": "cases-storage",
+      "imageSha256": "1a221620adb137ef22030e4ae1aa85511b0bc448b3b277cc046e6d2326aa73a1",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete stand shows photographic tube texture, locking-yoke hardware, rubber pads, and natural edge highlights.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-073-fretz-short-self-securing-wall-mounted-guitar-hanger-black",
+      "sku": "FGH-01SWY-BLK",
+      "category": "cases-storage",
+      "imageSha256": "88575f7ec6742781d61347f6c783085d16432b92eb74c4bb000679bd5d36e602",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete hanger shows photographic molded texture, fastener detail, padded arms, and natural shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-077-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-natural",
+      "sku": "GS-FWA1-NAT",
+      "category": "cases-storage",
+      "imageSha256": "5fbdfb34076949c3ee5888d9c5fb6d46ecf50db6d55e573d6dc597861f4913ed",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete folding stand shows photographic wood grain, hinge hardware, padded supports, and natural edge shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-078-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-wine-red-stain",
+      "sku": "GS-FWA1-STN",
+      "category": "cases-storage",
+      "imageSha256": "9a5d90ea15216e64ce5ca4c1a15378f51f3d271040c37b47f720fab53f5e44b3",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete folding stand shows photographic stained wood grain, hinge hardware, padded supports, and natural edge shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-079-fretz-woodie-2-wooden-folding-electric-guitar-stand-black",
+      "sku": "GS-FWE2-BLK",
+      "category": "cases-storage",
+      "imageSha256": "1042210466f7658d510562b2c7acc8a03fe91708963604cbd67c0f941e253bb5",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete folding stand shows photographic finish texture, hinge hardware, padded supports, and natural edge shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-080-fretz-woodie-2-wooden-folding-electric-guitar-stand-blue",
+      "sku": "GS-FWE2-BLU",
+      "category": "cases-storage",
+      "imageSha256": "cb20bb18cdd166336494b319bd56520a4ae9c5537b83b3064c74d8551ed42f95",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete folding stand shows photographic blue finish variation, hinge hardware, padded supports, and natural edge shadows.",
       "reviewedAt": "2026-07-18T19:34:53.489Z",
       "reviewer": "Product agent"
     },
