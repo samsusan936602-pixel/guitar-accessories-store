@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T07:57:30.000Z",
+  "generatedAt": "2026-07-19T08:00:33.000Z",
   "status": "BLOCKED",
   "catalogReady": false,
   "scope": "Independent trustworthy subset; blocked only on the full 101-product/five-category quota.",
@@ -1109,7 +1109,7 @@
       "auditId": "jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany",
       "category": "capos",
       "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
-      "brand": "Crossfire",
+      "brand": "Fretz",
       "productName": "Fretz 'Woodie' Trigger-Style Acoustic Guitar Capo (Mahogany)",
       "modelOrSku": "WC-AG-MAH",
       "procurementEvidence": {
@@ -1159,7 +1159,7 @@
       "auditId": "jade-093-martinez-deluxe-acoustic-guitar-capo-maple",
       "category": "capos",
       "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
-      "brand": "Crossfire",
+      "brand": "Martinez",
       "productName": "Martinez Deluxe Acoustic Guitar Capo (Maple)",
       "modelOrSku": "MGC-AG-MAP",
       "procurementEvidence": {
@@ -1259,7 +1259,7 @@
       "auditId": "jade-119-tiki-adjustable-roller-ukulele-capo-white",
       "category": "capos",
       "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
-      "brand": "Crossfire",
+      "brand": "Tiki",
       "productName": "Tiki Adjustable Roller Ukulele Capo (White)",
       "modelOrSku": "UC-7P-WHT",
       "procurementEvidence": {
@@ -1309,7 +1309,7 @@
       "auditId": "jade-120-tiki-adjustable-roller-ukulele-capo-silver",
       "category": "capos",
       "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
-      "brand": "Crossfire",
+      "brand": "Tiki",
       "productName": "Tiki Adjustable Roller Ukulele Capo (Silver)",
       "modelOrSku": "UC-7P-SLV",
       "procurementEvidence": {
@@ -1359,7 +1359,7 @@
       "auditId": "jade-121-tiki-adjustable-roller-ukulele-capo-black",
       "category": "capos",
       "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
-      "brand": "Crossfire",
+      "brand": "Tiki",
       "productName": "Tiki Adjustable Roller Ukulele Capo (Black)",
       "modelOrSku": "UC-7P-BLK",
       "procurementEvidence": {
@@ -1409,7 +1409,7 @@
       "auditId": "jade-122-tiki-quick-grip-ukulele-capo-black",
       "category": "capos",
       "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
-      "brand": "Crossfire",
+      "brand": "Tiki",
       "productName": "Tiki Quick-Grip Ukulele Capo (Black)",
       "modelOrSku": "UC-6P-BLK",
       "procurementEvidence": {
@@ -1459,7 +1459,7 @@
       "auditId": "jade-123-tiki-quick-grip-ukulele-capo-white",
       "category": "capos",
       "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
-      "brand": "Crossfire",
+      "brand": "Tiki",
       "productName": "Tiki Quick-Grip Ukulele Capo (White)",
       "modelOrSku": "UC-6P-WHT",
       "procurementEvidence": {
@@ -2101,6 +2101,506 @@
         "procurementSnapshotId": "raw-procurement-jade-045-crossfire-standard-shaped-st-style-electric-guitar-hard-case-black",
         "visualSnapshotId": "visual-jade-045-crossfire-standard-shaped-st-style-electric-guitar-hard-case-black",
         "visualImageSha256": "598f9a87c2c68afd0fa54727a301d6e2142ade34ea27aea358e3621d2e52f6e4"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-053-crown-mini-metronome-white",
+      "category": "metronomes",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crown",
+      "productName": "Crown Mini Metronome (White)",
+      "modelOrSku": "CMM-3-WHT",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crown-mini-metronome-white",
+        "httpStatus": 200,
+        "sourceSku": "CMM-3-WHT",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 4495,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:00:14.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Mini-Metronome-White-CMM-3-WHT_af6a0778-6f04-4b67-8986-80db3f185105.jpg?v=1680243855",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 141055,
+        "sha256": "176a63fe12f9743a5b777e7fdaa4e577c708bc19384a24cff61608cdfb567caf"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-053-crown-mini-metronome-white.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-053-crown-mini-metronome-white",
+        "rightsSnapshotId": "raw-rights-jade-053-crown-mini-metronome-white",
+        "procurementSnapshotId": "raw-procurement-jade-053-crown-mini-metronome-white",
+        "visualSnapshotId": "visual-jade-053-crown-mini-metronome-white",
+        "visualImageSha256": "176a63fe12f9743a5b777e7fdaa4e577c708bc19384a24cff61608cdfb567caf"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-054-crown-mini-metronome-black",
+      "category": "metronomes",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crown",
+      "productName": "Crown Mini Metronome (Black)",
+      "modelOrSku": "CMM-3-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crown-mini-metronome-black",
+        "httpStatus": 200,
+        "sourceSku": "CMM-3-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 4495,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:00:17.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Mini-Metronome-Black-CMM-3-BLK_54167b09-c158-425a-806c-ae777db9df29.jpg?v=1680242846",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 135454,
+        "sha256": "1829354803f17aa3e74728aad8324b886f3e3d6d9c6c7be80b18e3fbf60e1314"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-054-crown-mini-metronome-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-054-crown-mini-metronome-black",
+        "rightsSnapshotId": "raw-rights-jade-054-crown-mini-metronome-black",
+        "procurementSnapshotId": "raw-procurement-jade-054-crown-mini-metronome-black",
+        "visualSnapshotId": "visual-jade-054-crown-mini-metronome-black",
+        "visualImageSha256": "1829354803f17aa3e74728aad8324b886f3e3d6d9c6c7be80b18e3fbf60e1314"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-101-timberidge-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings-10-47",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge Light Phosphor Bronze Long Life Coated 12-String Acoustic Guitar Strings (10-47)",
+      "modelOrSku": "TCS-APB-12L",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings-10-47",
+        "httpStatus": 200,
+        "sourceSku": "TCS-APB-12L",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 3995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:00:19.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-Long-Life-Coated-12-String-Acoustic-Guitar-Strings-10-47-TCS-APB-12L_6aa6e209-9e11-4cf0-8fea-721c661e8a17.jpg?v=1680240906",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 296916,
+        "sha256": "5d3ac4d6ad372c5be728256915b8b821b4a703952b235c97d4978ef55e3cfa38"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-101-timberidge-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings-10-47.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-101-timberidge-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings-10-47",
+        "rightsSnapshotId": "raw-rights-jade-101-timberidge-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings-10-47",
+        "procurementSnapshotId": "raw-procurement-jade-101-timberidge-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings-10-47",
+        "visualSnapshotId": "visual-jade-101-timberidge-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings-10-47",
+        "visualImageSha256": "5d3ac4d6ad372c5be728256915b8b821b4a703952b235c97d4978ef55e3cfa38"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-102-timberidge-2-pack-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge 2 Pack Light Phosphor Bronze Long Life Coated 12-String Acoustic Guitar Strings (10-47)",
+      "modelOrSku": "TCS-APB-12L-2P",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-2-pack-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings-10-47",
+        "httpStatus": 200,
+        "sourceSku": "TCS-APB-12L-2P",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 6999,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:00:21.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-2-Pack-Light-Phosphor-Bronze-Long-Life-Coated-12-String-Acoustic-Guitar-Strings-10-47-TCS-APB-12L-2P_bab1bc4b-9d59-4713-be02-03ecab22eb09.jpg?v=1680244167",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 191851,
+        "sha256": "74f620d85c1f61970dcf8f3b96b6394f84fd04389c17d987fcc261b26ea28491"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-102-timberidge-2-pack-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-102-timberidge-2-pack-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings",
+        "rightsSnapshotId": "raw-rights-jade-102-timberidge-2-pack-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings",
+        "procurementSnapshotId": "raw-procurement-jade-102-timberidge-2-pack-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings",
+        "visualSnapshotId": "visual-jade-102-timberidge-2-pack-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings",
+        "visualImageSha256": "74f620d85c1f61970dcf8f3b96b6394f84fd04389c17d987fcc261b26ea28491"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-103-timberidge-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11-52",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge Custom Light Phosphor Bronze Long Life Coated Acoustic Guitar Strings (11-52)",
+      "modelOrSku": "TCS-APB-CL",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11-52",
+        "httpStatus": 200,
+        "sourceSku": "TCS-APB-CL",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 2795,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:00:23.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Custom-Light-Phosphor-Bronze-Long-Life-Coated-Acoustic-Guitar-Strings-11-52-TCS-APB-CL_7fdebecf-01e9-43a1-a228-6ef9b47d160c.jpg?v=1680244212",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 297531,
+        "sha256": "25bb395b8e412b2708c652705795a1e9e6ca4bdd3fb192250147779e1c6bf532"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-103-timberidge-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11-52.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-103-timberidge-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11-52",
+        "rightsSnapshotId": "raw-rights-jade-103-timberidge-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11-52",
+        "procurementSnapshotId": "raw-procurement-jade-103-timberidge-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11-52",
+        "visualSnapshotId": "visual-jade-103-timberidge-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11-52",
+        "visualImageSha256": "25bb395b8e412b2708c652705795a1e9e6ca4bdd3fb192250147779e1c6bf532"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-104-timberidge-3-pack-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge 3 Pack Custom Light Phosphor Bronze Long Life Coated Acoustic Guitar Strings (11-52)",
+      "modelOrSku": "TCS-APB-CL-3P",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-3-pack-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11-52",
+        "httpStatus": 200,
+        "sourceSku": "TCS-APB-CL-3P",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 6999,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:00:25.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-3-Pack-Custom-Light-Phosphor-Bronze-Long-Life-Coated-Acoustic-Guitar-Strings-11-52-TCS-APB-CL-3P_640f161f-bbce-485f-b316-94f0b96ebc2a.jpg?v=1680240900",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 169769,
+        "sha256": "501b3c8b4bfb44643c5d816451920821bb1f2aecadf68637bf6ed01458432728"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-104-timberidge-3-pack-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-104-timberidge-3-pack-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11",
+        "rightsSnapshotId": "raw-rights-jade-104-timberidge-3-pack-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11",
+        "procurementSnapshotId": "raw-procurement-jade-104-timberidge-3-pack-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11",
+        "visualSnapshotId": "visual-jade-104-timberidge-3-pack-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11",
+        "visualImageSha256": "501b3c8b4bfb44643c5d816451920821bb1f2aecadf68637bf6ed01458432728"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-105-timberidge-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge Light Phosphor Bronze Long Life Coated Acoustic Guitar Strings (10-47)",
+      "modelOrSku": "TCS-APB-L",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+        "httpStatus": 200,
+        "sourceSku": "TCS-APB-L",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 2795,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:00:28.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-Long-Life-Coated-Acoustic-Guitar-Strings-10-47-TCS-APB-L_91ed9352-835f-47d1-b5ee-58421efd9d86.jpg?v=1680244236",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 270991,
+        "sha256": "593bcbb2f7563a692d5f630f22ebebf6ad29f4b7c644b881b5047402fb752925"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-105-timberidge-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-105-timberidge-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+        "rightsSnapshotId": "raw-rights-jade-105-timberidge-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+        "procurementSnapshotId": "raw-procurement-jade-105-timberidge-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+        "visualSnapshotId": "visual-jade-105-timberidge-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+        "visualImageSha256": "593bcbb2f7563a692d5f630f22ebebf6ad29f4b7c644b881b5047402fb752925"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-106-timberidge-3-pack-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge 3 Pack Light Phosphor Bronze Long Life Coated Acoustic Guitar Strings (10-47)",
+      "modelOrSku": "TCS-APB-L-3P",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-3-pack-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+        "httpStatus": 200,
+        "sourceSku": "TCS-APB-L-3P",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 6999,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:00:29.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-3-Pack-Light-Phosphor-Bronze-Long-Life-Coated-Acoustic-Guitar-Strings-10-47-TCS-APB-L-3P_cbfb17a2-ebb6-461c-9389-e83fb686ae02.jpg?v=1680244236",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 175964,
+        "sha256": "768a95a09eb182168b76a33b56ddd1b6af568c8f64aefc43185190c3525c6c26"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-106-timberidge-3-pack-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-106-timberidge-3-pack-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+        "rightsSnapshotId": "raw-rights-jade-106-timberidge-3-pack-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+        "procurementSnapshotId": "raw-procurement-jade-106-timberidge-3-pack-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+        "visualSnapshotId": "visual-jade-106-timberidge-3-pack-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+        "visualImageSha256": "768a95a09eb182168b76a33b56ddd1b6af568c8f64aefc43185190c3525c6c26"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-107-timberidge-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge Medium Phosphor Bronze Long Life Coated Acoustic Guitar Strings (12-53)",
+      "modelOrSku": "TCS-APB-M",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+        "httpStatus": 200,
+        "sourceSku": "TCS-APB-M",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 2795,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:00:32.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Medium-Phosphor-Bronze-Long-Life-Coated-Acoustic-Guitar-Strings-12-53-TCS-APB-M_75c5e43a-ac90-4b63-83c9-e7991dc6e7cc.jpg?v=1680244222",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 283425,
+        "sha256": "60872599532eb3056fda73214c83803b3a1ce3bcce86ff96d208931824be3946"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-107-timberidge-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-107-timberidge-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+        "rightsSnapshotId": "raw-rights-jade-107-timberidge-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+        "procurementSnapshotId": "raw-procurement-jade-107-timberidge-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+        "visualSnapshotId": "visual-jade-107-timberidge-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+        "visualImageSha256": "60872599532eb3056fda73214c83803b3a1ce3bcce86ff96d208931824be3946"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-108-timberidge-3-pack-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge 3 Pack Medium Phosphor Bronze Long Life Coated Acoustic Guitar Strings (12-53)",
+      "modelOrSku": "TCS-APB-M-3P",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-3-pack-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+        "httpStatus": 200,
+        "sourceSku": "TCS-APB-M-3P",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 6999,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:00:33.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-3-Pack-Medium-Phosphor-Bronze-Long-Life-Coated-Acoustic-Guitar-Strings-12-53-TCS-APB-M-3P_58883422-27d9-4640-9776-505230b96679.jpg?v=1680244205",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 165425,
+        "sha256": "b1c4a01457b4d071590fc2c7b3e4aa6e1e75300ca524696ac3df2bbba4c65f11"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-108-timberidge-3-pack-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-108-timberidge-3-pack-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+        "rightsSnapshotId": "raw-rights-jade-108-timberidge-3-pack-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+        "procurementSnapshotId": "raw-procurement-jade-108-timberidge-3-pack-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+        "visualSnapshotId": "visual-jade-108-timberidge-3-pack-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+        "visualImageSha256": "b1c4a01457b4d071590fc2c7b3e4aa6e1e75300ca524696ac3df2bbba4c65f11"
       },
       "decision": "accepted",
       "rejectionReasons": []

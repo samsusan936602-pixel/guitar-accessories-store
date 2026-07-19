@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T07:57:30.000Z",
+  "generatedAt": "2026-07-19T08:00:33.000Z",
   "decisions": [
     {
       "auditId": "open-korg-ma-2",
@@ -461,6 +461,116 @@
       "visualDecision": "accepted",
       "cameraOrigin": "verified-photograph",
       "observation": "Photographic case views show textured covering, latch reflections, handle detail, and natural depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-053-crown-mini-metronome-white",
+      "sku": "CMM-3-WHT",
+      "category": "metronomes",
+      "imageSha256": "176a63fe12f9743a5b777e7fdaa4e577c708bc19384a24cff61608cdfb567caf",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete metronome shows photographic screw and chrome reflections, small surface marks, and natural edge shading.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-054-crown-mini-metronome-black",
+      "sku": "CMM-3-BLK",
+      "category": "metronomes",
+      "imageSha256": "1829354803f17aa3e74728aad8324b886f3e3d6d9c6c7be80b18e3fbf60e1314",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete metronome shows photographic screw and chrome reflections, small surface marks, and natural edge shading.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-101-timberidge-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings-10-47",
+      "sku": "TCS-APB-12L",
+      "category": "guitar-strings",
+      "imageSha256": "5d3ac4d6ad372c5be728256915b8b821b4a703952b235c97d4978ef55e3cfa38",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The sealed package shows photographic foil wrinkles, specular reflections, crimped edges, and minor surface variation.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-102-timberidge-2-pack-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings",
+      "sku": "TCS-APB-12L-2P",
+      "category": "guitar-strings",
+      "imageSha256": "74f620d85c1f61970dcf8f3b96b6394f84fd04389c17d987fcc261b26ea28491",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The package pair shows photographic foil wrinkles, specular reflections, crimped edges, and natural overlap.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-103-timberidge-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11-52",
+      "sku": "TCS-APB-CL",
+      "category": "guitar-strings",
+      "imageSha256": "25bb395b8e412b2708c652705795a1e9e6ca4bdd3fb192250147779e1c6bf532",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The sealed package shows photographic foil wrinkles, specular reflections, crimped edges, and minor surface variation.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-104-timberidge-3-pack-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11",
+      "sku": "TCS-APB-CL-3P",
+      "category": "guitar-strings",
+      "imageSha256": "501b3c8b4bfb44643c5d816451920821bb1f2aecadf68637bf6ed01458432728",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The package group shows photographic foil wrinkles, specular reflections, crimped edges, and natural overlap.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-105-timberidge-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+      "sku": "TCS-APB-L",
+      "category": "guitar-strings",
+      "imageSha256": "593bcbb2f7563a692d5f630f22ebebf6ad29f4b7c644b881b5047402fb752925",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The sealed package shows photographic foil wrinkles, specular reflections, crimped edges, and minor surface variation.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-106-timberidge-3-pack-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
+      "sku": "TCS-APB-L-3P",
+      "category": "guitar-strings",
+      "imageSha256": "768a95a09eb182168b76a33b56ddd1b6af568c8f64aefc43185190c3525c6c26",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The package group shows photographic foil wrinkles, specular reflections, crimped edges, and natural overlap.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-107-timberidge-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+      "sku": "TCS-APB-M",
+      "category": "guitar-strings",
+      "imageSha256": "60872599532eb3056fda73214c83803b3a1ce3bcce86ff96d208931824be3946",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The sealed package shows photographic foil wrinkles, specular reflections, crimped edges, and minor surface variation.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-108-timberidge-3-pack-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
+      "sku": "TCS-APB-M-3P",
+      "category": "guitar-strings",
+      "imageSha256": "b1c4a01457b4d071590fc2c7b3e4aa6e1e75300ca524696ac3df2bbba4c65f11",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The package group shows photographic foil wrinkles, specular reflections, crimped edges, and natural overlap.",
       "reviewedAt": "2026-07-18T19:34:53.489Z",
       "reviewer": "Product agent"
     },
