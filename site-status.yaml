@@ -1,16 +1,16 @@
 schema_version: "1.0.0"
-revision: 12
+revision: 13
 run_id: null
 site_id: SITE-12
 state: FIXING
 interrupted_status: null
-status_reason: real-product-catalog-blocked-by-verifiable-media-and-procurement-evidence
+status_reason: acquiring-real-products-from-public-license-and-procurement-sources
 contract:
   version: 1
   commit: pending
   sha256: CE9A9A3DAD73C4AE89A78BC91A5709952038E2530481467BDC654C140B6E4263
 started_at: "2026-07-17T00:00:00Z"
-updated_at: "2026-07-19T04:45:00+08:00"
+updated_at: "2026-07-19T05:15:00+08:00"
 updated_by: site-controller
 budgets:
   wall_clock_limit_minutes: 240
@@ -48,13 +48,9 @@ tasks:
     description: Visual, responsive, accessibility, and shopping-flow verification
   - id: T-PROD-IMAGES-001
     agent: product
-    status: BLOCKED
+    status: RUNNING
     description: Replace placeholder catalog records with verifiable real, currently procurable SKUs and matching commercially reusable photographs
-blockers:
-  - id: BLOCK-PROD-IMAGES-001
-    task_id: T-PROD-IMAGES-001
-    reason: The strict evidence gate accepts 0 of 126 audited candidates; no candidate currently proves real photography, exact SKU identity, commercial reuse rights, current procurement, and ecommerce-main-image suitability together.
-    unblock_condition: Obtain an authorized supplier, distributor, or affiliate product feed whose exact-SKU records include current procurement data and commercially reusable matching real photographs.
+blockers: []
 evidence_refs:
   - reports/qa-self-review.md
   - docs/test-results/common-chord/desktop-home.png
