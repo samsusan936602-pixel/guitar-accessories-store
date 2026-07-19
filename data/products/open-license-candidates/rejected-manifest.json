@@ -1,7 +1,59 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:00:33.000Z",
+  "generatedAt": "2026-07-19T08:07:23.000Z",
   "candidates": [
+    {
+      "auditId": "jade-csclbe-crossfire-premium-classical-guitar-strings",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Premium Classical Guitar Strings (Medium Tension - Ball End)",
+      "modelOrSku": "CS-CLBE-M",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-premium-classical-guitar-strings-medium-tension-ball-end",
+        "httpStatus": 200,
+        "sourceSku": "CS-CLBE-M",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:04:42.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/Crossfire-Premium-Classical-Guitar-Strings-Medium-Tension-Ball-End-CS-CLBE-M.jpg?v=1715706234",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1000,
+        "height": 1000,
+        "longestEdge": 1000,
+        "format": "jpeg",
+        "bytes": 196174,
+        "sha256": "4a176e51eb44873a511637a99e9e8cc6fc070f480827e4932f47e86e8bb7d0b2"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/open-license-catalog-batch/images-batch3/crossfire-cs-clbe-m.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-csclbe-crossfire-premium-classical-guitar-strings",
+        "rightsSnapshotId": "raw-rights-jade-csclbe-crossfire-premium-classical-guitar-strings",
+        "procurementSnapshotId": "raw-procurement-jade-csclbe-crossfire-premium-classical-guitar-strings",
+        "visualSnapshotId": "visual-jade-csclbe-crossfire-premium-classical-guitar-strings",
+        "visualImageSha256": "4a176e51eb44873a511637a99e9e8cc6fc070f480827e4932f47e86e8bb7d0b2"
+      },
+      "decision": "rejected",
+      "rejectionReasons": [
+        "image-resolution-below-hard-gate"
+      ]
+    },
     {
       "auditId": "open-elliott-mckinney",
       "category": "capos",

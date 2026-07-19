@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:00:33.000Z",
+  "generatedAt": "2026-07-19T08:07:23.000Z",
   "sources": [
     {
       "id": "source-open-korg-ma-2",
@@ -316,8 +316,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-042-crossfire-metal-picks-12-pack",
@@ -326,8 +325,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-042-crossfire-metal-picks-12-pack",
@@ -376,8 +374,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-046-crossfire-thumb-picks-3-pack",
@@ -386,8 +383,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-046-crossfire-thumb-picks-3-pack",
@@ -436,8 +432,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-027-crossfire-deluxe-padded-electric-guitar-gig-bag-black",
@@ -446,8 +441,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-027-crossfire-deluxe-padded-electric-guitar-gig-bag-black",
@@ -496,8 +490,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-030-crossfire-deluxe-shaped-st-style-electric-guitar-hard-case-paisley-black",
@@ -506,8 +499,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-030-crossfire-deluxe-shaped-st-style-electric-guitar-hard-case-paisley-black",
@@ -556,8 +548,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-034-crossfire-standard-padded-electric-guitar-gig-bag-black",
@@ -566,8 +557,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-034-crossfire-standard-padded-electric-guitar-gig-bag-black",
@@ -616,8 +606,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-048-crossfire-standard-shaped-lp-style-electric-guitar-hard-case-black",
@@ -626,8 +615,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-048-crossfire-standard-shaped-lp-style-electric-guitar-hard-case-black",
@@ -676,8 +664,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-049-crossfire-standard-shaped-335-style-electric-guitar-hard-case-black",
@@ -686,8 +673,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-049-crossfire-standard-shaped-335-style-electric-guitar-hard-case-black",
@@ -736,8 +722,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-018-crossfire-deltek-0-58mm-canned-guitar-picks-20-pack-assorted",
@@ -746,8 +731,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-018-crossfire-deltek-0-58mm-canned-guitar-picks-20-pack-assorted",
@@ -796,8 +780,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-019-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted",
@@ -806,8 +789,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-019-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted",
@@ -856,8 +838,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-020-crossfire-deltek-0-71mm-canned-guitar-picks-20-pack-assorted",
@@ -866,8 +847,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-020-crossfire-deltek-0-71mm-canned-guitar-picks-20-pack-assorted",
@@ -916,8 +896,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-021-crossfire-deltek-0-98mm-canned-guitar-picks-20-pack-assorted",
@@ -926,8 +905,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-021-crossfire-deltek-0-98mm-canned-guitar-picks-20-pack-assorted",
@@ -976,8 +954,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-036-crossfire-0-96mm-canned-guitar-picks-20-pack-assorted",
@@ -986,8 +963,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-036-crossfire-0-96mm-canned-guitar-picks-20-pack-assorted",
@@ -1036,8 +1012,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-037-crossfire-0-96mm-guitar-picks-10-pack-assorted",
@@ -1046,8 +1021,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-037-crossfire-0-96mm-guitar-picks-10-pack-assorted",
@@ -1096,8 +1070,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-038-crossfire-0-58mm-canned-guitar-picks-20-pack-assorted",
@@ -1106,8 +1079,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-038-crossfire-0-58mm-canned-guitar-picks-20-pack-assorted",
@@ -1156,8 +1128,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-039-crossfire-0-58mm-guitar-picks-10-pack-assorted",
@@ -1166,8 +1137,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-039-crossfire-0-58mm-guitar-picks-10-pack-assorted",
@@ -1216,8 +1186,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-040-crossfire-0-71mm-canned-guitar-picks-20-pack-assorted",
@@ -1226,8 +1195,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-040-crossfire-0-71mm-canned-guitar-picks-20-pack-assorted",
@@ -1276,8 +1244,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-041-crossfire-0-71mm-guitar-picks-10-pack-assorted",
@@ -1286,8 +1253,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-041-crossfire-0-71mm-guitar-picks-10-pack-assorted",
@@ -1336,8 +1302,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany",
@@ -1346,8 +1311,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-084-fretz-woodie-trigger-style-acoustic-guitar-capo-mahogany",
@@ -1396,8 +1360,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-093-martinez-deluxe-acoustic-guitar-capo-maple",
@@ -1406,8 +1369,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-093-martinez-deluxe-acoustic-guitar-capo-maple",
@@ -1456,8 +1418,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-117-crossfire-universal-acoustic-and-classical-guitar-capo-black",
@@ -1466,8 +1427,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-117-crossfire-universal-acoustic-and-classical-guitar-capo-black",
@@ -1516,8 +1476,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-119-tiki-adjustable-roller-ukulele-capo-white",
@@ -1526,8 +1485,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-119-tiki-adjustable-roller-ukulele-capo-white",
@@ -1576,8 +1534,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-120-tiki-adjustable-roller-ukulele-capo-silver",
@@ -1586,8 +1543,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-120-tiki-adjustable-roller-ukulele-capo-silver",
@@ -1636,8 +1592,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-121-tiki-adjustable-roller-ukulele-capo-black",
@@ -1646,8 +1601,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-121-tiki-adjustable-roller-ukulele-capo-black",
@@ -1696,8 +1650,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-122-tiki-quick-grip-ukulele-capo-black",
@@ -1706,8 +1659,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-122-tiki-quick-grip-ukulele-capo-black",
@@ -1756,8 +1708,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-123-tiki-quick-grip-ukulele-capo-white",
@@ -1766,8 +1717,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-123-tiki-quick-grip-ukulele-capo-white",
@@ -1816,8 +1766,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-124-crossfire-universal-acoustic-and-classical-guitar-capo-mahogany",
@@ -1826,8 +1775,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-124-crossfire-universal-acoustic-and-classical-guitar-capo-mahogany",
@@ -1876,8 +1824,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver",
@@ -1886,8 +1833,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver",
@@ -1936,8 +1882,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-022-crossfire-deluxe-shaped-12-string-acoustic-guitar-hard-case-paisley-black",
@@ -1946,8 +1891,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-022-crossfire-deluxe-shaped-12-string-acoustic-guitar-hard-case-paisley-black",
@@ -1996,8 +1940,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-023-crossfire-deluxe-shaped-classical-guitar-hard-case-paisley-black",
@@ -2006,8 +1949,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-023-crossfire-deluxe-shaped-classical-guitar-hard-case-paisley-black",
@@ -2056,8 +1998,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-024-crossfire-deluxe-shaped-small-body-acoustic-guitar-hard-case-paisley-black",
@@ -2066,8 +2007,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-024-crossfire-deluxe-shaped-small-body-acoustic-guitar-hard-case-paisley-black",
@@ -2116,8 +2056,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-025-crossfire-deluxe-padded-classical-guitar-gig-bag-black",
@@ -2126,8 +2065,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-025-crossfire-deluxe-padded-classical-guitar-gig-bag-black",
@@ -2176,8 +2114,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-026-crossfire-deluxe-padded-electric-bass-guitar-gig-bag-black",
@@ -2186,8 +2123,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-026-crossfire-deluxe-padded-electric-bass-guitar-gig-bag-black",
@@ -2236,8 +2172,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-028-crossfire-deluxe-shaped-335-style-electric-guitar-hard-case-paisley-black",
@@ -2246,8 +2181,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-028-crossfire-deluxe-shaped-335-style-electric-guitar-hard-case-paisley-black",
@@ -2296,8 +2230,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-029-crossfire-deluxe-shaped-lp-style-electric-guitar-hard-case-paisley-black",
@@ -2306,8 +2239,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-029-crossfire-deluxe-shaped-lp-style-electric-guitar-hard-case-paisley-black",
@@ -2356,8 +2288,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-033-crossfire-standard-padded-electric-bass-guitar-gig-bag-black",
@@ -2366,8 +2297,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-033-crossfire-standard-padded-electric-bass-guitar-gig-bag-black",
@@ -2416,8 +2346,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-044-crossfire-standard-shaped-classical-guitar-hard-case-black",
@@ -2426,8 +2355,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-044-crossfire-standard-shaped-classical-guitar-hard-case-black",
@@ -2476,8 +2404,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-045-crossfire-standard-shaped-st-style-electric-guitar-hard-case-black",
@@ -2486,8 +2413,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-045-crossfire-standard-shaped-st-style-electric-guitar-hard-case-black",
@@ -2536,8 +2462,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-053-crown-mini-metronome-white",
@@ -2546,8 +2471,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-053-crown-mini-metronome-white",
@@ -2596,8 +2520,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-054-crown-mini-metronome-black",
@@ -2606,8 +2529,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-054-crown-mini-metronome-black",
@@ -2656,8 +2578,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-101-timberidge-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings-10-47",
@@ -2666,8 +2587,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-101-timberidge-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings-10-47",
@@ -2716,8 +2636,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-102-timberidge-2-pack-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings",
@@ -2726,8 +2645,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-102-timberidge-2-pack-light-phosphor-bronze-long-life-coated-12-string-acoustic-guitar-strings",
@@ -2776,8 +2694,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-103-timberidge-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11-52",
@@ -2786,8 +2703,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-103-timberidge-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11-52",
@@ -2836,8 +2752,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-104-timberidge-3-pack-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11",
@@ -2846,8 +2761,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-104-timberidge-3-pack-custom-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-11",
@@ -2896,8 +2810,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-105-timberidge-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
@@ -2906,8 +2819,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-105-timberidge-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
@@ -2956,8 +2868,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-106-timberidge-3-pack-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
@@ -2966,8 +2877,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-106-timberidge-3-pack-light-phosphor-bronze-long-life-coated-acoustic-guitar-strings-10-47",
@@ -3016,8 +2926,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-107-timberidge-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
@@ -3026,8 +2935,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-107-timberidge-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
@@ -3076,8 +2984,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "procurement-robots-jade-108-timberidge-3-pack-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
@@ -3086,8 +2993,7 @@
           "url": "https://www.jademcaustralia.com.au/robots.txt",
           "capturedAt": "2026-07-19T07:36:06.000Z",
           "httpStatus": 200,
-          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f",
-          "interpretation": "Origin robots rules captured verbatim."
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
         },
         {
           "id": "raw-rights-jade-108-timberidge-3-pack-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
@@ -3114,6 +3020,644 @@
           "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-3-Pack-Medium-Phosphor-Bronze-Long-Life-Coated-Acoustic-Guitar-Strings-12-53-TCS-APB-M-3P_58883422-27d9-4640-9776-505230b96679.jpg?v=1680244205",
           "capturedAt": "2026-07-18T19:34:53.489Z",
           "sha256": "b1c4a01457b4d071590fc2c7b3e4aa6e1e75300ca524696ac3df2bbba4c65f11"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-055-crown-mini-metronome-red",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "metronomes"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-055-crown-mini-metronome-red",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-055-crown-mini-metronome-red",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-055-crown-mini-metronome-red",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-055-crown-mini-metronome-red-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-055-crown-mini-metronome-red",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-055-crown-mini-metronome-red-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crown-mini-metronome-red",
+          "capturedAt": "2026-07-19T08:04:23.000Z",
+          "httpStatus": 200,
+          "sha256": "99ff48c64432cf3058ee1928730da833fb3d6a4c488757cd2a89b117dd1da012"
+        },
+        {
+          "id": "visual-jade-055-crown-mini-metronome-red",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-055-crown-mini-metronome-red.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Mini-Metronome-Red-CMM-3-RED_92128ec9-2662-4f2f-b808-ff25023d4c6b.jpg?v=1680242846",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "f32e5af1834eb77574e2f44297da0551b19ce8152bc07b9547e38ed03799758f"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-006-crossfire-strap-style-acoustic-guitar-capo",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-006-crossfire-strap-style-acoustic-guitar-capo",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-006-crossfire-strap-style-acoustic-guitar-capo",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-006-crossfire-strap-style-acoustic-guitar-capo",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-006-crossfire-strap-style-acoustic-guitar-capo-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-006-crossfire-strap-style-acoustic-guitar-capo",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-006-crossfire-strap-style-acoustic-guitar-capo-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-strap-style-acoustic-guitar-capo",
+          "capturedAt": "2026-07-19T08:04:26.000Z",
+          "httpStatus": 200,
+          "sha256": "67a8d9a44da0a03716d39233008a9f650040dd89f33b7d68c0fde21539a7783c"
+        },
+        {
+          "id": "visual-jade-006-crossfire-strap-style-acoustic-guitar-capo",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-006-crossfire-strap-style-acoustic-guitar-capo.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Strap-Style-Acoustic-Guitar-Capo-CFC-SA_3405e7fa-60f0-419b-afaf-0e8bd674416f.jpg?v=1680243826",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "7f7e1df22007595c115545802d3c8646a2d12718df62d5c6f8a76c65c00009bd"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/fretz-woodie-classical-guitar-trigger-capo-mahogany",
+          "capturedAt": "2026-07-19T08:04:27.000Z",
+          "httpStatus": 200,
+          "sha256": "c869b231fb616a03f5a6836328a28db53b6970780790d6f3758e190a13484241"
+        },
+        {
+          "id": "visual-jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Classical-Guitar-Capo-Mahogany-WC-CG-MAH_1b1aac85-a004-4050-bdf4-2da4eeaf5040.jpg?v=1680238552",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "399dd59cc014dfb4b20afaa957bf50a9f2ca616684ec343103d6083936785da3"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-132-fretz-woodie-trigger-style-ukulele-capo-black",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-132-fretz-woodie-trigger-style-ukulele-capo-black",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-132-fretz-woodie-trigger-style-ukulele-capo-black",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-132-fretz-woodie-trigger-style-ukulele-capo-black",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-132-fretz-woodie-trigger-style-ukulele-capo-black-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-132-fretz-woodie-trigger-style-ukulele-capo-black",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-132-fretz-woodie-trigger-style-ukulele-capo-black-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/fretz-woodie-ukulele-trigger-capo-black",
+          "capturedAt": "2026-07-19T08:04:29.000Z",
+          "httpStatus": 200,
+          "sha256": "1bd4daaaa2cd6cec44d76dc9595eb7f4ccc2b2b10076de48ac356d7636ce3d16"
+        },
+        {
+          "id": "visual-jade-132-fretz-woodie-trigger-style-ukulele-capo-black",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-132-fretz-woodie-trigger-style-ukulele-capo-black.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Ukulele-Capo-Black-WC-UKE-BLK_3b73004d-2d02-43e4-805e-534f2ef3b44d.jpg?v=1680237791",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "766019686b4cf2fcd05678f8f442b13580574fb6e40dc4c359331b6c57e9689c"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/fretz-woodie-ukulele-trigger-capo-mahogany",
+          "capturedAt": "2026-07-19T08:04:31.000Z",
+          "httpStatus": 200,
+          "sha256": "77f824d2b6320126318e3a45c24657fbac242bb23295ff35642fc626b941242c"
+        },
+        {
+          "id": "visual-jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Ukulele-Capo-Mahogany-WC-UKE-MAH_94e8773b-9ae7-4351-a877-13d985de9f35.jpg?v=1680245238",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "76d951ffcc3e114a261ad7effcd30923acf645c90b0690cd512826fcf8864cb5"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-134-fretz-woodie-trigger-style-ukulele-capo-maple",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-134-fretz-woodie-trigger-style-ukulele-capo-maple",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-134-fretz-woodie-trigger-style-ukulele-capo-maple",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-134-fretz-woodie-trigger-style-ukulele-capo-maple",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-134-fretz-woodie-trigger-style-ukulele-capo-maple-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-134-fretz-woodie-trigger-style-ukulele-capo-maple",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-134-fretz-woodie-trigger-style-ukulele-capo-maple-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/fretz-woodie-ukulele-trigger-capo-maple",
+          "capturedAt": "2026-07-19T08:04:33.000Z",
+          "httpStatus": 200,
+          "sha256": "b0fe10932948cbb662d5102f61c80e26351bd90b70b69296920ff5fd94afe998"
+        },
+        {
+          "id": "visual-jade-134-fretz-woodie-trigger-style-ukulele-capo-maple",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-134-fretz-woodie-trigger-style-ukulele-capo-maple.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Ukulele-Capo-Maple-WC-UKE-MAP_451b44ae-fa19-4ebe-aa03-9b0c039a1721.jpg?v=1680237792",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "8b2b7d7d61c8b4c1be73e83b4d4bbe7d3563dec498877995f242ea1ba01bcbec"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-136-crossfire-trigger-style-classical-guitar-capo-black",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-136-crossfire-trigger-style-classical-guitar-capo-black",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-136-crossfire-trigger-style-classical-guitar-capo-black",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-136-crossfire-trigger-style-classical-guitar-capo-black",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-136-crossfire-trigger-style-classical-guitar-capo-black-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-136-crossfire-trigger-style-classical-guitar-capo-black",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-136-crossfire-trigger-style-classical-guitar-capo-black-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-trigger-style-classical-guitar-capo-black",
+          "capturedAt": "2026-07-19T08:04:35.000Z",
+          "httpStatus": 200,
+          "sha256": "962959bcf049f9a8eb53b1e99600b9ab1967b6b3b1dec5599d24e871af1a3818"
+        },
+        {
+          "id": "visual-jade-136-crossfire-trigger-style-classical-guitar-capo-black",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-136-crossfire-trigger-style-classical-guitar-capo-black.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Trigger-Style-Classical-Guitar-Capo-Black-CFC-TC-B_01e9c51c-859e-4376-965d-5f97544e7e59.jpg?v=1680245971",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "2ba1153183d9775d9ce29a4b2d0b609996919e75ead4b49d9a320e374cc18867"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+          "capturedAt": "2026-07-19T08:04:37.000Z",
+          "httpStatus": 200,
+          "sha256": "cbe9b9a487989fa410aead75684e72f604ecef452b23cd15acd65ee08ed8ae48"
+        },
+        {
+          "id": "visual-jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Acoustic-Guitar-Capo-Maple-WC-AG-MAP_38ac76b8-f57b-496d-8463-4b2fde2ca493.jpg?v=1680235728",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "59947b6bb9fcc743865bbd01cf1c20546713bb38e430cf1c0dc8f91e1a964e1e"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-trigger-style-skull-acoustic-guitar-capo-black",
+          "capturedAt": "2026-07-19T08:04:39.000Z",
+          "httpStatus": 200,
+          "sha256": "ea483cad88818e6a2309592b092974f3e5fb27187d06912b932c236d7f825070"
+        },
+        {
+          "id": "visual-jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze.png",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Trigger-Style-Skull-Acoustic-Guitar-Capo-Antique-Bronze-CFSC-AG-PB.png?v=1680233342",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "eb73beb2b337cf6dcc739d0776fac995dd83e2089329de0e500539cf2acde5ac"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-csclbe-crossfire-premium-classical-guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "guitar-strings"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-csclbe-crossfire-premium-classical-guitar-strings",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-csclbe-crossfire-premium-classical-guitar-strings",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-csclbe-crossfire-premium-classical-guitar-strings",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-csclbe-crossfire-premium-classical-guitar-strings-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-csclbe-crossfire-premium-classical-guitar-strings",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-csclbe-crossfire-premium-classical-guitar-strings-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-premium-classical-guitar-strings-medium-tension-ball-end",
+          "capturedAt": "2026-07-19T08:04:42.000Z",
+          "httpStatus": 200,
+          "sha256": "01f2f7bd0a3b53b74f65efe3097c5ea524fa5de223028119bc9ae0d26a4dc133"
+        },
+        {
+          "id": "visual-jade-csclbe-crossfire-premium-classical-guitar-strings",
+          "kind": "visual",
+          "localPath": ".agent-runtime/open-license-catalog-batch/images-batch3/crossfire-cs-clbe-m.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/files/Crossfire-Premium-Classical-Guitar-Strings-Medium-Tension-Ball-End-CS-CLBE-M.jpg?v=1715706234",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "4a176e51eb44873a511637a99e9e8cc6fc070f480827e4932f47e86e8bb7d0b2"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "cases-storage"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/fretz-deluxe-acoustic-guitar-gig-bag-black",
+          "capturedAt": "2026-07-19T08:07:23.000Z",
+          "httpStatus": 200,
+          "sha256": "afb95bb68a2eeb63b60c0be53dd2e1affad8dbd92f726cfb7cb7fb2872c515b0"
+        },
+        {
+          "id": "visual-jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Deluxe-Acoustic-Guitar-Gig-Bag-Black-FGB-A10PE-BLK_a8c9e1dc-2eef-4550-bfd2-3835d77dd712.jpg?v=1680240803",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "99923fc210f4d29f8946710fcf04a44c75f791a63af60199afdd8db2820cf852"
         }
       ]
     },

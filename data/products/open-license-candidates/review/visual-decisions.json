@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:00:33.000Z",
+  "generatedAt": "2026-07-19T08:07:23.000Z",
   "decisions": [
     {
       "auditId": "open-korg-ma-2",
@@ -571,6 +571,127 @@
       "visualDecision": "accepted",
       "cameraOrigin": "verified-photograph",
       "observation": "The package group shows photographic foil wrinkles, specular reflections, crimped edges, and natural overlap.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-055-crown-mini-metronome-red",
+      "sku": "CMM-3-RED",
+      "category": "metronomes",
+      "imageSha256": "f32e5af1834eb77574e2f44297da0551b19ce8152bc07b9547e38ed03799758f",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete metronome shows photographic chrome reflections, screw detail, surface marks, and natural edge shading.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-006-crossfire-strap-style-acoustic-guitar-capo",
+      "sku": "CFC-SA",
+      "category": "capos",
+      "imageSha256": "7f7e1df22007595c115545802d3c8646a2d12718df62d5c6f8a76c65c00009bd",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete capo shows photographic woven strap texture, molded edges, hardware detail, and natural shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany",
+      "sku": "WC-CG-MAH",
+      "category": "capos",
+      "imageSha256": "399dd59cc014dfb4b20afaa957bf50a9f2ca616684ec343103d6083936785da3",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete capo shows photographic wood grain, spring reflections, rubber texture, and small finish variations.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-132-fretz-woodie-trigger-style-ukulele-capo-black",
+      "sku": "WC-UKE-BLK",
+      "category": "capos",
+      "imageSha256": "766019686b4cf2fcd05678f8f442b13580574fb6e40dc4c359331b6c57e9689c",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete capo shows photographic molded texture, spring reflections, rubber detail, and small finish variations.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany",
+      "sku": "WC-UKE-MAH",
+      "category": "capos",
+      "imageSha256": "76d951ffcc3e114a261ad7effcd30923acf645c90b0690cd512826fcf8864cb5",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete capo shows photographic wood grain, spring reflections, rubber detail, and small finish variations.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-134-fretz-woodie-trigger-style-ukulele-capo-maple",
+      "sku": "WC-UKE-MAP",
+      "category": "capos",
+      "imageSha256": "8b2b7d7d61c8b4c1be73e83b4d4bbe7d3563dec498877995f242ea1ba01bcbec",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete capo shows photographic maple grain, spring reflections, rubber detail, and small finish variations.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-136-crossfire-trigger-style-classical-guitar-capo-black",
+      "sku": "CFC-TC-B",
+      "category": "capos",
+      "imageSha256": "2ba1153183d9775d9ce29a4b2d0b609996919e75ead4b49d9a320e374cc18867",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete capo shows photographic molded texture, spring reflections, rubber detail, and small finish variations.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+      "sku": "WC-AG-MAP",
+      "category": "capos",
+      "imageSha256": "59947b6bb9fcc743865bbd01cf1c20546713bb38e430cf1c0dc8f91e1a964e1e",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete capo shows photographic maple grain, spring reflections, rubber texture, and small finish variations.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze",
+      "sku": "CFSC-AG-PB",
+      "category": "capos",
+      "imageSha256": "eb73beb2b337cf6dcc739d0776fac995dd83e2089329de0e500539cf2acde5ac",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete capo shows photographic antique-finish variation, metal highlights, spring detail, and molded relief.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-csclbe-crossfire-premium-classical-guitar-strings",
+      "sku": "CS-CLBE-M",
+      "category": "guitar-strings",
+      "imageSha256": "4a176e51eb44873a511637a99e9e8cc6fc070f480827e4932f47e86e8bb7d0b2",
+      "visualDecision": "rejected",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete package shows photographed cardboard edge texture, slight bowing, print texture, and physical hang-tab depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
+      "sku": "FGB-A10PE-BLK",
+      "category": "cases-storage",
+      "imageSha256": "99923fc210f4d29f8946710fcf04a44c75f791a63af60199afdd8db2820cf852",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Multiple photographic views show fabric weave, zipper seams, natural wrinkles, and hardware highlights.",
       "reviewedAt": "2026-07-18T19:34:53.489Z",
       "reviewer": "Product agent"
     },

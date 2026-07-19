@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:00:33.000Z",
+  "generatedAt": "2026-07-19T08:07:23.000Z",
   "status": "BLOCKED",
   "catalogReady": false,
   "scope": "Independent trustworthy subset; blocked only on the full 101-product/five-category quota.",
@@ -2601,6 +2601,558 @@
         "procurementSnapshotId": "raw-procurement-jade-108-timberidge-3-pack-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
         "visualSnapshotId": "visual-jade-108-timberidge-3-pack-medium-phosphor-bronze-long-life-coated-acoustic-guitar-strings-12-53",
         "visualImageSha256": "b1c4a01457b4d071590fc2c7b3e4aa6e1e75300ca524696ac3df2bbba4c65f11"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-055-crown-mini-metronome-red",
+      "category": "metronomes",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crown",
+      "productName": "Crown Mini Metronome (Red)",
+      "modelOrSku": "CMM-3-RED",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crown-mini-metronome-red",
+        "httpStatus": 200,
+        "sourceSku": "CMM-3-RED",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 4495,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:04:23.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Mini-Metronome-Red-CMM-3-RED_92128ec9-2662-4f2f-b808-ff25023d4c6b.jpg?v=1680242846",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 161008,
+        "sha256": "f32e5af1834eb77574e2f44297da0551b19ce8152bc07b9547e38ed03799758f"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-055-crown-mini-metronome-red.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-055-crown-mini-metronome-red",
+        "rightsSnapshotId": "raw-rights-jade-055-crown-mini-metronome-red",
+        "procurementSnapshotId": "raw-procurement-jade-055-crown-mini-metronome-red",
+        "visualSnapshotId": "visual-jade-055-crown-mini-metronome-red",
+        "visualImageSha256": "f32e5af1834eb77574e2f44297da0551b19ce8152bc07b9547e38ed03799758f"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-006-crossfire-strap-style-acoustic-guitar-capo",
+      "category": "capos",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Strap-Style Acoustic Guitar Capo",
+      "modelOrSku": "CFC-SA",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-strap-style-acoustic-guitar-capo",
+        "httpStatus": 200,
+        "sourceSku": "CFC-SA",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:04:26.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Strap-Style-Acoustic-Guitar-Capo-CFC-SA_3405e7fa-60f0-419b-afaf-0e8bd674416f.jpg?v=1680243826",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 74928,
+        "sha256": "7f7e1df22007595c115545802d3c8646a2d12718df62d5c6f8a76c65c00009bd"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-006-crossfire-strap-style-acoustic-guitar-capo.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-006-crossfire-strap-style-acoustic-guitar-capo",
+        "rightsSnapshotId": "raw-rights-jade-006-crossfire-strap-style-acoustic-guitar-capo",
+        "procurementSnapshotId": "raw-procurement-jade-006-crossfire-strap-style-acoustic-guitar-capo",
+        "visualSnapshotId": "visual-jade-006-crossfire-strap-style-acoustic-guitar-capo",
+        "visualImageSha256": "7f7e1df22007595c115545802d3c8646a2d12718df62d5c6f8a76c65c00009bd"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany",
+      "category": "capos",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz 'Woodie' Trigger-Style Classical Guitar Capo (Mahogany)",
+      "modelOrSku": "WC-CG-MAH",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-woodie-classical-guitar-trigger-capo-mahogany",
+        "httpStatus": 200,
+        "sourceSku": "WC-CG-MAH",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 3295,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:04:27.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Classical-Guitar-Capo-Mahogany-WC-CG-MAH_1b1aac85-a004-4050-bdf4-2da4eeaf5040.jpg?v=1680238552",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 163726,
+        "sha256": "399dd59cc014dfb4b20afaa957bf50a9f2ca616684ec343103d6083936785da3"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany",
+        "rightsSnapshotId": "raw-rights-jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany",
+        "procurementSnapshotId": "raw-procurement-jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany",
+        "visualSnapshotId": "visual-jade-127-fretz-woodie-trigger-style-classical-guitar-capo-mahogany",
+        "visualImageSha256": "399dd59cc014dfb4b20afaa957bf50a9f2ca616684ec343103d6083936785da3"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-132-fretz-woodie-trigger-style-ukulele-capo-black",
+      "category": "capos",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz 'Woodie' Trigger-Style Ukulele Capo (Black)",
+      "modelOrSku": "WC-UKE-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-woodie-ukulele-trigger-capo-black",
+        "httpStatus": 200,
+        "sourceSku": "WC-UKE-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 2495,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:04:29.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Ukulele-Capo-Black-WC-UKE-BLK_3b73004d-2d02-43e4-805e-534f2ef3b44d.jpg?v=1680237791",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 144489,
+        "sha256": "766019686b4cf2fcd05678f8f442b13580574fb6e40dc4c359331b6c57e9689c"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-132-fretz-woodie-trigger-style-ukulele-capo-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-132-fretz-woodie-trigger-style-ukulele-capo-black",
+        "rightsSnapshotId": "raw-rights-jade-132-fretz-woodie-trigger-style-ukulele-capo-black",
+        "procurementSnapshotId": "raw-procurement-jade-132-fretz-woodie-trigger-style-ukulele-capo-black",
+        "visualSnapshotId": "visual-jade-132-fretz-woodie-trigger-style-ukulele-capo-black",
+        "visualImageSha256": "766019686b4cf2fcd05678f8f442b13580574fb6e40dc4c359331b6c57e9689c"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany",
+      "category": "capos",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz 'Woodie' Trigger-Style Ukulele Capo (Mahogany)",
+      "modelOrSku": "WC-UKE-MAH",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-woodie-ukulele-trigger-capo-mahogany",
+        "httpStatus": 200,
+        "sourceSku": "WC-UKE-MAH",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 2495,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:04:31.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Ukulele-Capo-Mahogany-WC-UKE-MAH_94e8773b-9ae7-4351-a877-13d985de9f35.jpg?v=1680245238",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 189563,
+        "sha256": "76d951ffcc3e114a261ad7effcd30923acf645c90b0690cd512826fcf8864cb5"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany",
+        "rightsSnapshotId": "raw-rights-jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany",
+        "procurementSnapshotId": "raw-procurement-jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany",
+        "visualSnapshotId": "visual-jade-133-fretz-woodie-trigger-style-ukulele-capo-mahogany",
+        "visualImageSha256": "76d951ffcc3e114a261ad7effcd30923acf645c90b0690cd512826fcf8864cb5"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-134-fretz-woodie-trigger-style-ukulele-capo-maple",
+      "category": "capos",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz 'Woodie' Trigger-Style Ukulele Capo (Maple)",
+      "modelOrSku": "WC-UKE-MAP",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-woodie-ukulele-trigger-capo-maple",
+        "httpStatus": 200,
+        "sourceSku": "WC-UKE-MAP",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 2495,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:04:33.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Ukulele-Capo-Maple-WC-UKE-MAP_451b44ae-fa19-4ebe-aa03-9b0c039a1721.jpg?v=1680237792",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 154835,
+        "sha256": "8b2b7d7d61c8b4c1be73e83b4d4bbe7d3563dec498877995f242ea1ba01bcbec"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-134-fretz-woodie-trigger-style-ukulele-capo-maple.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-134-fretz-woodie-trigger-style-ukulele-capo-maple",
+        "rightsSnapshotId": "raw-rights-jade-134-fretz-woodie-trigger-style-ukulele-capo-maple",
+        "procurementSnapshotId": "raw-procurement-jade-134-fretz-woodie-trigger-style-ukulele-capo-maple",
+        "visualSnapshotId": "visual-jade-134-fretz-woodie-trigger-style-ukulele-capo-maple",
+        "visualImageSha256": "8b2b7d7d61c8b4c1be73e83b4d4bbe7d3563dec498877995f242ea1ba01bcbec"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-136-crossfire-trigger-style-classical-guitar-capo-black",
+      "category": "capos",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Trigger-Style Classical Guitar Capo (Black)",
+      "modelOrSku": "CFC-TC-B",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-trigger-style-classical-guitar-capo-black",
+        "httpStatus": 200,
+        "sourceSku": "CFC-TC-B",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 2795,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:04:35.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Trigger-Style-Classical-Guitar-Capo-Black-CFC-TC-B_01e9c51c-859e-4376-965d-5f97544e7e59.jpg?v=1680245971",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 103661,
+        "sha256": "2ba1153183d9775d9ce29a4b2d0b609996919e75ead4b49d9a320e374cc18867"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-136-crossfire-trigger-style-classical-guitar-capo-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-136-crossfire-trigger-style-classical-guitar-capo-black",
+        "rightsSnapshotId": "raw-rights-jade-136-crossfire-trigger-style-classical-guitar-capo-black",
+        "procurementSnapshotId": "raw-procurement-jade-136-crossfire-trigger-style-classical-guitar-capo-black",
+        "visualSnapshotId": "visual-jade-136-crossfire-trigger-style-classical-guitar-capo-black",
+        "visualImageSha256": "2ba1153183d9775d9ce29a4b2d0b609996919e75ead4b49d9a320e374cc18867"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+      "category": "capos",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz 'Woodie' Trigger-Style Acoustic Guitar Capo (Maple)",
+      "modelOrSku": "WC-AG-MAP",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+        "httpStatus": 200,
+        "sourceSku": "WC-AG-MAP",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 3295,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:04:37.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-Trigger-Style-Acoustic-Guitar-Capo-Maple-WC-AG-MAP_38ac76b8-f57b-496d-8463-4b2fde2ca493.jpg?v=1680235728",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 128171,
+        "sha256": "59947b6bb9fcc743865bbd01cf1c20546713bb38e430cf1c0dc8f91e1a964e1e"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+        "rightsSnapshotId": "raw-rights-jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+        "procurementSnapshotId": "raw-procurement-jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+        "visualSnapshotId": "visual-jade-137-fretz-woodie-trigger-style-acoustic-guitar-capo-maple",
+        "visualImageSha256": "59947b6bb9fcc743865bbd01cf1c20546713bb38e430cf1c0dc8f91e1a964e1e"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze",
+      "category": "capos",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Trigger-Style 'Skull' Acoustic Guitar Capo (Antique Bronze)",
+      "modelOrSku": "CFSC-AG-PB",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-trigger-style-skull-acoustic-guitar-capo-black",
+        "httpStatus": 200,
+        "sourceSku": "CFSC-AG-PB",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 2995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:04:39.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Trigger-Style-Skull-Acoustic-Guitar-Capo-Antique-Bronze-CFSC-AG-PB.png?v=1680233342",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 3189,
+        "height": 3189,
+        "longestEdge": 3189,
+        "format": "png",
+        "bytes": 2874360,
+        "sha256": "eb73beb2b337cf6dcc739d0776fac995dd83e2089329de0e500539cf2acde5ac"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze.png",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze",
+        "rightsSnapshotId": "raw-rights-jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze",
+        "procurementSnapshotId": "raw-procurement-jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze",
+        "visualSnapshotId": "visual-jade-151-crossfire-trigger-style-skull-acoustic-guitar-capo-antique-bronze",
+        "visualImageSha256": "eb73beb2b337cf6dcc739d0776fac995dd83e2089329de0e500539cf2acde5ac"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-csclbe-crossfire-premium-classical-guitar-strings",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Premium Classical Guitar Strings (Medium Tension - Ball End)",
+      "modelOrSku": "CS-CLBE-M",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-premium-classical-guitar-strings-medium-tension-ball-end",
+        "httpStatus": 200,
+        "sourceSku": "CS-CLBE-M",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:04:42.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/Crossfire-Premium-Classical-Guitar-Strings-Medium-Tension-Ball-End-CS-CLBE-M.jpg?v=1715706234",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1000,
+        "height": 1000,
+        "longestEdge": 1000,
+        "format": "jpeg",
+        "bytes": 196174,
+        "sha256": "4a176e51eb44873a511637a99e9e8cc6fc070f480827e4932f47e86e8bb7d0b2"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/open-license-catalog-batch/images-batch3/crossfire-cs-clbe-m.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-csclbe-crossfire-premium-classical-guitar-strings",
+        "rightsSnapshotId": "raw-rights-jade-csclbe-crossfire-premium-classical-guitar-strings",
+        "procurementSnapshotId": "raw-procurement-jade-csclbe-crossfire-premium-classical-guitar-strings",
+        "visualSnapshotId": "visual-jade-csclbe-crossfire-premium-classical-guitar-strings",
+        "visualImageSha256": "4a176e51eb44873a511637a99e9e8cc6fc070f480827e4932f47e86e8bb7d0b2"
+      },
+      "decision": "rejected",
+      "rejectionReasons": [
+        "image-resolution-below-hard-gate"
+      ]
+    },
+    {
+      "auditId": "jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz Deluxe Acoustic Guitar Gig Bag (Black)",
+      "modelOrSku": "FGB-A10PE-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-deluxe-acoustic-guitar-gig-bag-black",
+        "httpStatus": 200,
+        "sourceSku": "FGB-A10PE-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 4995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:07:23.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Deluxe-Acoustic-Guitar-Gig-Bag-Black-FGB-A10PE-BLK_a8c9e1dc-2eef-4550-bfd2-3835d77dd712.jpg?v=1680240803",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 120400,
+        "sha256": "99923fc210f4d29f8946710fcf04a44c75f791a63af60199afdd8db2820cf852"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
+        "rightsSnapshotId": "raw-rights-jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
+        "procurementSnapshotId": "raw-procurement-jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
+        "visualSnapshotId": "visual-jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
+        "visualImageSha256": "99923fc210f4d29f8946710fcf04a44c75f791a63af60199afdd8db2820cf852"
       },
       "decision": "accepted",
       "rejectionReasons": []
