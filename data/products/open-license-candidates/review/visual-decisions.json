@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-07-19T06:38:20.384Z",
+  "decisions": [
+    {
+      "auditId": "open-korg-ma-2",
+      "sku": "MA-2",
+      "category": "metronomes",
+      "imageSha256": "98832a9d4626cd3b3c5144f1e476ea19422c095b30068fcf4e61bad6a10ddd25",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Complete Black/Red MA-2 body is visible against a clean white field; KORG and MA-2 markings are legible, no watermark or unrelated object is present.",
+      "reviewedAt": "2026-07-19T06:38:20.384Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "open-boss-db-90",
+      "sku": "DB-90",
+      "category": "metronomes",
+      "imageSha256": "a65f2be02e7fb22989e4f7a7c748e3fab4e8224c4fe27bdc12fb77999def2b6d",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Complete DB-90 unit and kickstand are visible on a neutral background; brand/model markings and controls are legible, with no watermark or unrelated object.",
+      "reviewedAt": "2026-07-19T06:38:20.384Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "open-daddario-exl110-7",
+      "sku": "EXL110-7",
+      "category": "guitar-strings",
+      "imageSha256": "42f8033aa7696de28646c0dc137b33593a75a103d4151f4777780e8521b3f539",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete EXL110-7 retail package is visible and its model, seven-string count, and gauges are legible; the contextual guitar background is non-white but contains no watermark.",
+      "reviewedAt": "2026-07-19T06:38:20.384Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "open-ernie-ball-p02221",
+      "sku": "P02221",
+      "category": "guitar-strings",
+      "imageSha256": "7cb949fbb197cda893acd56f06f03f4ac93aeb690678764d44b0c698544f15fe",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete sealed 2221 package is visible, with Regular Slinky, 10-46 gauges, and model 2221 legible; the patterned background is non-white but contains no watermark.",
+      "reviewedAt": "2026-07-19T06:38:20.384Z",
+      "reviewer": "Product agent"
+    }
+  ]
+}

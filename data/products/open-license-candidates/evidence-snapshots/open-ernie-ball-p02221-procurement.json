@@ -1,0 +1,8 @@
+{
+  "url": "https://www.thomann.co.uk/ernie_ball_2221_regular_slinky.htm",
+  "capturedAt": "2026-07-19T06:38:20.384Z",
+  "httpStatus": 200,
+  "body": "modelOrSku=P02221\nimportSku=P02221\npurchaseUrl=https://www.thomann.co.uk/ernie_ball_2221_regular_slinky.htm\namountMinor=499\ncurrency=GBP\navailabilityStatus=in_stock\nhttpStatus=200",
+  "bodySha256": "1cd2af8c0e39c83610034a67ae3d2d930a898829a89d4341cd1138720708bbac",
+  "derivation": "Normalized evidence excerpt generated only after the locally cached HTTP 200 retail page contained every retailAssertions value."
+}

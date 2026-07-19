@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-19T06:38:20.384Z",
+  "importAuthorized": false,
+  "reason": "Product subset is technically import-shaped, but user review and controller integration are still required.",
+  "products": [
+    {
+      "slug": "korg-ma-2",
+      "name": "MA-2 Compact Digital Metronome, Black/Red",
+      "brand": "Korg",
+      "categorySlug": "metronomes",
+      "description": "Compact digital metronome with a large tempo display, tap tempo, reference pitch, and headphone output.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Korg_MA-2_Digital_Metronome_%28Front_and_Side%29.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/2/2c/Korg_MA-2_Digital_Metronome_%28Front_and_Side%29.jpg"
+      ],
+      "imageAttribution": {
+        "author": "Multicherry",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Korg_MA-2_Digital_Metronome_(Front_and_Side).jpg",
+        "changes": "None"
+      },
+      "status": "DRAFT",
+      "procurement": {
+        "purchaseUrl": "https://www.korg.co.uk/collections/tuners-metronomes/products/ma2",
+        "observedAt": "2026-07-19T06:38:20.384Z",
+        "availabilityStatus": "in_stock",
+        "currency": "GBP"
+      },
+      "variants": [
+        {
+          "sku": "MA2-BKRD",
+          "name": "MA-2",
+          "priceMinor": 1600,
+          "stockStatus": "in_stock",
+          "stockQuantity": null
+        }
+      ]
+    },
+    {
+      "slug": "boss-db-90",
+      "name": "DB-90 Dr. Beat Metronome",
+      "brand": "BOSS",
+      "categorySlug": "metronomes",
+      "description": "Feature-rich Dr. Beat metronome with rhythm patterns, Rhythm Coach, MIDI input, and instrument inputs.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bossmetronome.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bossmetronome.jpg"
+      ],
+      "imageAttribution": {
+        "author": "Dhscommtech",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Bossmetronome.jpg",
+        "changes": "None"
+      },
+      "status": "DRAFT",
+      "procurement": {
+        "purchaseUrl": "https://www.sweetwater.com/store/detail/DB90--boss-db-90-dr-beat-metronome-with-tap-tempo",
+        "observedAt": "2026-07-19T06:38:20.384Z",
+        "availabilityStatus": "in_stock",
+        "currency": "USD"
+      },
+      "variants": [
+        {
+          "sku": "DB-90",
+          "name": "DB-90",
+          "priceMinor": 15999,
+          "stockStatus": "in_stock",
+          "stockQuantity": null
+        }
+      ]
+    },
+    {
+      "slug": "daddario-exl110-7",
+      "name": "EXL110-7 XL Nickel Wound 7-String Regular Light 10-59",
+      "brand": "D'Addario",
+      "categorySlug": "guitar-strings",
+      "description": "Seven-string nickel-plated steel electric-guitar string set in regular-light 10-59 gauges.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/D%27Addario_EXL110-7_%289897215333%29.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/c/c1/D%27Addario_EXL110-7_%289897215333%29.jpg"
+      ],
+      "imageAttribution": {
+        "author": "Mekkjp from Japan",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:D%27Addario_EXL110-7_(9897215333).jpg",
+        "changes": "None"
+      },
+      "status": "DRAFT",
+      "procurement": {
+        "purchaseUrl": "https://www.thomannmusic.com/daddario_exl110-7_strings.htm",
+        "observedAt": "2026-07-19T06:38:20.384Z",
+        "availabilityStatus": "in_stock",
+        "currency": "USD"
+      },
+      "variants": [
+        {
+          "sku": "EXL110-7",
+          "name": "EXL110-7",
+          "priceMinor": 830,
+          "stockStatus": "in_stock",
+          "stockQuantity": null
+        }
+      ]
+    },
+    {
+      "slug": "ernie-ball-p02221",
+      "name": "2221 Regular Slinky Nickel Wound Electric Guitar Strings 10-46",
+      "brand": "Ernie Ball",
+      "categorySlug": "guitar-strings",
+      "description": "Six-string nickel-wound electric-guitar string set in Regular Slinky 10-46 gauges.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/d/df/Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg"
+      ],
+      "imageAttribution": {
+        "author": "Skimel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
+        "changes": "None"
+      },
+      "status": "DRAFT",
+      "procurement": {
+        "purchaseUrl": "https://www.thomann.co.uk/ernie_ball_2221_regular_slinky.htm",
+        "observedAt": "2026-07-19T06:38:20.384Z",
+        "availabilityStatus": "in_stock",
+        "currency": "GBP"
+      },
+      "variants": [
+        {
+          "sku": "P02221",
+          "name": "P02221",
+          "priceMinor": 499,
+          "stockStatus": "in_stock",
+          "stockQuantity": null
+        }
+      ]
+    }
+  ]
+}

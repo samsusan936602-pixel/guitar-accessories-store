@@ -1,0 +1,8 @@
+{
+  "url": "https://commons.wikimedia.org/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg",
+  "capturedAt": "2026-07-19T06:38:20.384Z",
+  "httpStatus": 200,
+  "body": "modelOrSku=P02221\nfilePage=https://commons.wikimedia.org/wiki/File:Ernie_Ball_Regular_Slinky_10-46_nickel_wound_electric_guitar_strings.jpg\nlicense=CC BY-SA 4.0\nlicenseUrl=https://creativecommons.org/licenses/by-sa/4.0/\nauthor=Skimel\nThis file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
+  "bodySha256": "dbcf011905c21794560c1dedaa560945b25da945eb26dd0e68c0dead27b32bbe",
+  "derivation": "Normalized evidence excerpt generated only after the locally cached HTTP 200 page contained the recorded product and license assertions."
+}

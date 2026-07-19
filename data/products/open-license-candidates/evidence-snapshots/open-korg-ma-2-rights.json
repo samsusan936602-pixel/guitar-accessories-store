@@ -1,0 +1,8 @@
+{
+  "url": "https://commons.wikimedia.org/wiki/File:Korg_MA-2_Digital_Metronome_(Front_and_Side).jpg",
+  "capturedAt": "2026-07-19T06:38:20.384Z",
+  "httpStatus": 200,
+  "body": "modelOrSku=MA-2\nfilePage=https://commons.wikimedia.org/wiki/File:Korg_MA-2_Digital_Metronome_(Front_and_Side).jpg\nlicense=CC BY-SA 4.0\nlicenseUrl=https://creativecommons.org/licenses/by-sa/4.0/\nauthor=Multicherry\nThis file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
+  "bodySha256": "886f36f3a250f6a7eaad4ed548aba2e9312473fd2669c02b6866b6ab3eab960a",
+  "derivation": "Normalized evidence excerpt generated only after the locally cached HTTP 200 page contained the recorded product and license assertions."
+}

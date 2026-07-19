@@ -1,0 +1,8 @@
+{
+  "url": "https://commons.wikimedia.org/wiki/File:D%27Addario_EXL110-7_(9897215333).jpg",
+  "capturedAt": "2026-07-19T06:38:20.384Z",
+  "httpStatus": 200,
+  "body": "modelOrSku=EXL110-7\nfilePage=https://commons.wikimedia.org/wiki/File:D%27Addario_EXL110-7_(9897215333).jpg\nlicense=CC BY-SA 2.0\nlicenseUrl=https://creativecommons.org/licenses/by-sa/2.0/\nauthor=Mekkjp from Japan\nThis file is licensed under the Creative Commons Attribution-Share Alike 2.0 Generic license.",
+  "bodySha256": "6752b1fcabd6830ebfbd53b8731a5007c62fea88bc2d4e7cb04af0cded35c04a",
+  "derivation": "Normalized evidence excerpt generated only after the locally cached HTTP 200 page contained the recorded product and license assertions."
+}
