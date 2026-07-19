@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T07:54:56.000Z",
+  "generatedAt": "2026-07-19T07:57:30.000Z",
   "decisions": [
     {
       "auditId": "open-korg-ma-2",
@@ -351,6 +351,116 @@
       "visualDecision": "accepted",
       "cameraOrigin": "verified-photograph",
       "observation": "The complete capo shows photographic metal reflections, knurled screw detail, tiny finish variations, and edge highlights.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-022-crossfire-deluxe-shaped-12-string-acoustic-guitar-hard-case-paisley-black",
+      "sku": "XFC-DA12-PASBLK",
+      "category": "cases-storage",
+      "imageSha256": "8256bcf0c1406a01e3838854868afe2eac12b85e68ed8ba5b254e9cae6c44cb8",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Photographic case views show embossed covering, hardware highlights, seams, and natural depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-023-crossfire-deluxe-shaped-classical-guitar-hard-case-paisley-black",
+      "sku": "XFC-DC-PASBLK",
+      "category": "cases-storage",
+      "imageSha256": "5509aa04cc760596935e6f36d55128840534a8fbc041ee6d460333d5b67ba55a",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Photographic case views show embossed covering, hardware highlights, seams, and natural depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-024-crossfire-deluxe-shaped-small-body-acoustic-guitar-hard-case-paisley-black",
+      "sku": "XFC-DF-PASBLK",
+      "category": "cases-storage",
+      "imageSha256": "59e6133e857cd25904b12d7abed3c6af90e860a6bbd0f0d9a06bb032a2ef4a1d",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Photographic case views show embossed covering, hardware highlights, seams, and natural depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-025-crossfire-deluxe-padded-classical-guitar-gig-bag-black",
+      "sku": "XFGB-DC-BLK",
+      "category": "cases-storage",
+      "imageSha256": "7ea799cd566a626363f46b435adde465386ef48e2fe1e5ec504e2cb6d3d3f240",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Multiple photographic views show fabric weave, wrinkles, zipper seams, and natural shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-026-crossfire-deluxe-padded-electric-bass-guitar-gig-bag-black",
+      "sku": "XFGB-DB-BLK",
+      "category": "cases-storage",
+      "imageSha256": "b090b1440cb95f3637d53636f2cb9283b669cbb19ffdf17b866dd0438a1355c4",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Multiple photographic views show fabric weave, wrinkles, zipper seams, and natural shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-028-crossfire-deluxe-shaped-335-style-electric-guitar-hard-case-paisley-black",
+      "sku": "XFC-DSAG-PASBLK",
+      "category": "cases-storage",
+      "imageSha256": "f7e571936beac485207d83fdf138d1d40df9684ddfc7eb07e747124b681d2b12",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Photographic case views show embossed covering, latch reflections, handle texture, and natural depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-029-crossfire-deluxe-shaped-lp-style-electric-guitar-hard-case-paisley-black",
+      "sku": "XFC-DLP-PASBLK",
+      "category": "cases-storage",
+      "imageSha256": "3286efc5a09cc2f9b268b8f7a9ddf4b7667c45da465cb8be9307a108520066a5",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Photographic case views show embossed covering, latch reflections, handle texture, and natural depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-033-crossfire-standard-padded-electric-bass-guitar-gig-bag-black",
+      "sku": "XFGB-SB-BLK",
+      "category": "cases-storage",
+      "imageSha256": "e2ecbe6a383f0dda41abad8243464dfc240f5f50a421affc77828d4c6c33cc4e",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Multiple photographic views show fabric weave, wrinkles, zipper seams, and natural shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-044-crossfire-standard-shaped-classical-guitar-hard-case-black",
+      "sku": "XFC-C-BLK",
+      "category": "cases-storage",
+      "imageSha256": "fad92fbfef885d9fe62193914798cc823f819deaf184b8d941c58301cb29c23f",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Photographic case views show textured covering, latch reflections, handle detail, and natural depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-045-crossfire-standard-shaped-st-style-electric-guitar-hard-case-black",
+      "sku": "XFC-ST-BLK",
+      "category": "cases-storage",
+      "imageSha256": "598f9a87c2c68afd0fa54727a301d6e2142ade34ea27aea358e3621d2e52f6e4",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Photographic case views show textured covering, latch reflections, handle detail, and natural depth.",
       "reviewedAt": "2026-07-18T19:34:53.489Z",
       "reviewer": "Product agent"
     },

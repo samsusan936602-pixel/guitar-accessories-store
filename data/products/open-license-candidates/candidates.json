@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T07:54:56.000Z",
+  "generatedAt": "2026-07-19T07:57:30.000Z",
   "status": "BLOCKED",
   "catalogReady": false,
   "scope": "Independent trustworthy subset; blocked only on the full 101-product/five-category quota.",
@@ -1601,6 +1601,506 @@
         "procurementSnapshotId": "raw-procurement-jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver",
         "visualSnapshotId": "visual-jade-125-crossfire-universal-acoustic-and-classical-guitar-capo-silver",
         "visualImageSha256": "003511c474d7dda22ecc42bf5f3b728d13cf31d75aa8c588b86110336bfad7fa"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-022-crossfire-deluxe-shaped-12-string-acoustic-guitar-hard-case-paisley-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Deluxe Shaped 12-String Acoustic Guitar Hard Case (Paisley Black)",
+      "modelOrSku": "XFC-DA12-PASBLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deluxe-shaped-12-string-acoustic-guitar-hard-case",
+        "httpStatus": 200,
+        "sourceSku": "XFC-DA12-PASBLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 18900,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:57:12.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Shaped-12-String-Acoustic-Guitar-Hard-Case-Paisley-Black-XFC-DA12-PASBLK_177db8b2-c9cc-48e8-85e4-a120cd605849.jpg?v=1680240954",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 208877,
+        "sha256": "8256bcf0c1406a01e3838854868afe2eac12b85e68ed8ba5b254e9cae6c44cb8"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-022-crossfire-deluxe-shaped-12-string-acoustic-guitar-hard-case-paisley-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-022-crossfire-deluxe-shaped-12-string-acoustic-guitar-hard-case-paisley-black",
+        "rightsSnapshotId": "raw-rights-jade-022-crossfire-deluxe-shaped-12-string-acoustic-guitar-hard-case-paisley-black",
+        "procurementSnapshotId": "raw-procurement-jade-022-crossfire-deluxe-shaped-12-string-acoustic-guitar-hard-case-paisley-black",
+        "visualSnapshotId": "visual-jade-022-crossfire-deluxe-shaped-12-string-acoustic-guitar-hard-case-paisley-black",
+        "visualImageSha256": "8256bcf0c1406a01e3838854868afe2eac12b85e68ed8ba5b254e9cae6c44cb8"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-023-crossfire-deluxe-shaped-classical-guitar-hard-case-paisley-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Deluxe Shaped Classical Guitar Hard Case (Paisley Black)",
+      "modelOrSku": "XFC-DC-PASBLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deluxe-shaped-classical-guitar-hard-case",
+        "httpStatus": 200,
+        "sourceSku": "XFC-DC-PASBLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 18900,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:57:15.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Shaped-Classical-Guitar-Hard-Case-Paisley-Black-XFC-DC-PASBLK_34d2c042-acab-4300-9f4c-c0d92f71aaf6.jpg?v=1680244141",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 221996,
+        "sha256": "5509aa04cc760596935e6f36d55128840534a8fbc041ee6d460333d5b67ba55a"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-023-crossfire-deluxe-shaped-classical-guitar-hard-case-paisley-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-023-crossfire-deluxe-shaped-classical-guitar-hard-case-paisley-black",
+        "rightsSnapshotId": "raw-rights-jade-023-crossfire-deluxe-shaped-classical-guitar-hard-case-paisley-black",
+        "procurementSnapshotId": "raw-procurement-jade-023-crossfire-deluxe-shaped-classical-guitar-hard-case-paisley-black",
+        "visualSnapshotId": "visual-jade-023-crossfire-deluxe-shaped-classical-guitar-hard-case-paisley-black",
+        "visualImageSha256": "5509aa04cc760596935e6f36d55128840534a8fbc041ee6d460333d5b67ba55a"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-024-crossfire-deluxe-shaped-small-body-acoustic-guitar-hard-case-paisley-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Deluxe Shaped Small Body Acoustic Guitar Hard Case (Paisley Black)",
+      "modelOrSku": "XFC-DF-PASBLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deluxe-shaped-small-body-acoustic-guitar-hard-case",
+        "httpStatus": 200,
+        "sourceSku": "XFC-DF-PASBLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 18900,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:57:17.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Shaped-Small-Body-Acoustic-Guitar-Hard-Case-Paisley-Black-XFC-DF-PASBLK_02a83ecb-4801-4dbc-9d5b-88207bfeff5a.jpg?v=1680240960",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 225636,
+        "sha256": "59e6133e857cd25904b12d7abed3c6af90e860a6bbd0f0d9a06bb032a2ef4a1d"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-024-crossfire-deluxe-shaped-small-body-acoustic-guitar-hard-case-paisley-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-024-crossfire-deluxe-shaped-small-body-acoustic-guitar-hard-case-paisley-black",
+        "rightsSnapshotId": "raw-rights-jade-024-crossfire-deluxe-shaped-small-body-acoustic-guitar-hard-case-paisley-black",
+        "procurementSnapshotId": "raw-procurement-jade-024-crossfire-deluxe-shaped-small-body-acoustic-guitar-hard-case-paisley-black",
+        "visualSnapshotId": "visual-jade-024-crossfire-deluxe-shaped-small-body-acoustic-guitar-hard-case-paisley-black",
+        "visualImageSha256": "59e6133e857cd25904b12d7abed3c6af90e860a6bbd0f0d9a06bb032a2ef4a1d"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-025-crossfire-deluxe-padded-classical-guitar-gig-bag-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Deluxe Padded Classical Guitar Gig Bag (Black)",
+      "modelOrSku": "XFGB-DC-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-classical-guitar-deluxe-padded-gig-bag",
+        "httpStatus": 200,
+        "sourceSku": "XFGB-DC-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 7995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:57:19.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Padded-Classical-Guitar-Gig-Bag-Black-XFGB-DC-BLK_4491243c-78e1-420c-a40d-4bfdc6705daf.jpg?v=1680241860",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 151748,
+        "sha256": "7ea799cd566a626363f46b435adde465386ef48e2fe1e5ec504e2cb6d3d3f240"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-025-crossfire-deluxe-padded-classical-guitar-gig-bag-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-025-crossfire-deluxe-padded-classical-guitar-gig-bag-black",
+        "rightsSnapshotId": "raw-rights-jade-025-crossfire-deluxe-padded-classical-guitar-gig-bag-black",
+        "procurementSnapshotId": "raw-procurement-jade-025-crossfire-deluxe-padded-classical-guitar-gig-bag-black",
+        "visualSnapshotId": "visual-jade-025-crossfire-deluxe-padded-classical-guitar-gig-bag-black",
+        "visualImageSha256": "7ea799cd566a626363f46b435adde465386ef48e2fe1e5ec504e2cb6d3d3f240"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-026-crossfire-deluxe-padded-electric-bass-guitar-gig-bag-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Deluxe Padded Electric Bass Guitar Gig Bag (Black)",
+      "modelOrSku": "XFGB-DB-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-electric-bass-guitar-deluxe-padded-gig-bag",
+        "httpStatus": 200,
+        "sourceSku": "XFGB-DB-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 7995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:57:20.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Padded-Electric-Bass-Guitar-Gig-Bag-Black-XFGB-DB-BLK_f20a420e-b8fd-4219-980e-412ab9236e41.jpg?v=1680241873",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 113089,
+        "sha256": "b090b1440cb95f3637d53636f2cb9283b669cbb19ffdf17b866dd0438a1355c4"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-026-crossfire-deluxe-padded-electric-bass-guitar-gig-bag-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-026-crossfire-deluxe-padded-electric-bass-guitar-gig-bag-black",
+        "rightsSnapshotId": "raw-rights-jade-026-crossfire-deluxe-padded-electric-bass-guitar-gig-bag-black",
+        "procurementSnapshotId": "raw-procurement-jade-026-crossfire-deluxe-padded-electric-bass-guitar-gig-bag-black",
+        "visualSnapshotId": "visual-jade-026-crossfire-deluxe-padded-electric-bass-guitar-gig-bag-black",
+        "visualImageSha256": "b090b1440cb95f3637d53636f2cb9283b669cbb19ffdf17b866dd0438a1355c4"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-028-crossfire-deluxe-shaped-335-style-electric-guitar-hard-case-paisley-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Deluxe Shaped 335-Style Electric Guitar Hard Case (Paisley Black)",
+      "modelOrSku": "XFC-DSAG-PASBLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deluxe-shaped-335-style-guitar-hard-case",
+        "httpStatus": 200,
+        "sourceSku": "XFC-DSAG-PASBLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 18900,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:57:22.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Shaped-335-Style-Electric-Guitar-Hard-Case-Paisley-Black-XFC-DSAG-PASBLK_6e878557-ac79-4a82-9d72-457befcef12c.jpg?v=1680240972",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 226105,
+        "sha256": "f7e571936beac485207d83fdf138d1d40df9684ddfc7eb07e747124b681d2b12"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-028-crossfire-deluxe-shaped-335-style-electric-guitar-hard-case-paisley-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-028-crossfire-deluxe-shaped-335-style-electric-guitar-hard-case-paisley-black",
+        "rightsSnapshotId": "raw-rights-jade-028-crossfire-deluxe-shaped-335-style-electric-guitar-hard-case-paisley-black",
+        "procurementSnapshotId": "raw-procurement-jade-028-crossfire-deluxe-shaped-335-style-electric-guitar-hard-case-paisley-black",
+        "visualSnapshotId": "visual-jade-028-crossfire-deluxe-shaped-335-style-electric-guitar-hard-case-paisley-black",
+        "visualImageSha256": "f7e571936beac485207d83fdf138d1d40df9684ddfc7eb07e747124b681d2b12"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-029-crossfire-deluxe-shaped-lp-style-electric-guitar-hard-case-paisley-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Deluxe Shaped LP-Style Electric Guitar Hard Case (Paisley Black)",
+      "modelOrSku": "XFC-DLP-PASBLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deluxe-shaped-lp-style-guitar-hard-case",
+        "httpStatus": 200,
+        "sourceSku": "XFC-DLP-PASBLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 18900,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:57:24.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Deluxe-Shaped-LP-Style-Electric-Guitar-Hard-Case-Paisley-Black-XFC-DLP-PASBLK_b634144c-4cb3-47b9-8dfe-f19f96f7ea9e.jpg?v=1680244094",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 192565,
+        "sha256": "3286efc5a09cc2f9b268b8f7a9ddf4b7667c45da465cb8be9307a108520066a5"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-029-crossfire-deluxe-shaped-lp-style-electric-guitar-hard-case-paisley-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-029-crossfire-deluxe-shaped-lp-style-electric-guitar-hard-case-paisley-black",
+        "rightsSnapshotId": "raw-rights-jade-029-crossfire-deluxe-shaped-lp-style-electric-guitar-hard-case-paisley-black",
+        "procurementSnapshotId": "raw-procurement-jade-029-crossfire-deluxe-shaped-lp-style-electric-guitar-hard-case-paisley-black",
+        "visualSnapshotId": "visual-jade-029-crossfire-deluxe-shaped-lp-style-electric-guitar-hard-case-paisley-black",
+        "visualImageSha256": "3286efc5a09cc2f9b268b8f7a9ddf4b7667c45da465cb8be9307a108520066a5"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-033-crossfire-standard-padded-electric-bass-guitar-gig-bag-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Standard Padded Electric Bass Guitar Gig Bag (Black)",
+      "modelOrSku": "XFGB-SB-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-electric-bass-guitar-standard-padded-gig-bag",
+        "httpStatus": 200,
+        "sourceSku": "XFGB-SB-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 5995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:57:27.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Padded-Electric-Bass-Guitar-Gig-Bag-Black-XFGB-SB-BLK_aedf0de0-8ecd-4434-b0d5-fb2fac966ebe.jpg?v=1680243905",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 80690,
+        "sha256": "e2ecbe6a383f0dda41abad8243464dfc240f5f50a421affc77828d4c6c33cc4e"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-033-crossfire-standard-padded-electric-bass-guitar-gig-bag-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-033-crossfire-standard-padded-electric-bass-guitar-gig-bag-black",
+        "rightsSnapshotId": "raw-rights-jade-033-crossfire-standard-padded-electric-bass-guitar-gig-bag-black",
+        "procurementSnapshotId": "raw-procurement-jade-033-crossfire-standard-padded-electric-bass-guitar-gig-bag-black",
+        "visualSnapshotId": "visual-jade-033-crossfire-standard-padded-electric-bass-guitar-gig-bag-black",
+        "visualImageSha256": "e2ecbe6a383f0dda41abad8243464dfc240f5f50a421affc77828d4c6c33cc4e"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-044-crossfire-standard-shaped-classical-guitar-hard-case-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Standard Shaped Classical Guitar Hard Case (Black)",
+      "modelOrSku": "XFC-C-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-standard-shaped-classical-guitar-hard-case",
+        "httpStatus": 200,
+        "sourceSku": "XFC-C-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 15900,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:57:28.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Shaped-Classical-Guitar-Hard-Case-Black-XFC-C-BLK_76b8241c-d65a-4339-91ef-1a4b2c494497.jpg?v=1680240954",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 180832,
+        "sha256": "fad92fbfef885d9fe62193914798cc823f819deaf184b8d941c58301cb29c23f"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-044-crossfire-standard-shaped-classical-guitar-hard-case-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-044-crossfire-standard-shaped-classical-guitar-hard-case-black",
+        "rightsSnapshotId": "raw-rights-jade-044-crossfire-standard-shaped-classical-guitar-hard-case-black",
+        "procurementSnapshotId": "raw-procurement-jade-044-crossfire-standard-shaped-classical-guitar-hard-case-black",
+        "visualSnapshotId": "visual-jade-044-crossfire-standard-shaped-classical-guitar-hard-case-black",
+        "visualImageSha256": "fad92fbfef885d9fe62193914798cc823f819deaf184b8d941c58301cb29c23f"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-045-crossfire-standard-shaped-st-style-electric-guitar-hard-case-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Standard Shaped ST-Style Electric Guitar Hard Case (Black)",
+      "modelOrSku": "XFC-ST-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-standard-shaped-st-style-guitar-hard-case",
+        "httpStatus": 200,
+        "sourceSku": "XFC-ST-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 19900,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T07:57:30.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Standard-Shaped-ST-Style-Electric-Guitar-Hard-Case-Black-XFC-ST-BLK_27474857-93e4-4ee8-8198-e1b6f564e201.jpg?v=1680241157",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 158646,
+        "sha256": "598f9a87c2c68afd0fa54727a301d6e2142ade34ea27aea358e3621d2e52f6e4"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-045-crossfire-standard-shaped-st-style-electric-guitar-hard-case-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-045-crossfire-standard-shaped-st-style-electric-guitar-hard-case-black",
+        "rightsSnapshotId": "raw-rights-jade-045-crossfire-standard-shaped-st-style-electric-guitar-hard-case-black",
+        "procurementSnapshotId": "raw-procurement-jade-045-crossfire-standard-shaped-st-style-electric-guitar-hard-case-black",
+        "visualSnapshotId": "visual-jade-045-crossfire-standard-shaped-st-style-electric-guitar-hard-case-black",
+        "visualImageSha256": "598f9a87c2c68afd0fa54727a301d6e2142ade34ea27aea358e3621d2e52f6e4"
       },
       "decision": "accepted",
       "rejectionReasons": []
