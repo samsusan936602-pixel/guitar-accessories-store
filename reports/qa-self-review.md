@@ -144,3 +144,64 @@ The combined visual comparison passed with no actionable P0/P1/P2 mismatch. Typo
 - Test configuration: add an explicit named `chromium` project only if the team wants the implementation-plan command to run verbatim.
 
 **Contract SHA256**: `CE9A9A3DAD73C4AE89A78BC91A5709952038E2530481467BDC654C140B6E4263` (unchanged)
+
+---
+
+## Final real-product catalog QA — 2026-07-19
+
+**Reviewed commit**: `dd7582303728fa437ee3b4158540d4f7d73188e3`
+
+**Working directory**: `D:\codex-project\web12`
+
+**Timestamp**: `2026-07-19T17:25:45+08:00`
+
+**Result**: `PASS_WITH_CONCERNS`
+
+The real-product catalog integration gate passes. The overall project retains
+`PASS_WITH_CONCERNS` because the previously documented rate-limiting and
+server-side JWT revocation concerns are outside this catalog change.
+
+### Catalog evidence
+
+| Check | Verified result |
+|---|---|
+| Formal products | 101 active products, 101 exact-SKU variants, USD |
+| Category distribution | guitar-strings 20; picks 20; capos 20; metronomes 20; cases-storage 21 |
+| Product-image identity | 101 unique HTTPS image URLs; 0 duplicate URLs |
+| Placeholder scan | 0 URLs matching placeholder/placehold/generated/AI-generated/Unsplash markers |
+| Real-photo evidence gate | 101 accepted candidates; 101 `verified-photograph` visual decisions; 0 accepted candidates without that decision |
+| Attribution manifest | 101 entries in `data/products/image-attributions.json`; all 101 product image URLs map to a populated author, license, HTTPS license URL, HTTPS source page, and changes notice |
+| Evidence validator | 103 candidates inspected; 101 accepted, 2 rejected; 101 unique accepted products; import gate passed |
+
+The evidence gate verifies the recorded acquisition evidence and review
+decisions. It does not claim that QA independently re-photographed or manually
+opened every source image during this final pass.
+
+### Database and live API consistency
+
+| Surface | Products | Variants | Category counts |
+|---|---:|---:|---|
+| Formal JSON | 101 | 101 | 20 / 20 / 20 / 20 / 21 |
+| PostgreSQL active rows | 101 | 101 | 20 / 20 / 20 / 20 / 21 |
+| `GET /api/products` | total 101 | returned variants present | category queries returned 20 / 20 / 20 / 20 / 21 |
+
+The live API checks used `http://localhost:3199`. Each category request returned
+`ok: true`, and its item count matched its reported total.
+
+### Fresh command evidence
+
+| Command | Exit code | Result |
+|---|---:|---|
+| `npx tsx scripts/import-official-product-audit-validate.ts` with `OFFICIAL_AUDIT_DIR=data/products/open-license-candidates` | 0 | PASS; import gate true, 101 unique accepted products |
+| `npx tsx scripts/import-products.ts --dry-run` | 0 | PASS; 101 products, 101 variants, expected category distribution |
+| PostgreSQL read-only count queries through `docker exec web12-postgres psql` | 0 | PASS; 101 active products, 101 active-product variants |
+| Live `/api/products` total and five category queries | 0 | PASS; total and per-category counts match JSON and DB |
+| `npm test` | 0 | PASS; 2 files, 26/26 tests |
+| `npm run typecheck` | 0 | PASS |
+| `npm run build` | 0 | PASS; 32 routes generated, including `/image-credits` |
+
+### Final catalog decision
+
+`PASS`: the formal 101-product real-photo catalog, attribution manifest,
+database state, and product API counts are mutually consistent. No deployment
+action was performed by QA.
