@@ -172,12 +172,36 @@ const incrementalSeeds = [
   jadeSeed("jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black", "cases-storage", "Fretz Shaped Dreadnought Acoustic Guitar Polyfoam Case (Black)", "GC-A14P-BLK", 14995, "https://www.jademcaustralia.com.au/products/fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Shaped-Dreadnought-Acoustic-Guitar-Polyfoam-Case-Black-GC-A14P-BLK_d8771001-84c4-4bf7-b56d-3e0f4f9f6ac8.jpg?v=1680243238", "Multiple photographic views show fabric weave, zipper seams, handle hardware, padded interior, and natural depth."),
   jadeSeed("jade-066-fretz-rectangular-electric-bass-guitar-polyfoam-case-black", "cases-storage", "Fretz Rectangular Electric Bass Guitar Polyfoam Case (Black)", "GC-B14P-BLK", 16900, "https://www.jademcaustralia.com.au/products/fretz-rectangular-electric-bass-guitar-polyfoam-case-black", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Rectangular-Electric-Bass-Guitar-Polyfoam-Case-Black-GC-B14P-BLK_71c98187-25fa-45fd-a34b-67cc02a6f2dc.jpg?v=1680242912", "Multiple photographic views show fabric weave, zipper seams, handle hardware, padded interior, and natural depth."),
   jadeSeed("jade-067-fretz-rectangular-electric-guitar-polyfoam-case-black", "cases-storage", "Fretz Rectangular Electric Guitar Polyfoam Case (Black)", "GC-E14P-BLK", 14995, "https://www.jademcaustralia.com.au/products/fretz-rectangular-electric-guitar-polyfoam-case-black", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Rectangular-Electric-Guitar-Polyfoam-Case-Black-GC-E14P-BLK_299de7d8-cbc4-482e-a423-b2d88d1e616d.jpg?v=1680243085", "Multiple photographic views show fabric weave, zipper seams, handle hardware, padded interior, and natural depth."),
-  jadeSeed("jade-068-fretz-heavy-duty-self-locking-tripod-guitar-stand-black", "cases-storage", "Fretz Heavy Duty Self-Locking Tripod Guitar Stand (Black)", "FGS-33-BLK", 5995, "https://www.jademcaustralia.com.au/products/fretz-heavy-duty-self-locking-yoke-tripod-guitar-stand", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Heavy-Duty-Self-Locking-Tripod-Guitar-Stand-Black-FGS-33-BLK_9d84d9b1-c320-4c42-9d79-b276b8fc33a2.jpg?v=1680244721", "The complete stand shows photographic tube texture, locking-yoke hardware, rubber pads, and natural edge highlights."),
-  jadeSeed("jade-073-fretz-short-self-securing-wall-mounted-guitar-hanger-black", "cases-storage", "Fretz Short Self-Securing Wall-Mounted Guitar Hanger (Black)", "FGH-01SWY-BLK", 2295, "https://www.jademcaustralia.com.au/products/fretz-short-wall-mounted-guitar-hanger-black", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Short-Self-Securing-Wall-Mounted-Guitar-Hanger-Black-FGH-01SWY-BLK_45586621-a7d4-4c68-a9b6-d0021c71e541.jpg?v=1680241088", "The complete hanger shows photographic molded texture, fastener detail, padded arms, and natural shadows."),
-  jadeSeed("jade-077-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-natural", "cases-storage", "Fretz 'Woodie 1' Wooden Folding Acoustic Guitar Stand (Natural)", "GS-FWA1-NAT", 4995, "https://www.jademcaustralia.com.au/products/fretz-woodie-1-wooden-folding-acoustic-guitar-stand-natural", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-1-Wooden-Folding-Acoustic-Guitar-Stand-Natural-GS-FWA1-NAT_a4ac5d39-e0e0-40a6-a741-e157d0421b58.jpg?v=1680244080", "The complete folding stand shows photographic wood grain, hinge hardware, padded supports, and natural edge shadows."),
-  jadeSeed("jade-078-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-wine-red-stain", "cases-storage", "Fretz 'Woodie 1' Wooden Folding Acoustic Guitar Stand (Wine Red Stain)", "GS-FWA1-STN", 4995, "https://www.jademcaustralia.com.au/products/fretz-woodie-1-wooden-folding-acoustic-guitar-stand-wine-red-stain", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-1-Wooden-Folding-Acoustic-Guitar-Stand-Wine-Red-Stain-GS-FWA1-STN_96ebbe0f-cf7b-4aad-919a-0e38e9205860.jpg?v=1680241248", "The complete folding stand shows photographic stained wood grain, hinge hardware, padded supports, and natural edge shadows."),
-  jadeSeed("jade-079-fretz-woodie-2-wooden-folding-electric-guitar-stand-black", "cases-storage", "Fretz 'Woodie 2' Wooden Folding Electric Guitar Stand (Black)", "GS-FWE2-BLK", 4995, "https://www.jademcaustralia.com.au/products/fretz-woodie-2-wooden-folding-electric-guitar-stand-black", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-2-Wooden-Folding-Electric-Guitar-Stand-Black-GS-FWE2-BLK_c62afb0c-658b-4eab-a781-e70a4b12d9a0.jpg?v=1680243617", "The complete folding stand shows photographic finish texture, hinge hardware, padded supports, and natural edge shadows."),
-  jadeSeed("jade-080-fretz-woodie-2-wooden-folding-electric-guitar-stand-blue", "cases-storage", "Fretz 'Woodie 2' Wooden Folding Electric Guitar Stand (Blue)", "GS-FWE2-BLU", 4995, "https://www.jademcaustralia.com.au/products/fretz-woodie-2-wooden-folding-electric-guitar-stand-blue", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-2-Wooden-Folding-Electric-Guitar-Stand-Blue-GS-FWE2-BLU_6a64514b-a455-4ff7-b06d-5f2e657cab65.jpg?v=1680243612", "The complete folding stand shows photographic blue finish variation, hinge hardware, padded supports, and natural edge shadows."),
+  {
+    auditId: "open-korg-tm-40", category: "metronomes", brand: "Korg", productName: "TM-40 Tuner and Metronome", modelOrSku: "TM-40", importSku: "TM-40", sourceSku: "4959112033627", sitePriceMinor: 3915, siteStock: 20, supplier: "Open-license evidence: Korg TM-40",
+    imagePath: ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-korg-tm40.jpg", imageSource: "https://upload.wikimedia.org/wikipedia/commons/8/80/Korg_TM-40_metronome.jpg", filePage: "https://commons.wikimedia.org/wiki/File:Korg_TM-40_metronome.jpg", purchaseUrl: "https://musicmart.biz/korg-tm-40-large-display-digital-tuner-and-metronome.html",
+    rightsCache: "tm40-commons", retailCache: "tm40-retail", robotsCache: "commons-robots", procurementRobotsCache: "musicmart-robots", retailParser: "musicmart-bigcommerce", rightsType: "commons-cc0", rightsScope: "public-domain", rightsNeedles: ["fileinfotpl&#95;aut", "CC0 1.0 Universal Public Domain Dedication", "licensetpl&#95;short"], retailNeedles: ['"sku": "4959112033627"', '"price": "39.15"', '"availability" : "https://schema.org/InStock"'], imageCapturedAt: "2026-07-19T08:40:00.000Z", visual: "The complete grey TM-40 is shown with its KORG and TM-40 markings, LCD, buttons, speaker grille, molded texture, and natural shadows visible.", description: "Combined chromatic tuner and digital metronome with a large display.",
+  },
+  {
+    auditId: "open-korg-ma-30", category: "metronomes", brand: "Korg", productName: "MA-30 Solo Digital Metronome", modelOrSku: "MA-30", importSku: "MA-30", sourceSku: "MA-30", sitePriceMinor: 2500, siteStock: 10, supplier: "Open-license evidence: Korg MA-30",
+    imagePath: ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-korg-ma30.jpg", imageSource: "https://upload.wikimedia.org/wikipedia/commons/6/66/Digital_metronome_2.jpg", filePage: "https://commons.wikimedia.org/wiki/File:Digital_metronome_2.jpg", purchaseUrl: "https://reverb.com/en-fr/item/67108277-korg-ma-30-solo-metronome",
+    rightsCache: "korgma30-commons", retailCache: "korgma30-retail", robotsCache: "commons-robots", procurementRobotsCache: "reverb-robots", retailParser: "reverb-schema", rightsType: "commons-template-license", rightsNeedles: ["fileinfotpl&#95;aut", "licensetpl&#95;link", "licensetpl&#95;short"], retailNeedles: ["<title>Korg MA-30 Solo Metronome", 'itemProp="availability" content="https://schema.org/InStock"', 'itemProp="price" content="25.00"'], imageCapturedAt: "2026-07-19T08:40:00.000Z", visual: "The complete blue MA-30 is shown with KORG and MA-30 markings, LCD pendulum, controls, speaker grille, and natural surface highlights visible.", description: "Compact digital metronome with rhythm patterns, reference pitches, and headphone output.",
+  },
+  {
+    auditId: "open-seiko-sq50", category: "metronomes", brand: "Seiko", productName: "SQ50 Quartz Metronome", modelOrSku: "SQ50", importSku: "SQ50", sourceSku: "SQ50", sitePriceMinor: 5900, siteStock: 14, supplier: "Open-license evidence: Seiko SQ50",
+    imagePath: ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-seiko-sq50.jpg", imageSource: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Metronom_SQ50_firmy_Seiko.jpg", filePage: "https://commons.wikimedia.org/wiki/File:Metronom_SQ50_firmy_Seiko.jpg", purchaseUrl: "https://www.tapestrymusic.com/p-335-seiko-sq50-metronome.aspx",
+    rightsCache: "sq50-commons", retailCache: "sq50-retail", robotsCache: "commons-robots", procurementRobotsCache: "tapestry-robots", retailParser: "tapestry-product", rightsType: "commons-template-license", rightsNeedles: ["fileinfotpl&#95;aut", "licensetpl&#95;link", "licensetpl&#95;short"], retailNeedles: ["<title>Seiko SQ50 Metronome", "<span>Model #: </span><span>SQ50</span>", '<meta itemprop="price" content="59.0000"', "> In Stock"], imageCapturedAt: "2026-07-19T08:40:00.000Z", visual: "The complete black SQ50 is shown with its SEIKO label, rotary tempo dial, LED, switches, volume control, and natural highlights visible.", description: "Quartz metronome with rotary tempo dial, selectable click tones, reference pitches, and headphone jack.",
+  },
+  {
+    auditId: "open-wittner-832", category: "metronomes", brand: "Wittner", productName: "Taktell Piccolo 832 Metronome, Ivory", modelOrSku: "832", importSku: "832", sourceSku: "Piccolo 832", sitePriceMinor: 4700, siteStock: 12, supplier: "Open-license evidence: Wittner 832",
+    imagePath: ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-wittner-832.jpg", imageSource: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Taktell_Piccolo_Metronoom.jpg", filePage: "https://commons.wikimedia.org/wiki/File:Taktell_Piccolo_Metronoom.jpg", purchaseUrl: "https://www.thomannmusic.com/wittner_piccolo_832_metronom.htm",
+    rightsCache: "wittner832-commons", retailCache: "wittner832-retail", robotsCache: "commons-robots", procurementRobotsCache: "thomann-robots", retailParser: "thomann-live", rightsNeedles: ["fileinfotpl&#95;aut", "rlicense-declaration", "licensetpl&#95;short"], retailNeedles: ["<title>Wittner Metronome Piccolo 832 Ivory", 'tho.bootstrapModule(\'prod.paypalBanner\', ["47.0000","USD"', "fx-availability--in-stock"], imageCapturedAt: "2026-07-19T08:40:00.000Z", visual: "The complete ivory Taktell Piccolo body is shown with its Wittner dial, pendulum, winding key, molded case texture, and natural shadows visible.", description: "Compact mechanical pendulum metronome in ivory, model 832.",
+  },
+  {
+    auditId: "open-wittner-836", category: "metronomes", brand: "Wittner", productName: "Taktell 836 Piccolo Metronome, Black", modelOrSku: "836", importSku: "836", sourceSku: "500092", sitePriceMinor: 6999, siteStock: 12, supplier: "Open-license evidence: Wittner 836",
+    imagePath: ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-wittner-836.jpg", imageSource: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Metronome_Wittner_Taktell.jpg", filePage: "https://commons.wikimedia.org/wiki/File:Metronome_Wittner_Taktell.jpg", purchaseUrl: "https://www.westmusic.com/wittner-taktell-836-piccolo-metronome-black-500092",
+    rightsCache: "wittner836-commons", retailCache: "wittner836-retail", robotsCache: "commons-robots", procurementRobotsCache: "westmusic-robots", retailParser: "westmusic-product", rightsType: "commons-cc0", rightsScope: "public-domain", rightsNeedles: ["fileinfotpl&#95;aut", "CC0 1.0 Universal Public Domain Dedication", "licensetpl&#95;short"], retailNeedles: ['item_id":"500092","price":69.99', 'item_stock_status":"In stock"', 'data-th="Model&#x20;Number">836_28380'], imageCapturedAt: "2026-07-19T08:40:00.000Z", visual: "The complete black Taktell Piccolo body is shown with its Wittner dial, pendulum, winding key, glossy case reflections, and natural shadows visible.", description: "Compact mechanical pendulum metronome in black, model 836.",
+  },
+  {
+    auditId: "open-wittner-qm2", category: "metronomes", brand: "Wittner", productName: "QM2 Electronic Metronome, Black", modelOrSku: "QM2-861161", importSku: "QM2-861161", sourceSku: "QM2", sitePriceMinor: 5100, siteStock: 12, supplier: "Open-license evidence: Wittner QM2",
+    imagePath: ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-wittner-qm2.jpg", imageSource: "https://upload.wikimedia.org/wikipedia/commons/0/07/Electronic-metronome.jpg", filePage: "https://commons.wikimedia.org/wiki/File:Electronic-metronome.jpg", purchaseUrl: "https://www.thomann.co.uk/wittner_qm2_metronom.htm",
+    rightsCache: "wittnerqm2-commons", retailCache: "wittnerqm2-retail", robotsCache: "commons-robots", procurementRobotsCache: "thomann-uk-robots", retailParser: "thomann-live", rightsNeedles: ["fileinfotpl&#95;aut", "rlicense-declaration", "licensetpl&#95;short"], retailNeedles: ["<title>Wittner QM2 Metronome Black", 'tho.bootstrapModule(\'prod.paypalBanner\', ["51.0000","GBP"', "fx-availability--in-stock"], imageCapturedAt: "2026-07-19T08:40:00.000Z", visual: "The complete black QM2 is shown with its printed Wittner QM2 label, rotary tempo dial, switches, speaker grille, casing texture, and natural shadows visible.", description: "Compact electronic metronome with rotary tempo control, LED indication, reference tone, and earphone output.",
+  },
   {
     auditId: "open-boss-tu-80",
     category: "metronomes",
@@ -486,6 +510,42 @@ function parseRights(seed, rawHtml: string) {
   if (!authorCell) throw new Error("Commons Author cell was not parsed");
   const author = decodeHtml(authorCell);
   const text = decodeHtml(rawHtml);
+  if (seed.rightsType === "commons-cc0") {
+    const exactQuote = "CC0 1.0 Universal Public Domain Dedication";
+    if (!text.includes(exactQuote)) {
+      throw new Error("Commons CC0 declaration was not parsed");
+    }
+    return {
+      author,
+      license: "CC0 1.0",
+      licenseURL:
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+      exactQuote,
+    };
+  }
+  if (seed.rightsType === "commons-template-license") {
+    const license = rawHtml.match(
+      /class="licensetpl&#95;short"[^>]*>(CC BY-SA [0-9.]+)\s*<\/span>/i,
+    )?.[1];
+    const rawLicenseURL = rawHtml.match(
+      /class="licensetpl&#95;link"[^>]*>((?:https?:)?\/\/creativecommons\.org\/licenses\/by-sa\/[0-9.]+\/?)\s*<\/span>/i,
+    )?.[1];
+    const absoluteLicenseURL = rawLicenseURL?.startsWith("//")
+      ? `https:${rawLicenseURL}`
+      : rawLicenseURL?.replace(/^http:\/\//, "https://");
+    const licenseURL = absoluteLicenseURL?.endsWith("/")
+      ? absoluteLicenseURL
+      : `${absoluteLicenseURL}/`;
+    if (!license || !licenseURL) {
+      throw new Error("Commons machine-readable license template was not parsed");
+    }
+    return {
+      author,
+      license,
+      licenseURL,
+      exactQuote: license,
+    };
+  }
   if (seed.rightsType === "commons-public-domain") {
     const normalizedText = text.replace(/\s+([.,;:])/g, "$1");
     const exactQuote =
@@ -582,6 +642,105 @@ function parseRetail(seed, html: string) {
       sourceSku: model,
       amountMinor: Math.round(Number(price) * 100),
       currency: "USD",
+      availabilityStatus: "in_stock",
+    };
+  }
+  if (seed.retailParser === "musicmart-bigcommerce") {
+    const sourceSku = html.match(/"sku":\s*"([^"]+)"/i)?.[1];
+    const price = html.match(/"price":\s*"([0-9.]+)"/i)?.[1];
+    const currency = html.match(
+      /property="product:price:currency" content="([A-Z]{3})"/i,
+    )?.[1];
+    const inStock =
+      /property="og:availability" content="instock"/i.test(html) &&
+      /schema\.org\/InStock/i.test(html);
+    if (sourceSku !== seed.sourceSku || !price || !currency || !inStock) {
+      throw new Error("Music Mart SKU/price/stock parse failed");
+    }
+    return {
+      sourceSku,
+      amountMinor: Math.round(Number(price) * 100),
+      currency,
+      availabilityStatus: "in_stock",
+    };
+  }
+  if (seed.retailParser === "reverb-schema") {
+    const title = decodeHtml(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? "");
+    const price = html.match(/itemProp="price" content="([0-9.]+)"/i)?.[1];
+    const currency = html.match(
+      /itemProp="priceCurrency" content="([A-Z]{3})"/i,
+    )?.[1];
+    const inStock =
+      /itemProp="availability" content="https:\/\/schema\.org\/InStock"/i.test(
+        html,
+      );
+    if (!title.includes(seed.sourceSku) || !price || !currency || !inStock) {
+      throw new Error("Reverb title/price/stock parse failed");
+    }
+    return {
+      sourceSku: seed.sourceSku,
+      amountMinor: Math.round(Number(price) * 100),
+      currency,
+      availabilityStatus: "in_stock",
+    };
+  }
+  if (seed.retailParser === "tapestry-product") {
+    const title = decodeHtml(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? "");
+    const model = html.match(
+      /<span>Model #:\s*<\/span><span>([^<]+)<\/span>/i,
+    )?.[1];
+    const price = html.match(
+      /<meta itemprop="price" content="([0-9.]+)"\s*\/>/i,
+    )?.[1];
+    const inStock = />\s*In Stock\s*</i.test(html);
+    if (
+      !title.includes(seed.sourceSku) ||
+      model !== seed.sourceSku ||
+      !price ||
+      !inStock
+    ) {
+      throw new Error("Tapestry model/price/stock parse failed");
+    }
+    return {
+      sourceSku: model,
+      amountMinor: Math.round(Number(price) * 100),
+      currency: "CAD",
+      availabilityStatus: "in_stock",
+    };
+  }
+  if (seed.retailParser === "westmusic-product") {
+    const price = html.match(
+      /property="product:price:amount" content="([0-9.]+)"/i,
+    )?.[1];
+    const model = html.match(
+      /data-th="Model&#x20;Number">([^<]+)<\/td>/i,
+    )?.[1];
+    const inStock =
+      html.includes(`item_id":"${seed.sourceSku}"`) &&
+      /item_stock_status":"In stock"/i.test(html);
+    if (!price || model !== "836_28380" || !inStock) {
+      throw new Error("West Music model/price/stock parse failed");
+    }
+    return {
+      sourceSku: seed.sourceSku,
+      amountMinor: Math.round(Number(price) * 100),
+      currency: "USD",
+      availabilityStatus: "in_stock",
+    };
+  }
+  if (seed.retailParser === "thomann-live") {
+    const title = decodeHtml(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? "");
+    const offer = html.match(
+      /tho\.bootstrapModule\('prod\.paypalBanner',\s*\["([0-9.]+)","([A-Z]{3})"/i,
+    );
+    const inStock = /fx-availability--in-stock/i.test(html);
+    if (!title.includes(seed.sourceSku) || !offer || !inStock) {
+      throw new Error("Thomann live title/price/stock parse failed");
+    }
+    return {
+      sourceSku: seed.sourceSku,
+      amountMinor: Math.round(Number(offer[1]) * 100),
+      currency: offer[2],
       availabilityStatus: "in_stock",
     };
   }

@@ -1824,122 +1824,122 @@
       ]
     },
     {
-      "slug": "jade-068-fretz-heavy-duty-self-locking-tripod-guitar-stand-black",
-      "name": "Fretz Heavy Duty Self-Locking Tripod Guitar Stand (Black)",
-      "brand": "Fretz",
-      "categorySlug": "cases-storage",
-      "description": "Fretz Heavy Duty Self-Locking Tripod Guitar Stand (Black), documented by the manufacturer's Australian distributor catalog.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Heavy-Duty-Self-Locking-Tripod-Guitar-Stand-Black-FGS-33-BLK_9d84d9b1-c320-4c42-9d79-b276b8fc33a2.jpg?v=1680244721",
+      "slug": "korg-tm-40",
+      "name": "TM-40 Tuner and Metronome",
+      "brand": "Korg",
+      "categorySlug": "metronomes",
+      "description": "Combined chromatic tuner and digital metronome with a large display.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Korg_TM-40_metronome.jpg",
       "images": [
-        "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Heavy-Duty-Self-Locking-Tripod-Guitar-Stand-Black-FGS-33-BLK_9d84d9b1-c320-4c42-9d79-b276b8fc33a2.jpg?v=1680244721"
+        "https://upload.wikimedia.org/wikipedia/commons/8/80/Korg_TM-40_metronome.jpg"
       ],
       "status": "DRAFT",
       "variants": [
         {
-          "sku": "FGS-33-BLK",
-          "name": "FGS-33-BLK",
-          "priceMinor": 5995,
-          "stock": 24
+          "sku": "TM-40",
+          "name": "TM-40",
+          "priceMinor": 3915,
+          "stock": 20
         }
       ]
     },
     {
-      "slug": "jade-073-fretz-short-self-securing-wall-mounted-guitar-hanger-black",
-      "name": "Fretz Short Self-Securing Wall-Mounted Guitar Hanger (Black)",
-      "brand": "Fretz",
-      "categorySlug": "cases-storage",
-      "description": "Fretz Short Self-Securing Wall-Mounted Guitar Hanger (Black), documented by the manufacturer's Australian distributor catalog.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Short-Self-Securing-Wall-Mounted-Guitar-Hanger-Black-FGH-01SWY-BLK_45586621-a7d4-4c68-a9b6-d0021c71e541.jpg?v=1680241088",
+      "slug": "korg-ma-30",
+      "name": "MA-30 Solo Digital Metronome",
+      "brand": "Korg",
+      "categorySlug": "metronomes",
+      "description": "Compact digital metronome with rhythm patterns, reference pitches, and headphone output.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Digital_metronome_2.jpg",
       "images": [
-        "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Short-Self-Securing-Wall-Mounted-Guitar-Hanger-Black-FGH-01SWY-BLK_45586621-a7d4-4c68-a9b6-d0021c71e541.jpg?v=1680241088"
+        "https://upload.wikimedia.org/wikipedia/commons/6/66/Digital_metronome_2.jpg"
       ],
       "status": "DRAFT",
       "variants": [
         {
-          "sku": "FGH-01SWY-BLK",
-          "name": "FGH-01SWY-BLK",
-          "priceMinor": 2295,
-          "stock": 24
+          "sku": "MA-30",
+          "name": "MA-30",
+          "priceMinor": 2500,
+          "stock": 10
         }
       ]
     },
     {
-      "slug": "jade-077-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-natural",
-      "name": "Fretz 'Woodie 1' Wooden Folding Acoustic Guitar Stand (Natural)",
-      "brand": "Fretz",
-      "categorySlug": "cases-storage",
-      "description": "Fretz 'Woodie 1' Wooden Folding Acoustic Guitar Stand (Natural), documented by the manufacturer's Australian distributor catalog.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-1-Wooden-Folding-Acoustic-Guitar-Stand-Natural-GS-FWA1-NAT_a4ac5d39-e0e0-40a6-a741-e157d0421b58.jpg?v=1680244080",
+      "slug": "seiko-sq50",
+      "name": "SQ50 Quartz Metronome",
+      "brand": "Seiko",
+      "categorySlug": "metronomes",
+      "description": "Quartz metronome with rotary tempo dial, selectable click tones, reference pitches, and headphone jack.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Metronom_SQ50_firmy_Seiko.jpg",
       "images": [
-        "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-1-Wooden-Folding-Acoustic-Guitar-Stand-Natural-GS-FWA1-NAT_a4ac5d39-e0e0-40a6-a741-e157d0421b58.jpg?v=1680244080"
+        "https://upload.wikimedia.org/wikipedia/commons/a/a4/Metronom_SQ50_firmy_Seiko.jpg"
       ],
       "status": "DRAFT",
       "variants": [
         {
-          "sku": "GS-FWA1-NAT",
-          "name": "GS-FWA1-NAT",
-          "priceMinor": 4995,
-          "stock": 24
+          "sku": "SQ50",
+          "name": "SQ50",
+          "priceMinor": 5900,
+          "stock": 14
         }
       ]
     },
     {
-      "slug": "jade-078-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-wine-red-stain",
-      "name": "Fretz 'Woodie 1' Wooden Folding Acoustic Guitar Stand (Wine Red Stain)",
-      "brand": "Fretz",
-      "categorySlug": "cases-storage",
-      "description": "Fretz 'Woodie 1' Wooden Folding Acoustic Guitar Stand (Wine Red Stain), documented by the manufacturer's Australian distributor catalog.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-1-Wooden-Folding-Acoustic-Guitar-Stand-Wine-Red-Stain-GS-FWA1-STN_96ebbe0f-cf7b-4aad-919a-0e38e9205860.jpg?v=1680241248",
+      "slug": "wittner-832",
+      "name": "Taktell Piccolo 832 Metronome, Ivory",
+      "brand": "Wittner",
+      "categorySlug": "metronomes",
+      "description": "Compact mechanical pendulum metronome in ivory, model 832.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Taktell_Piccolo_Metronoom.jpg",
       "images": [
-        "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-1-Wooden-Folding-Acoustic-Guitar-Stand-Wine-Red-Stain-GS-FWA1-STN_96ebbe0f-cf7b-4aad-919a-0e38e9205860.jpg?v=1680241248"
+        "https://upload.wikimedia.org/wikipedia/commons/e/e8/Taktell_Piccolo_Metronoom.jpg"
       ],
       "status": "DRAFT",
       "variants": [
         {
-          "sku": "GS-FWA1-STN",
-          "name": "GS-FWA1-STN",
-          "priceMinor": 4995,
-          "stock": 24
+          "sku": "832",
+          "name": "832",
+          "priceMinor": 4700,
+          "stock": 12
         }
       ]
     },
     {
-      "slug": "jade-079-fretz-woodie-2-wooden-folding-electric-guitar-stand-black",
-      "name": "Fretz 'Woodie 2' Wooden Folding Electric Guitar Stand (Black)",
-      "brand": "Fretz",
-      "categorySlug": "cases-storage",
-      "description": "Fretz 'Woodie 2' Wooden Folding Electric Guitar Stand (Black), documented by the manufacturer's Australian distributor catalog.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-2-Wooden-Folding-Electric-Guitar-Stand-Black-GS-FWE2-BLK_c62afb0c-658b-4eab-a781-e70a4b12d9a0.jpg?v=1680243617",
+      "slug": "wittner-836",
+      "name": "Taktell 836 Piccolo Metronome, Black",
+      "brand": "Wittner",
+      "categorySlug": "metronomes",
+      "description": "Compact mechanical pendulum metronome in black, model 836.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Metronome_Wittner_Taktell.jpg",
       "images": [
-        "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-2-Wooden-Folding-Electric-Guitar-Stand-Black-GS-FWE2-BLK_c62afb0c-658b-4eab-a781-e70a4b12d9a0.jpg?v=1680243617"
+        "https://upload.wikimedia.org/wikipedia/commons/b/bd/Metronome_Wittner_Taktell.jpg"
       ],
       "status": "DRAFT",
       "variants": [
         {
-          "sku": "GS-FWE2-BLK",
-          "name": "GS-FWE2-BLK",
-          "priceMinor": 4995,
-          "stock": 24
+          "sku": "836",
+          "name": "836",
+          "priceMinor": 6999,
+          "stock": 12
         }
       ]
     },
     {
-      "slug": "jade-080-fretz-woodie-2-wooden-folding-electric-guitar-stand-blue",
-      "name": "Fretz 'Woodie 2' Wooden Folding Electric Guitar Stand (Blue)",
-      "brand": "Fretz",
-      "categorySlug": "cases-storage",
-      "description": "Fretz 'Woodie 2' Wooden Folding Electric Guitar Stand (Blue), documented by the manufacturer's Australian distributor catalog.",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-2-Wooden-Folding-Electric-Guitar-Stand-Blue-GS-FWE2-BLU_6a64514b-a455-4ff7-b06d-5f2e657cab65.jpg?v=1680243612",
+      "slug": "wittner-qm2",
+      "name": "QM2 Electronic Metronome, Black",
+      "brand": "Wittner",
+      "categorySlug": "metronomes",
+      "description": "Compact electronic metronome with rotary tempo control, LED indication, reference tone, and earphone output.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Electronic-metronome.jpg",
       "images": [
-        "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Woodie-2-Wooden-Folding-Electric-Guitar-Stand-Blue-GS-FWE2-BLU_6a64514b-a455-4ff7-b06d-5f2e657cab65.jpg?v=1680243612"
+        "https://upload.wikimedia.org/wikipedia/commons/0/07/Electronic-metronome.jpg"
       ],
       "status": "DRAFT",
       "variants": [
         {
-          "sku": "GS-FWE2-BLU",
-          "name": "GS-FWE2-BLU",
-          "priceMinor": 4995,
-          "stock": 24
+          "sku": "QM2-861161",
+          "name": "QM2-861161",
+          "priceMinor": 5100,
+          "stock": 12
         }
       ]
     },
@@ -3666,110 +3666,110 @@
       }
     },
     {
-      "auditId": "jade-068-fretz-heavy-duty-self-locking-tripod-guitar-stand-black",
-      "importSku": "FGS-33-BLK",
+      "auditId": "open-korg-tm-40",
+      "importSku": "TM-40",
       "sitePrice": {
-        "amountMinor": 5995,
+        "amountMinor": 3915,
         "currency": "USD"
       },
       "procurement": {
-        "sourceSku": "FGS-33-BLK",
-        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-heavy-duty-self-locking-yoke-tripod-guitar-stand",
-        "observedAt": "2026-07-19T08:49:04.000Z",
+        "sourceSku": "4959112033627",
+        "purchaseUrl": "https://musicmart.biz/korg-tm-40-large-display-digital-tuner-and-metronome.html",
+        "observedAt": "2026-07-19T08:47:03.000Z",
         "availabilityStatus": "in_stock",
         "originalPrice": {
-          "amountMinor": 5995,
-          "currency": "AUD"
+          "amountMinor": 3915,
+          "currency": "USD"
         }
       }
     },
     {
-      "auditId": "jade-073-fretz-short-self-securing-wall-mounted-guitar-hanger-black",
-      "importSku": "FGH-01SWY-BLK",
+      "auditId": "open-korg-ma-30",
+      "importSku": "MA-30",
       "sitePrice": {
-        "amountMinor": 2295,
+        "amountMinor": 2500,
         "currency": "USD"
       },
       "procurement": {
-        "sourceSku": "FGH-01SWY-BLK",
-        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-short-wall-mounted-guitar-hanger-black",
-        "observedAt": "2026-07-19T08:49:06.000Z",
+        "sourceSku": "MA-30",
+        "purchaseUrl": "https://reverb.com/en-fr/item/67108277-korg-ma-30-solo-metronome",
+        "observedAt": "2026-07-19T08:47:05.000Z",
         "availabilityStatus": "in_stock",
         "originalPrice": {
-          "amountMinor": 2295,
-          "currency": "AUD"
+          "amountMinor": 2500,
+          "currency": "EUR"
         }
       }
     },
     {
-      "auditId": "jade-077-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-natural",
-      "importSku": "GS-FWA1-NAT",
+      "auditId": "open-seiko-sq50",
+      "importSku": "SQ50",
       "sitePrice": {
-        "amountMinor": 4995,
+        "amountMinor": 5900,
         "currency": "USD"
       },
       "procurement": {
-        "sourceSku": "GS-FWA1-NAT",
-        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-woodie-1-wooden-folding-acoustic-guitar-stand-natural",
-        "observedAt": "2026-07-19T08:49:07.000Z",
+        "sourceSku": "SQ50",
+        "purchaseUrl": "https://www.tapestrymusic.com/p-335-seiko-sq50-metronome.aspx",
+        "observedAt": "2026-07-19T08:47:29.000Z",
         "availabilityStatus": "in_stock",
         "originalPrice": {
-          "amountMinor": 4995,
-          "currency": "AUD"
+          "amountMinor": 5900,
+          "currency": "CAD"
         }
       }
     },
     {
-      "auditId": "jade-078-fretz-woodie-1-wooden-folding-acoustic-guitar-stand-wine-red-stain",
-      "importSku": "GS-FWA1-STN",
+      "auditId": "open-wittner-832",
+      "importSku": "832",
       "sitePrice": {
-        "amountMinor": 4995,
+        "amountMinor": 4700,
         "currency": "USD"
       },
       "procurement": {
-        "sourceSku": "GS-FWA1-STN",
-        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-woodie-1-wooden-folding-acoustic-guitar-stand-wine-red-stain",
-        "observedAt": "2026-07-19T08:49:09.000Z",
+        "sourceSku": "Piccolo 832",
+        "purchaseUrl": "https://www.thomannmusic.com/wittner_piccolo_832_metronom.htm",
+        "observedAt": "2026-07-19T08:47:31.000Z",
         "availabilityStatus": "in_stock",
         "originalPrice": {
-          "amountMinor": 4995,
-          "currency": "AUD"
+          "amountMinor": 4700,
+          "currency": "USD"
         }
       }
     },
     {
-      "auditId": "jade-079-fretz-woodie-2-wooden-folding-electric-guitar-stand-black",
-      "importSku": "GS-FWE2-BLK",
+      "auditId": "open-wittner-836",
+      "importSku": "836",
       "sitePrice": {
-        "amountMinor": 4995,
+        "amountMinor": 6999,
         "currency": "USD"
       },
       "procurement": {
-        "sourceSku": "GS-FWE2-BLK",
-        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-woodie-2-wooden-folding-electric-guitar-stand-black",
-        "observedAt": "2026-07-19T08:49:11.000Z",
+        "sourceSku": "500092",
+        "purchaseUrl": "https://www.westmusic.com/wittner-taktell-836-piccolo-metronome-black-500092",
+        "observedAt": "2026-07-19T08:47:34.000Z",
         "availabilityStatus": "in_stock",
         "originalPrice": {
-          "amountMinor": 4995,
-          "currency": "AUD"
+          "amountMinor": 6999,
+          "currency": "USD"
         }
       }
     },
     {
-      "auditId": "jade-080-fretz-woodie-2-wooden-folding-electric-guitar-stand-blue",
-      "importSku": "GS-FWE2-BLU",
+      "auditId": "open-wittner-qm2",
+      "importSku": "QM2-861161",
       "sitePrice": {
-        "amountMinor": 4995,
+        "amountMinor": 5100,
         "currency": "USD"
       },
       "procurement": {
-        "sourceSku": "GS-FWE2-BLU",
-        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-woodie-2-wooden-folding-electric-guitar-stand-blue",
-        "observedAt": "2026-07-19T08:49:12.000Z",
+        "sourceSku": "QM2",
+        "purchaseUrl": "https://www.thomann.co.uk/wittner_qm2_metronom.htm",
+        "observedAt": "2026-07-19T08:47:36.000Z",
         "availabilityStatus": "in_stock",
         "originalPrice": {
-          "amountMinor": 4995,
-          "currency": "AUD"
+          "amountMinor": 5100,
+          "currency": "GBP"
         }
       }
     },

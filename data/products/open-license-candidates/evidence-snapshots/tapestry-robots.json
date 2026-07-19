@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "url": "https://www.tapestrymusic.com/robots.txt",
+  "httpStatus": 200,
+  "headers": {
+    "content-type": "text/plain",
+    "date": "Sun, 19 Jul 2026 08:46:59 GMT",
+    "last-modified": "Wed, 29 May 2024 22:41:02 GMT",
+    "etag": "\"f6499f4819b2da1:0\"",
+    "cache-control": "max-age=2073600"
+  },
+  "fetchedAt": "2026-07-19T08:46:59.000Z",
+  "body": "User-agent: *\r\nCrawl-delay: 2\r\n\r\nUser-agent: GPTBot\r\nCrawl-delay: 5\r\n\r\nDisallow: /account/\r\nDisallow: /captcha/\r\nDisallow: /checkout/\r\nDisallow: /checkoutaccount/\r\nDisallow: /checkoutaddress/\r\nDisallow: /checkoutamazonpayments/\r\nDisallow: /checkoutcart/\r\nDisallow: /checkoutconfirmation/\r\nDisallow: /checkoutcreditcard/\r\nDisallow: /checkoutdebugrealtimeshipping/\r\nDisallow: /checkoutgiftcardentry/\r\nDisallow: /checkoutgiftcardsetup/\r\nDisallow: /checkoutmicropay/\r\nDisallow: /checkoutordernotes/\r\nDisallow: /checkoutorderoption/\r\nDisallow: /checkoutordersummary/\r\nDisallow: /checkoutpaymentmethod/\r\nDisallow: /checkoutpromotions/\r\nDisallow: /checkoutpurchaseorder/\r\nDisallow: /checkoutshippingestimate/\r\nDisallow: /checkoutshippingmethod/\r\nDisallow: /customer/\r\nDisallow: /descriptions/\r\nDisallow: /download/\r\nDisallow: /error/\r\nDisallow: /image/popup/\r\nDisallow: /minicart/\r\nDisallow: /notice/\r\nDisallow: /orderdownloads/\r\nDisallow: /paypalnotifications/\r\nDisallow: /paypalpaymentsadvanced/\r\nDisallow: /preview/\r\nDisallow: /product/emailproduct\r\nDisallow: /rating/\r\nDisallow: /recurringorder/\r\nDisallow: /rss/\r\nDisallow: /sessiontimeout/\r\nDisallow: /shoppingcart/\r\nDisallow: /sitedisclaimer/\r\nDisallow: /wallet/\r\nDisallow: /xmlpackages/\r\n\r\nDisallow: /addtocart.aspx\r\nDisallow: /authnetpost.aspx\r\nDisallow: /createaccount.aspx\r\nDisallow: /editaddressrecurring.aspx\r\nDisallow: /emailproduct.aspx\r\nDisallow: /invalidrequest.aspx\r\nDisallow: /pagenotfound.aspx\r\nDisallow: /paypalembeddedcheckoutok.aspx\r\nDisallow: /paypalnotification.aspx\r\nDisallow: /ratecomment.aspx\r\nDisallow: /rateit.aspx\r\nDisallow: /rssfeed.aspx\r\nDisallow: /setcurrency.aspx\r\nDisallow: /setlocale.aspx\r\nDisallow: /setvatsetting.aspx\r\nDisallow: /signin.aspx\r\nDisallow: /signout.aspx\r\nDisallow: /tableorder_process.aspx\r\nDisallow: /twocheckout_return.aspx\r\n\r\nDisallow: /empty.htm\r\nDisallow: /refused.htm\r\nDisallow: /search.aspx\r\nDisallow: /*?*facet*\r\nDisallow: /*?*sortby*\r\nDisallow: /*?*pageSize*\r\nDisallow: /*?*minprice*\r\nDisallow: /*?*maxprice*\r\n\r\nSitemap: https://www.tapestrymusic.com/sitemapfeed\r\n",
+  "bodySha256": "f34c11355fe492ad35f2a1e1f506467aa002ba5e7a9391a35d954956bb08103c",
+  "rawBodySha256": "f34c11355fe492ad35f2a1e1f506467aa002ba5e7a9391a35d954956bb08103c",
+  "captureMethod": "Complete public HTTP response body."
+}
