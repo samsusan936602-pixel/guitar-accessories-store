@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-07-19T08:11:35.000Z",
+  "generatedAt": "2026-07-19T08:19:20.000Z",
   "integrationRequired": true,
   "integrationNotes": [
     "Frontend integration must render or link the applicable attribution for every displayed product image.",
@@ -650,6 +650,96 @@
     {
       "auditId": "jade-210-crossfire-light-electric-guitar-strings-10-46",
       "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-Electric-Guitar-Strings-10-46-CS-EX-SL_da3bdbe3-2410-4d1c-97a5-e0abfdbcd0ba.jpg?v=1680243787",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-211-crown-traditional-metronome-light-teak",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Light-Teak-Wood-Look-Finish-CM-28-LTK_2db80e8b-65f8-4706-8f48-2b8dc249b4d0.jpg?v=1680242888",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-212-crown-traditional-metronome-white",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-White-CM-18-WHT_f1c9509b-adf5-463a-bbcd-adab663518cb.jpg?v=1680242833",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-213-crown-traditional-metronome-red",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Red-CM-18-RED_a0fce37d-7bfd-49ca-a7eb-99b17fac661f.jpg?v=1680242839",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-214-crown-traditional-metronome-transparent-purple",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Transparent-Purple-CMT-19-LPU_997a3842-0124-49ca-afac-cb83dfa50876.jpg?v=1680242846",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-215-crown-traditional-metronome-transparent-pink",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Transparent-Pink-CMT-19-LPK_b56d1756-5225-410c-bf1c-4c7d55b2b924.jpg?v=1680242883",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-216-crossfire-chromatic-tuner-digital-metronome-white",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Chromatic-Tuner-and-Digital-Metronome-White-CMT-100-WHT_fb541089-4151-4d8c-8bbc-487ab75b8852.jpg?v=1680243757",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-217-crossfire-chromatic-tuner-digital-metronome-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Chromatic-Tuner-and-Digital-Metronome-Black-CMT-100-BLK_9e11b736-5d91-4bf2-9118-879cf26256f0.jpg?v=1680243757",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-059-fretz-a-frame-folding-electric-guitar-stand-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-A-Frame-Folding-Electric-Guitar-Stand-Black-FGS-2E-BLK_856d9bce-1889-4524-bbc5-b7dcdd1684d4.jpg?v=1680243617",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-060-fretz-deluxe-classical-guitar-gig-bag-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Deluxe-Classical-Guitar-Gig-Bag-Black-FGB-C10PE-BLK_cb62e99b-8e69-499f-9dff-2e43316e35fc.jpg?v=1680240741",
+      "author": "Jade MC Australia",
+      "license": "Explicit retailer catalog syndication",
+      "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "sourcePage": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "changes": "None"
+    },
+    {
+      "auditId": "jade-061-fretz-deluxe-electric-guitar-gig-bag-black",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Deluxe-Electric-Guitar-Gig-Bag-Black-FGB-E10PE-BLK_e818feab-e0db-4f46-bb05-67b3fe298ca4.jpg?v=1680240741",
       "author": "Jade MC Australia",
       "license": "Explicit retailer catalog syndication",
       "licenseURL": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",

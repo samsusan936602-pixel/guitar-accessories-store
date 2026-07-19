@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:11:35.000Z",
+  "generatedAt": "2026-07-19T08:19:20.000Z",
   "decisions": [
     {
       "auditId": "open-korg-ma-2",
@@ -802,6 +802,116 @@
       "visualDecision": "accepted",
       "cameraOrigin": "verified-photograph",
       "observation": "The complete package shows photographic cardboard edge texture, minor bowing, print texture, and physical depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-211-crown-traditional-metronome-light-teak",
+      "sku": "CM-28-LTK",
+      "category": "metronomes",
+      "imageSha256": "14bd76b430fdb39f2d315b5fbb877a63583a2ed01b8125ddca0c1251d1d09f5c",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete mechanical metronome shows photographic wood-look variation, hardware reflections, dial detail, and edge shading.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-212-crown-traditional-metronome-white",
+      "sku": "CM-18-WHT",
+      "category": "metronomes",
+      "imageSha256": "885b8251f6516000bbda316a6056dafe16166c2f6598799250b4b427d62de248",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete mechanical metronome shows photographic hardware reflections, dial detail, surface variation, and edge shading.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-213-crown-traditional-metronome-red",
+      "sku": "CM-18-RED",
+      "category": "metronomes",
+      "imageSha256": "4b8cb07cf85d54964ba8f3851221ed0d3f4b17b3f4341bc120e3c653b2dc7f06",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete mechanical metronome shows photographic hardware reflections, dial detail, surface variation, and edge shading.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-214-crown-traditional-metronome-transparent-purple",
+      "sku": "CMT-19-LPU",
+      "category": "metronomes",
+      "imageSha256": "a5eb7be881114833f01ae9a51c93c4b1c640a61d3af747e65d5ac42bac6e133b",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete mechanical metronome shows photographic transparent casing, internal depth, hardware reflections, and edge shading.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-215-crown-traditional-metronome-transparent-pink",
+      "sku": "CMT-19-LPK",
+      "category": "metronomes",
+      "imageSha256": "afe22d4fa9ac23614cd27837c9b615f2abb1bf040a1682fa1bb49f8cb4134fff",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete mechanical metronome shows photographic transparent casing, internal depth, hardware reflections, and edge shading.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-216-crossfire-chromatic-tuner-digital-metronome-white",
+      "sku": "CMT-100-WHT",
+      "category": "metronomes",
+      "imageSha256": "2ff1bf3f186d44476247ea6c64af06e8804193f63fe6faef3835d2d1ee27ee9a",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete metronome-tuner shows photographic LCD reflections, molded controls, printed markings, and edge shading.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-217-crossfire-chromatic-tuner-digital-metronome-black",
+      "sku": "CMT-100-BLK",
+      "category": "metronomes",
+      "imageSha256": "30bfd492187ba40b85f61f2eb54ddadde3378bb72798d2b8338d35ec5dcb8887",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete metronome-tuner shows photographic LCD reflections, molded controls, printed markings, and edge shading.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-059-fretz-a-frame-folding-electric-guitar-stand-black",
+      "sku": "FGS-2E-BLK",
+      "category": "cases-storage",
+      "imageSha256": "a5f470d8b9bc691da625219b5f99d2994a31f7784a8a5711f0e401a4dfc7e3b2",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete stand shows photographic tube texture, hinge hardware, rubber pads, and natural edge highlights.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-060-fretz-deluxe-classical-guitar-gig-bag-black",
+      "sku": "FGB-C10PE-BLK",
+      "category": "cases-storage",
+      "imageSha256": "f9383ce4db0dba1a1e8c22ff2747b34b14fd138ab49302e73d704cd5ffc9eda0",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Multiple photographic views show fabric weave, zipper seams, wrinkles, and hardware highlights.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-061-fretz-deluxe-electric-guitar-gig-bag-black",
+      "sku": "FGB-E10PE-BLK",
+      "category": "cases-storage",
+      "imageSha256": "86ad7177d292c364caee21e43f6700c8d1768f9233cc22fbc21834b07072bb06",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Multiple photographic views show fabric weave, zipper seams, wrinkles, and hardware highlights.",
       "reviewedAt": "2026-07-18T19:34:53.489Z",
       "reviewer": "Product agent"
     },

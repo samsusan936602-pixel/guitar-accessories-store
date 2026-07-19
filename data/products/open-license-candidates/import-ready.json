@@ -1464,6 +1464,206 @@
       ]
     },
     {
+      "slug": "jade-211-crown-traditional-metronome-light-teak",
+      "name": "Crown Traditional Metronome (Light Teak Wood Look Finish)",
+      "brand": "Crown",
+      "categorySlug": "metronomes",
+      "description": "Crown Traditional Metronome (Light Teak Wood Look Finish), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Light-Teak-Wood-Look-Finish-CM-28-LTK_2db80e8b-65f8-4706-8f48-2b8dc249b4d0.jpg?v=1680242888",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Light-Teak-Wood-Look-Finish-CM-28-LTK_2db80e8b-65f8-4706-8f48-2b8dc249b4d0.jpg?v=1680242888"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CM-28-LTK",
+          "name": "CM-28-LTK",
+          "priceMinor": 6495,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-212-crown-traditional-metronome-white",
+      "name": "Crown Traditional Metronome (White)",
+      "brand": "Crown",
+      "categorySlug": "metronomes",
+      "description": "Crown Traditional Metronome (White), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-White-CM-18-WHT_f1c9509b-adf5-463a-bbcd-adab663518cb.jpg?v=1680242833",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-White-CM-18-WHT_f1c9509b-adf5-463a-bbcd-adab663518cb.jpg?v=1680242833"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CM-18-WHT",
+          "name": "CM-18-WHT",
+          "priceMinor": 5995,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-213-crown-traditional-metronome-red",
+      "name": "Crown Traditional Metronome (Red)",
+      "brand": "Crown",
+      "categorySlug": "metronomes",
+      "description": "Crown Traditional Metronome (Red), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Red-CM-18-RED_a0fce37d-7bfd-49ca-a7eb-99b17fac661f.jpg?v=1680242839",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Red-CM-18-RED_a0fce37d-7bfd-49ca-a7eb-99b17fac661f.jpg?v=1680242839"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CM-18-RED",
+          "name": "CM-18-RED",
+          "priceMinor": 5995,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-214-crown-traditional-metronome-transparent-purple",
+      "name": "Crown Traditional Metronome (Transparent Purple)",
+      "brand": "Crown",
+      "categorySlug": "metronomes",
+      "description": "Crown Traditional Metronome (Transparent Purple), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Transparent-Purple-CMT-19-LPU_997a3842-0124-49ca-afac-cb83dfa50876.jpg?v=1680242846",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Transparent-Purple-CMT-19-LPU_997a3842-0124-49ca-afac-cb83dfa50876.jpg?v=1680242846"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CMT-19-LPU",
+          "name": "CMT-19-LPU",
+          "priceMinor": 5995,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-215-crown-traditional-metronome-transparent-pink",
+      "name": "Crown Traditional Metronome (Transparent Pink)",
+      "brand": "Crown",
+      "categorySlug": "metronomes",
+      "description": "Crown Traditional Metronome (Transparent Pink), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Transparent-Pink-CMT-19-LPK_b56d1756-5225-410c-bf1c-4c7d55b2b924.jpg?v=1680242883",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Transparent-Pink-CMT-19-LPK_b56d1756-5225-410c-bf1c-4c7d55b2b924.jpg?v=1680242883"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CMT-19-LPK",
+          "name": "CMT-19-LPK",
+          "priceMinor": 5995,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-216-crossfire-chromatic-tuner-digital-metronome-white",
+      "name": "Crossfire Chromatic Tuner and Digital Metronome (White)",
+      "brand": "Crossfire",
+      "categorySlug": "metronomes",
+      "description": "Crossfire Chromatic Tuner and Digital Metronome (White), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Chromatic-Tuner-and-Digital-Metronome-White-CMT-100-WHT_fb541089-4151-4d8c-8bbc-487ab75b8852.jpg?v=1680243757",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Chromatic-Tuner-and-Digital-Metronome-White-CMT-100-WHT_fb541089-4151-4d8c-8bbc-487ab75b8852.jpg?v=1680243757"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CMT-100-WHT",
+          "name": "CMT-100-WHT",
+          "priceMinor": 2495,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-217-crossfire-chromatic-tuner-digital-metronome-black",
+      "name": "Crossfire Chromatic Tuner and Digital Metronome (Black)",
+      "brand": "Crossfire",
+      "categorySlug": "metronomes",
+      "description": "Crossfire Chromatic Tuner and Digital Metronome (Black), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Chromatic-Tuner-and-Digital-Metronome-Black-CMT-100-BLK_9e11b736-5d91-4bf2-9118-879cf26256f0.jpg?v=1680243757",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Chromatic-Tuner-and-Digital-Metronome-Black-CMT-100-BLK_9e11b736-5d91-4bf2-9118-879cf26256f0.jpg?v=1680243757"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CMT-100-BLK",
+          "name": "CMT-100-BLK",
+          "priceMinor": 2495,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-059-fretz-a-frame-folding-electric-guitar-stand-black",
+      "name": "Fretz A-Frame Folding Electric Guitar Stand (Black)",
+      "brand": "Fretz",
+      "categorySlug": "cases-storage",
+      "description": "Fretz A-Frame Folding Electric Guitar Stand (Black), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-A-Frame-Folding-Electric-Guitar-Stand-Black-FGS-2E-BLK_856d9bce-1889-4524-bbc5-b7dcdd1684d4.jpg?v=1680243617",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-A-Frame-Folding-Electric-Guitar-Stand-Black-FGS-2E-BLK_856d9bce-1889-4524-bbc5-b7dcdd1684d4.jpg?v=1680243617"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "FGS-2E-BLK",
+          "name": "FGS-2E-BLK",
+          "priceMinor": 3295,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-060-fretz-deluxe-classical-guitar-gig-bag-black",
+      "name": "Fretz Deluxe Classical Guitar Gig Bag (Black)",
+      "brand": "Fretz",
+      "categorySlug": "cases-storage",
+      "description": "Fretz Deluxe Classical Guitar Gig Bag (Black), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Deluxe-Classical-Guitar-Gig-Bag-Black-FGB-C10PE-BLK_cb62e99b-8e69-499f-9dff-2e43316e35fc.jpg?v=1680240741",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Deluxe-Classical-Guitar-Gig-Bag-Black-FGB-C10PE-BLK_cb62e99b-8e69-499f-9dff-2e43316e35fc.jpg?v=1680240741"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "FGB-C10PE-BLK",
+          "name": "FGB-C10PE-BLK",
+          "priceMinor": 4995,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-061-fretz-deluxe-electric-guitar-gig-bag-black",
+      "name": "Fretz Deluxe Electric Guitar Gig Bag (Black)",
+      "brand": "Fretz",
+      "categorySlug": "cases-storage",
+      "description": "Fretz Deluxe Electric Guitar Gig Bag (Black), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Deluxe-Electric-Guitar-Gig-Bag-Black-FGB-E10PE-BLK_e818feab-e0db-4f46-bb05-67b3fe298ca4.jpg?v=1680240741",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Deluxe-Electric-Guitar-Gig-Bag-Black-FGB-E10PE-BLK_e818feab-e0db-4f46-bb05-67b3fe298ca4.jpg?v=1680240741"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "FGB-E10PE-BLK",
+          "name": "FGB-E10PE-BLK",
+          "priceMinor": 4995,
+          "stock": 24
+        }
+      ]
+    },
+    {
       "slug": "kyser-kg6b",
       "name": "Quick-Change Guitar Capo, Black",
       "brand": "Kyser",
@@ -2777,6 +2977,186 @@
         "availabilityStatus": "in_stock",
         "originalPrice": {
           "amountMinor": 1095,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-211-crown-traditional-metronome-light-teak",
+      "importSku": "CM-28-LTK",
+      "sitePrice": {
+        "amountMinor": 6495,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CM-28-LTK",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crown-traditional-metronome-light-teak-wood-look-finish",
+        "observedAt": "2026-07-19T08:18:47.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 6495,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-212-crown-traditional-metronome-white",
+      "importSku": "CM-18-WHT",
+      "sitePrice": {
+        "amountMinor": 5995,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CM-18-WHT",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crown-traditional-metronome-white",
+        "observedAt": "2026-07-19T08:18:51.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 5995,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-213-crown-traditional-metronome-red",
+      "importSku": "CM-18-RED",
+      "sitePrice": {
+        "amountMinor": 5995,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CM-18-RED",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crown-traditional-metronome-red",
+        "observedAt": "2026-07-19T08:18:58.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 5995,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-214-crown-traditional-metronome-transparent-purple",
+      "importSku": "CMT-19-LPU",
+      "sitePrice": {
+        "amountMinor": 5995,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CMT-19-LPU",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crown-traditional-metronome-transparent-purple",
+        "observedAt": "2026-07-19T08:19:01.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 5995,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-215-crown-traditional-metronome-transparent-pink",
+      "importSku": "CMT-19-LPK",
+      "sitePrice": {
+        "amountMinor": 5995,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CMT-19-LPK",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crown-traditional-metronome-transparent-pink",
+        "observedAt": "2026-07-19T08:19:04.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 5995,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-216-crossfire-chromatic-tuner-digital-metronome-white",
+      "importSku": "CMT-100-WHT",
+      "sitePrice": {
+        "amountMinor": 2495,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CMT-100-WHT",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-digital-metronome-chromatic-tuner-white",
+        "observedAt": "2026-07-19T08:19:08.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 2495,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-217-crossfire-chromatic-tuner-digital-metronome-black",
+      "importSku": "CMT-100-BLK",
+      "sitePrice": {
+        "amountMinor": 2495,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CMT-100-BLK",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-digital-metronome-chromatic-tuner-black",
+        "observedAt": "2026-07-19T08:19:12.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 2495,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-059-fretz-a-frame-folding-electric-guitar-stand-black",
+      "importSku": "FGS-2E-BLK",
+      "sitePrice": {
+        "amountMinor": 3295,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "FGS-2E-BLK",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-a-frame-folding-electric-guitar-stand-black",
+        "observedAt": "2026-07-19T08:19:14.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 3295,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-060-fretz-deluxe-classical-guitar-gig-bag-black",
+      "importSku": "FGB-C10PE-BLK",
+      "sitePrice": {
+        "amountMinor": 4995,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "FGB-C10PE-BLK",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-deluxe-classical-guitar-gig-bag-black",
+        "observedAt": "2026-07-19T08:19:18.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 4995,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-061-fretz-deluxe-electric-guitar-gig-bag-black",
+      "importSku": "FGB-E10PE-BLK",
+      "sitePrice": {
+        "amountMinor": 4995,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "FGB-E10PE-BLK",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-deluxe-electric-guitar-gig-bag-black",
+        "observedAt": "2026-07-19T08:19:20.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 4995,
           "currency": "AUD"
         }
       }
