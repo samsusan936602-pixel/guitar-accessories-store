@@ -1,8 +1,8 @@
 # Open-license real-product subset
 
-Generated: 2026-07-19T08:19:20.000Z
+Generated: 2026-07-19T08:28:24.000Z
 
-This independent evidence pool contains **83 accepted exact-SKU real products** and **2 rejected candidate**. Elliott McKinney remains rejected because its live purchase page lacked an explicit in-stock assertion. Image binaries remain in the gitignored `.agent-runtime` cache. Jade retailer images are included only under the distributor's explicit catalog-syndication language.
+This independent evidence pool contains **93 accepted exact-SKU real products** and **2 rejected candidate**. Elliott McKinney remains rejected because its live purchase page lacked an explicit in-stock assertion. Image binaries remain in the gitignored `.agent-runtime` cache. Jade retailer images are included only under the distributor's explicit catalog-syndication language.
 
 Accepted images must have an original longest edge of at least **1200px**. No image is upsampled or AI-enhanced; the 1199px boundary is covered by a negative validation fixture.
 

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:19:20.000Z",
+  "generatedAt": "2026-07-19T08:28:24.000Z",
   "decisions": [
     {
       "auditId": "open-korg-ma-2",
@@ -880,6 +880,116 @@
       "cameraOrigin": "verified-photograph",
       "observation": "The complete metronome-tuner shows photographic LCD reflections, molded controls, printed markings, and edge shading.",
       "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-218-crossfire-thumb-picks-3-pack-copy",
+      "sku": "CGA-TP-XL",
+      "category": "picks",
+      "imageSha256": "e1eba19e943ba93b3f830f57b1a04ed3db6e13762d8ca9d8d55ba7f8a3229763",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Three real translucent thumb picks show molded edges, surface reflections, material variation, and soft contact shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+      "sku": "CGA-FP-XL",
+      "category": "picks",
+      "imageSha256": "30ab94ff3fef8906aa182ff670dd0f30a2f4daa0194ff28904fc7b2e767d9e46",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Three real translucent finger picks show molded openings, reflections, material variation, and soft contact shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+      "sku": "CPP-NS10",
+      "category": "picks",
+      "imageSha256": "a6d115a09af28d3d3b015fb81664b2ce0464f34cdd671988b527c66772b9692f",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Ten real non-slip picks show textured grip surfaces, printed markings, irregular overlap, and contact shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+      "sku": "CPP-D96-10",
+      "category": "picks",
+      "imageSha256": "1050fb0dafa2b8d7f0b3acf1874dd73d6b58396a3d40b4adff968d9d5a65d4eb",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Ten real Deltek picks show varied orientation, printed surfaces, natural overlap, and contact shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+      "sku": "CPB-180",
+      "category": "picks",
+      "imageSha256": "54ea5ac565ee66782703ddd24551a648371b6a93b9bc76971359f8afa1acb41d",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The photographed container and mixed picks show clear acrylic reflections, printed labels, varied colors, and physical depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+      "sku": "CPH-6-TP",
+      "category": "picks",
+      "imageSha256": "439925b9bcf53e30c7892902ee17dac2146ccc0e32057ac355a0c12cd971694e",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Two real molded pick holders show slot depth, surface highlights, printed packaging, and natural shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-224-crossfire-mic-stand-pick-holder-5-pack",
+      "sku": "CMSPH-5P-BLK",
+      "category": "picks",
+      "imageSha256": "7c6ab9e727c55b14904f0102c25e6aa62cc21727196f2e793575d05588749ce5",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Five real flexible pick holders show molded slots, surface texture, edge highlights, and natural overlap.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-225-crossfire-strap-style-classical-guitar-capo",
+      "sku": "CFC-SC",
+      "category": "capos",
+      "imageSha256": "0a09e9c44a8b9735e9adbe5429f99ab1d04501eb97cdd5ec2b3a6eb494d12be0",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete capo shows photographic woven strap texture, molded edges, hardware detail, and natural shadows.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+      "sku": "GC-A14P-BLK",
+      "category": "cases-storage",
+      "imageSha256": "487116d9091399f7712f0ae4e7670e4b452808d76415706e92da9c7f85cd98f1",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "Multiple photographic views show fabric weave, zipper seams, handle hardware, padded interior, and natural depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "open-boss-tu-80",
+      "sku": "TU-80",
+      "category": "metronomes",
+      "imageSha256": "9326230d040faadc90d1e5cbb801ef56ae32979604513b9b99cdec3bd5ebf6da",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete TU-80 is photographed in hand with BOSS and TU-80 markings, LCD, buttons, molded texture, and natural reflections visible without a watermark.",
+      "reviewedAt": "2026-07-19T08:28:24.000Z",
       "reviewer": "Product agent"
     },
     {

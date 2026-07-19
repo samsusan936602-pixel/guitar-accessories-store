@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:19:20.000Z",
+  "generatedAt": "2026-07-19T08:28:24.000Z",
   "gatePassed": false,
   "candidates": [
     {
@@ -3949,6 +3949,506 @@
         "procurementSnapshotId": "raw-procurement-jade-217-crossfire-chromatic-tuner-digital-metronome-black",
         "visualSnapshotId": "visual-jade-217-crossfire-chromatic-tuner-digital-metronome-black",
         "visualImageSha256": "30bfd492187ba40b85f61f2eb54ddadde3378bb72798d2b8338d35ec5dcb8887"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-218-crossfire-thumb-picks-3-pack-copy",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire XL Size Thumb Picks (3 Pack)",
+      "modelOrSku": "CGA-TP-XL",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-thumb-picks-3-pack-copy",
+        "httpStatus": 200,
+        "sourceSku": "CGA-TP-XL",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:27:11.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/39312cb0-3adb-9c1c-02e6-0a6f6659c077.jpg?v=1779143273",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 2000,
+        "height": 2000,
+        "longestEdge": 2000,
+        "format": "jpeg",
+        "bytes": 304985,
+        "sha256": "e1eba19e943ba93b3f830f57b1a04ed3db6e13762d8ca9d8d55ba7f8a3229763"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-218-crossfire-thumb-picks-3-pack-copy.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-218-crossfire-thumb-picks-3-pack-copy",
+        "rightsSnapshotId": "raw-rights-jade-218-crossfire-thumb-picks-3-pack-copy",
+        "procurementSnapshotId": "raw-procurement-jade-218-crossfire-thumb-picks-3-pack-copy",
+        "visualSnapshotId": "visual-jade-218-crossfire-thumb-picks-3-pack-copy",
+        "visualImageSha256": "e1eba19e943ba93b3f830f57b1a04ed3db6e13762d8ca9d8d55ba7f8a3229763"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire XL Size Finger Picks (3 Pack)",
+      "modelOrSku": "CGA-FP-XL",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-xl-size-thumb-picks-3-pack-copy",
+        "httpStatus": 200,
+        "sourceSku": "CGA-FP-XL",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:27:14.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/35e7a411-380a-9968-b177-2e1ce7ae84e3.jpg?v=1779150336",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 2000,
+        "height": 2000,
+        "longestEdge": 2000,
+        "format": "jpeg",
+        "bytes": 347846,
+        "sha256": "30ab94ff3fef8906aa182ff670dd0f30a2f4daa0194ff28904fc7b2e767d9e46"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-219-crossfire-xl-size-thumb-picks-3-pack-copy.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+        "rightsSnapshotId": "raw-rights-jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+        "procurementSnapshotId": "raw-procurement-jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+        "visualSnapshotId": "visual-jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+        "visualImageSha256": "30ab94ff3fef8906aa182ff670dd0f30a2f4daa0194ff28904fc7b2e767d9e46"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Non Slip Guitar Picks (10 Pack)",
+      "modelOrSku": "CPP-NS10",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+        "httpStatus": 200,
+        "sourceSku": "CPP-NS10",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:27:17.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/de00a257-e13a-e057-1472-a9ff450a32ac-1.jpg?v=1779140240",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 189407,
+        "sha256": "a6d115a09af28d3d3b015fb81664b2ce0464f34cdd671988b527c66772b9692f"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+        "rightsSnapshotId": "raw-rights-jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+        "procurementSnapshotId": "raw-procurement-jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+        "visualSnapshotId": "visual-jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+        "visualImageSha256": "a6d115a09af28d3d3b015fb81664b2ce0464f34cdd671988b527c66772b9692f"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Deltek 0.98mm Guitar Picks (10 Pack Assorted)",
+      "modelOrSku": "CPP-D96-10",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+        "httpStatus": 200,
+        "sourceSku": "CPP-D96-10",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 695,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:27:20.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/IMG_0015.jpg?v=1662954038",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 5184,
+        "height": 3456,
+        "longestEdge": 5184,
+        "format": "jpeg",
+        "bytes": 429228,
+        "sha256": "1050fb0dafa2b8d7f0b3acf1874dd73d6b58396a3d40b4adff968d9d5a65d4eb"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+        "rightsSnapshotId": "raw-rights-jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+        "procurementSnapshotId": "raw-procurement-jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+        "visualSnapshotId": "visual-jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+        "visualImageSha256": "1050fb0dafa2b8d7f0b3acf1874dd73d6b58396a3d40b4adff968d9d5a65d4eb"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Guitar Pick Container Pack (180 Mixed Picks)",
+      "modelOrSku": "CPB-180",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-guitar-pick-container-pack-180-mixed-picks",
+        "httpStatus": 200,
+        "sourceSku": "CPB-180",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 6995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:27:24.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Guitar-Pick-Container-Pack-180-Mixed-Picks-CPB-180_d2cdeeb0-7e47-411b-8060-81d0aa25d656.jpg?v=1680243734",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 202434,
+        "sha256": "54ea5ac565ee66782703ddd24551a648371b6a93b9bc76971359f8afa1acb41d"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+        "rightsSnapshotId": "raw-rights-jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+        "procurementSnapshotId": "raw-procurement-jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+        "visualSnapshotId": "visual-jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+        "visualImageSha256": "54ea5ac565ee66782703ddd24551a648371b6a93b9bc76971359f8afa1acb41d"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Stick On Guitar Pick Holder (2 Pack)",
+      "modelOrSku": "CPH-6-TP",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-guitar-pick-holders-stick-on-twin-pack",
+        "httpStatus": 200,
+        "sourceSku": "CPH-6-TP",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 595,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:27:27.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Stick-On-Guitar-Pick-Holder-2-Pack-CPH-6-TP_5c5141f0-244d-4d43-84f5-2acfd5189e0a.jpg?v=1680243733",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 46606,
+        "sha256": "439925b9bcf53e30c7892902ee17dac2146ccc0e32057ac355a0c12cd971694e"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+        "rightsSnapshotId": "raw-rights-jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+        "procurementSnapshotId": "raw-procurement-jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+        "visualSnapshotId": "visual-jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+        "visualImageSha256": "439925b9bcf53e30c7892902ee17dac2146ccc0e32057ac355a0c12cd971694e"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-224-crossfire-mic-stand-pick-holder-5-pack",
+      "category": "picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Mic Stand Pick Holder (5 Pack)",
+      "modelOrSku": "CMSPH-5P-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-mic-stand-pick-holder-5-pack",
+        "httpStatus": 200,
+        "sourceSku": "CMSPH-5P-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1495,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:27:30.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Mic-Stand-Pick-Holder-5-Pack-CMSPH-5P-BLK_8658a606-20f8-4186-8f8e-84374bf5a8eb.jpg?v=1680241475",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 137389,
+        "sha256": "7c6ab9e727c55b14904f0102c25e6aa62cc21727196f2e793575d05588749ce5"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-224-crossfire-mic-stand-pick-holder-5-pack.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-224-crossfire-mic-stand-pick-holder-5-pack",
+        "rightsSnapshotId": "raw-rights-jade-224-crossfire-mic-stand-pick-holder-5-pack",
+        "procurementSnapshotId": "raw-procurement-jade-224-crossfire-mic-stand-pick-holder-5-pack",
+        "visualSnapshotId": "visual-jade-224-crossfire-mic-stand-pick-holder-5-pack",
+        "visualImageSha256": "7c6ab9e727c55b14904f0102c25e6aa62cc21727196f2e793575d05588749ce5"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-225-crossfire-strap-style-classical-guitar-capo",
+      "category": "capos",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Strap-Style Classical Guitar Capo",
+      "modelOrSku": "CFC-SC",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-strap-style-classical-guitar-capo",
+        "httpStatus": 200,
+        "sourceSku": "CFC-SC",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:27:33.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Strap-Style-Classical-Guitar-Capo-CFC-SC_2fb39465-c3db-48b6-b8e8-fb45b0dd9f3c.jpg?v=1680243826",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 46316,
+        "sha256": "0a09e9c44a8b9735e9adbe5429f99ab1d04501eb97cdd5ec2b3a6eb494d12be0"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-225-crossfire-strap-style-classical-guitar-capo.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-225-crossfire-strap-style-classical-guitar-capo",
+        "rightsSnapshotId": "raw-rights-jade-225-crossfire-strap-style-classical-guitar-capo",
+        "procurementSnapshotId": "raw-procurement-jade-225-crossfire-strap-style-classical-guitar-capo",
+        "visualSnapshotId": "visual-jade-225-crossfire-strap-style-classical-guitar-capo",
+        "visualImageSha256": "0a09e9c44a8b9735e9adbe5429f99ab1d04501eb97cdd5ec2b3a6eb494d12be0"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+      "category": "cases-storage",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Fretz",
+      "productName": "Fretz Shaped Dreadnought Acoustic Guitar Polyfoam Case (Black)",
+      "modelOrSku": "GC-A14P-BLK",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+        "httpStatus": 200,
+        "sourceSku": "GC-A14P-BLK",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 14995,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:27:36.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Shaped-Dreadnought-Acoustic-Guitar-Polyfoam-Case-Black-GC-A14P-BLK_d8771001-84c4-4bf7-b56d-3e0f4f9f6ac8.jpg?v=1680243238",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1800,
+        "height": 1800,
+        "longestEdge": 1800,
+        "format": "jpeg",
+        "bytes": 110767,
+        "sha256": "487116d9091399f7712f0ae4e7670e4b452808d76415706e92da9c7f85cd98f1"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+        "rightsSnapshotId": "raw-rights-jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+        "procurementSnapshotId": "raw-procurement-jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+        "visualSnapshotId": "visual-jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+        "visualImageSha256": "487116d9091399f7712f0ae4e7670e4b452808d76415706e92da9c7f85cd98f1"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "open-boss-tu-80",
+      "category": "metronomes",
+      "supplier": "Open-license evidence: BOSS TU-80",
+      "brand": "BOSS",
+      "productName": "TU-80 Guitar Tuner & Metronome",
+      "modelOrSku": "TU-80",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.musicarts.com/boss-tu-80-guitar-tuner-metronome-0061291",
+        "httpStatus": 200,
+        "sourceSku": "TU-80",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 2900,
+          "currency": "USD"
+        },
+        "observedAt": "2026-07-19T08:28:24.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Tuner%26Metronome.jpg",
+        "filePageUrl": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
+        "capturedAt": "2026-07-19T08:28:24.000Z",
+        "width": 2940,
+        "height": 1884,
+        "longestEdge": 2940,
+        "format": "jpeg",
+        "bytes": 735239,
+        "sha256": "9326230d040faadc90d1e5cbb801ef56ae32979604513b9b99cdec3bd5ebf6da"
+      },
+      "rightsEvidence": {
+        "url": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
+        "license": "Public domain (PD-self)",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+        "exactQuote": "I, the copyright holder of this work, release this work into the public domain. This applies worldwide.",
+        "author": "Tired time",
+        "capturedAt": "2026-07-18T17:22:18.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "public-domain"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-boss-tu-80.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-open-boss-tu-80",
+        "rightsSnapshotId": "raw-rights-open-boss-tu-80",
+        "procurementSnapshotId": "raw-procurement-open-boss-tu-80",
+        "visualSnapshotId": "visual-open-boss-tu-80",
+        "visualImageSha256": "9326230d040faadc90d1e5cbb801ef56ae32979604513b9b99cdec3bd5ebf6da"
       },
       "decision": "accepted",
       "rejectionReasons": []

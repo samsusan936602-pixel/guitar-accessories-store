@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:19:20.000Z",
+  "generatedAt": "2026-07-19T08:28:24.000Z",
   "sources": [
     {
       "id": "source-open-korg-ma-2",
@@ -4644,6 +4644,587 @@
           "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Chromatic-Tuner-and-Digital-Metronome-Black-CMT-100-BLK_9e11b736-5d91-4bf2-9118-879cf26256f0.jpg?v=1680243757",
           "capturedAt": "2026-07-18T19:34:53.489Z",
           "sha256": "30bfd492187ba40b85f61f2eb54ddadde3378bb72798d2b8338d35ec5dcb8887"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-218-crossfire-thumb-picks-3-pack-copy",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "picks"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-218-crossfire-thumb-picks-3-pack-copy",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-218-crossfire-thumb-picks-3-pack-copy",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-218-crossfire-thumb-picks-3-pack-copy",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-218-crossfire-thumb-picks-3-pack-copy-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-218-crossfire-thumb-picks-3-pack-copy",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-218-crossfire-thumb-picks-3-pack-copy-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-thumb-picks-3-pack-copy",
+          "capturedAt": "2026-07-19T08:27:11.000Z",
+          "httpStatus": 200,
+          "sha256": "55f17be7b10edf9fa9dd3c8f55c5a89728257c265d3f845b462085264a012b67"
+        },
+        {
+          "id": "visual-jade-218-crossfire-thumb-picks-3-pack-copy",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-218-crossfire-thumb-picks-3-pack-copy.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/files/39312cb0-3adb-9c1c-02e6-0a6f6659c077.jpg?v=1779143273",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "e1eba19e943ba93b3f830f57b1a04ed3db6e13762d8ca9d8d55ba7f8a3229763"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "picks"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-219-crossfire-xl-size-thumb-picks-3-pack-copy-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-219-crossfire-xl-size-thumb-picks-3-pack-copy-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-xl-size-thumb-picks-3-pack-copy",
+          "capturedAt": "2026-07-19T08:27:14.000Z",
+          "httpStatus": 200,
+          "sha256": "55b64d8c4304d343db53cd57718e132fd2bf7d8fd37bf9d6062e9a27083639a8"
+        },
+        {
+          "id": "visual-jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-219-crossfire-xl-size-thumb-picks-3-pack-copy.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/files/35e7a411-380a-9968-b177-2e1ce7ae84e3.jpg?v=1779150336",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "30ab94ff3fef8906aa182ff670dd0f30a2f4daa0194ff28904fc7b2e767d9e46"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "picks"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+          "capturedAt": "2026-07-19T08:27:17.000Z",
+          "httpStatus": 200,
+          "sha256": "2e4819b22eb202fecca7bf544cd45392fc36048806551b87b9b905024209bc69"
+        },
+        {
+          "id": "visual-jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/files/de00a257-e13a-e057-1472-a9ff450a32ac-1.jpg?v=1779140240",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "a6d115a09af28d3d3b015fb81664b2ce0464f34cdd671988b527c66772b9692f"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "picks"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+          "capturedAt": "2026-07-19T08:27:20.000Z",
+          "httpStatus": 200,
+          "sha256": "b91bb8e1ca53aeba3ee42b9b46e0d54c75cb832c590fe48403a47382fb5e4c26"
+        },
+        {
+          "id": "visual-jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/IMG_0015.jpg?v=1662954038",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "1050fb0dafa2b8d7f0b3acf1874dd73d6b58396a3d40b4adff968d9d5a65d4eb"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "picks"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-guitar-pick-container-pack-180-mixed-picks",
+          "capturedAt": "2026-07-19T08:27:24.000Z",
+          "httpStatus": 200,
+          "sha256": "cca7578f83a5e40a464b10ef0ee01292d9293f316ef1c50fc17243afde684266"
+        },
+        {
+          "id": "visual-jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Guitar-Pick-Container-Pack-180-Mixed-Picks-CPB-180_d2cdeeb0-7e47-411b-8060-81d0aa25d656.jpg?v=1680243734",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "54ea5ac565ee66782703ddd24551a648371b6a93b9bc76971359f8afa1acb41d"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "picks"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-guitar-pick-holders-stick-on-twin-pack",
+          "capturedAt": "2026-07-19T08:27:27.000Z",
+          "httpStatus": 200,
+          "sha256": "ac0debbfd573586ec265d31a711f1e21d8f3d4fc160bf25325496a94ed490969"
+        },
+        {
+          "id": "visual-jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Stick-On-Guitar-Pick-Holder-2-Pack-CPH-6-TP_5c5141f0-244d-4d43-84f5-2acfd5189e0a.jpg?v=1680243733",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "439925b9bcf53e30c7892902ee17dac2146ccc0e32057ac355a0c12cd971694e"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-224-crossfire-mic-stand-pick-holder-5-pack",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "picks"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-224-crossfire-mic-stand-pick-holder-5-pack",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-224-crossfire-mic-stand-pick-holder-5-pack",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-224-crossfire-mic-stand-pick-holder-5-pack",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-224-crossfire-mic-stand-pick-holder-5-pack-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-224-crossfire-mic-stand-pick-holder-5-pack",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-224-crossfire-mic-stand-pick-holder-5-pack-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-mic-stand-pick-holder-5-pack",
+          "capturedAt": "2026-07-19T08:27:30.000Z",
+          "httpStatus": 200,
+          "sha256": "44b80f8c580bedd1143fd73e277bda5efbfe275342674d3dd6fb42c436af53ea"
+        },
+        {
+          "id": "visual-jade-224-crossfire-mic-stand-pick-holder-5-pack",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-224-crossfire-mic-stand-pick-holder-5-pack.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Mic-Stand-Pick-Holder-5-Pack-CMSPH-5P-BLK_8658a606-20f8-4186-8f8e-84374bf5a8eb.jpg?v=1680241475",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "7c6ab9e727c55b14904f0102c25e6aa62cc21727196f2e793575d05588749ce5"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-225-crossfire-strap-style-classical-guitar-capo",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "capos"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-225-crossfire-strap-style-classical-guitar-capo",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-225-crossfire-strap-style-classical-guitar-capo",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-225-crossfire-strap-style-classical-guitar-capo",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-225-crossfire-strap-style-classical-guitar-capo-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-225-crossfire-strap-style-classical-guitar-capo",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-225-crossfire-strap-style-classical-guitar-capo-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/crossfire-strap-style-classical-guitar-capo",
+          "capturedAt": "2026-07-19T08:27:33.000Z",
+          "httpStatus": 200,
+          "sha256": "5c8e847a4de3a8c1b524b956685a8e394dae35f3215e609522cef9d7e2aa8e5d"
+        },
+        {
+          "id": "visual-jade-225-crossfire-strap-style-classical-guitar-capo",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-225-crossfire-strap-style-classical-guitar-capo.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Strap-Style-Classical-Guitar-Capo-CFC-SC_2fb39465-c3db-48b6-b8e8-fb45b0dd9f3c.jpg?v=1680243826",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "0a09e9c44a8b9735e9adbe5429f99ab1d04501eb97cdd5ec2b3a6eb494d12be0"
+        }
+      ]
+    },
+    {
+      "id": "source-jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "categories": [
+        "cases-storage"
+      ],
+      "rightsUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+      "rightsQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+      "auditedAt": "2026-07-19T07:36:03.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "procurement-robots-jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/jade-robots.json",
+          "url": "https://www.jademcaustralia.com.au/robots.txt",
+          "capturedAt": "2026-07-19T07:36:06.000Z",
+          "httpStatus": 200,
+          "sha256": "77c4e50ce558032d48fbf12e16ff06055616d334e999bf0e2c74157e0879025f"
+        },
+        {
+          "id": "raw-rights-jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black-raw-rights.json",
+          "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+          "capturedAt": "2026-07-19T07:36:03.000Z",
+          "httpStatus": 200,
+          "sha256": "c568d6953219b646428393aeadfe438f87a96367efd7285e81ce1d8d638b894e"
+        },
+        {
+          "id": "raw-procurement-jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black-raw-procurement.json",
+          "url": "https://www.jademcaustralia.com.au/products/fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+          "capturedAt": "2026-07-19T08:27:36.000Z",
+          "httpStatus": 200,
+          "sha256": "45160daf9729e4569c6e17d33ad6be33c5f29fb7f45ebcaebe67f1b81a9e6eb6"
+        },
+        {
+          "id": "visual-jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black.jpg",
+          "url": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Shaped-Dreadnought-Acoustic-Guitar-Polyfoam-Case-Black-GC-A14P-BLK_d8771001-84c4-4bf7-b56d-3e0f4f9f6ac8.jpg?v=1680243238",
+          "capturedAt": "2026-07-18T19:34:53.489Z",
+          "sha256": "487116d9091399f7712f0ae4e7670e4b452808d76415706e92da9c7f85cd98f1"
+        }
+      ]
+    },
+    {
+      "id": "source-open-boss-tu-80",
+      "supplier": "Open-license evidence: BOSS TU-80",
+      "categories": [
+        "metronomes"
+      ],
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
+      "rightsQuote": "I, the copyright holder of this work, release this work into the public domain. This applies worldwide.",
+      "auditedAt": "2026-07-18T17:22:18.000Z",
+      "status": "accepted-open-license",
+      "rationale": "Fields are parsed from SHA-bound public HTTP response snapshots; retailer imagery is not copied.",
+      "evidenceSnapshots": [
+        {
+          "id": "commons-robots-open-boss-tu-80",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/commons-robots.json",
+          "url": "https://commons.wikimedia.org/robots.txt",
+          "capturedAt": "2026-07-19T06:30:02.000Z",
+          "httpStatus": 200,
+          "sha256": "41f36a7da62ea6b98b1ccea47c4bd170afbf74f716044467276d8f34210e3db0"
+        },
+        {
+          "id": "procurement-robots-open-boss-tu-80",
+          "kind": "raw-robots",
+          "localPath": "evidence-snapshots/musicarts-robots.json",
+          "url": "https://www.musicarts.com/robots.txt",
+          "capturedAt": "2026-07-19T08:28:23.000Z",
+          "httpStatus": 200,
+          "sha256": "37900364b6d61902021a7261bfd2cea6fd801300bd842f934e10356d073031bc",
+          "interpretation": "Origin robots rules captured verbatim."
+        },
+        {
+          "id": "raw-rights-open-boss-tu-80",
+          "kind": "raw-rights",
+          "localPath": "evidence-snapshots/open-boss-tu-80-raw-rights.json",
+          "url": "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
+          "capturedAt": "2026-07-18T17:22:18.000Z",
+          "httpStatus": 200,
+          "sha256": "6ab75162cfa7d1c4058996068b8bf7ecce1a7fb883bd4c6a5a81b939b9c14bef"
+        },
+        {
+          "id": "raw-procurement-open-boss-tu-80",
+          "kind": "raw-procurement",
+          "localPath": "evidence-snapshots/open-boss-tu-80-raw-procurement.json",
+          "url": "https://www.musicarts.com/boss-tu-80-guitar-tuner-metronome-0061291",
+          "capturedAt": "2026-07-19T08:28:24.000Z",
+          "httpStatus": 200,
+          "sha256": "8323aba5aead0ff11c7e1efc9a2c8d9eb8dce9aae335dd9b05a388d4252b27e0"
+        },
+        {
+          "id": "visual-open-boss-tu-80",
+          "kind": "visual",
+          "localPath": ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-boss-tu-80.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Tuner%26Metronome.jpg",
+          "capturedAt": "2026-07-19T08:28:24.000Z",
+          "sha256": "9326230d040faadc90d1e5cbb801ef56ae32979604513b9b99cdec3bd5ebf6da"
         }
       ]
     },

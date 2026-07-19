@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "url": "https://www.musicarts.com/robots.txt",
+  "httpStatus": 200,
+  "headers": {
+    "content-type": "text/plain",
+    "date": "Sun, 19 Jul 2026 08:28:23 GMT"
+  },
+  "fetchedAt": "2026-07-19T08:28:23.000Z",
+  "body": "User-agent: *\n# we don't want indexed everything in backend\nDisallow: /account/*\nDisallow: /cart/*\nDisallow: /search?*\nDisallow: /api/*\nDisallow: /*?terms=\nDisallow: /*?N=\n\n# Our sitemap\nSitemap: https://www.musicarts.com/sitemap.xml\n\n",
+  "bodySha256": "be040ea5f77b4c00ace45403945a798975f1bda95fe9a16a5c2e08d5376894bd",
+  "rawBodySha256": "be040ea5f77b4c00ace45403945a798975f1bda95fe9a16a5c2e08d5376894bd",
+  "captureMethod": "Complete public HTTP response body."
+}

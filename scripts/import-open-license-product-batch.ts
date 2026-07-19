@@ -161,6 +161,57 @@ const incrementalSeeds = [
   jadeSeed("jade-215-crown-traditional-metronome-transparent-pink", "metronomes", "Crown Traditional Metronome (Transparent Pink)", "CMT-19-LPK", 5995, "https://www.jademcaustralia.com.au/products/crown-traditional-metronome-transparent-pink", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crown-Traditional-Metronome-Transparent-Pink-CMT-19-LPK_b56d1756-5225-410c-bf1c-4c7d55b2b924.jpg?v=1680242883", "The complete mechanical metronome shows photographic transparent casing, internal depth, hardware reflections, and edge shading."),
   jadeSeed("jade-216-crossfire-chromatic-tuner-digital-metronome-white", "metronomes", "Crossfire Chromatic Tuner and Digital Metronome (White)", "CMT-100-WHT", 2495, "https://www.jademcaustralia.com.au/products/crossfire-digital-metronome-chromatic-tuner-white", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Chromatic-Tuner-and-Digital-Metronome-White-CMT-100-WHT_fb541089-4151-4d8c-8bbc-487ab75b8852.jpg?v=1680243757", "The complete metronome-tuner shows photographic LCD reflections, molded controls, printed markings, and edge shading."),
   jadeSeed("jade-217-crossfire-chromatic-tuner-digital-metronome-black", "metronomes", "Crossfire Chromatic Tuner and Digital Metronome (Black)", "CMT-100-BLK", 2495, "https://www.jademcaustralia.com.au/products/crossfire-digital-metronome-chromatic-tuner-black", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Chromatic-Tuner-and-Digital-Metronome-Black-CMT-100-BLK_9e11b736-5d91-4bf2-9118-879cf26256f0.jpg?v=1680243757", "The complete metronome-tuner shows photographic LCD reflections, molded controls, printed markings, and edge shading."),
+  jadeSeed("jade-218-crossfire-thumb-picks-3-pack-copy", "picks", "Crossfire XL Size Thumb Picks (3 Pack)", "CGA-TP-XL", 995, "https://www.jademcaustralia.com.au/products/crossfire-thumb-picks-3-pack-copy", "https://cdn.shopify.com/s/files/1/2483/6192/files/39312cb0-3adb-9c1c-02e6-0a6f6659c077.jpg?v=1779143273", "Three real translucent thumb picks show molded edges, surface reflections, material variation, and soft contact shadows."),
+  jadeSeed("jade-219-crossfire-xl-size-thumb-picks-3-pack-copy", "picks", "Crossfire XL Size Finger Picks (3 Pack)", "CGA-FP-XL", 995, "https://www.jademcaustralia.com.au/products/crossfire-xl-size-thumb-picks-3-pack-copy", "https://cdn.shopify.com/s/files/1/2483/6192/files/35e7a411-380a-9968-b177-2e1ce7ae84e3.jpg?v=1779150336", "Three real translucent finger picks show molded openings, reflections, material variation, and soft contact shadows."),
+  jadeSeed("jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy", "picks", "Crossfire Non Slip Guitar Picks (10 Pack)", "CPP-NS10", 995, "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy", "https://cdn.shopify.com/s/files/1/2483/6192/files/de00a257-e13a-e057-1472-a9ff450a32ac-1.jpg?v=1779140240", "Ten real non-slip picks show textured grip surfaces, printed markings, irregular overlap, and contact shadows."),
+  jadeSeed("jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1", "picks", "Crossfire Deltek 0.98mm Guitar Picks (10 Pack Assorted)", "CPP-D96-10", 695, "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1", "https://cdn.shopify.com/s/files/1/2483/6192/products/IMG_0015.jpg?v=1662954038", "Ten real Deltek picks show varied orientation, printed surfaces, natural overlap, and contact shadows."),
+  jadeSeed("jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks", "picks", "Crossfire Guitar Pick Container Pack (180 Mixed Picks)", "CPB-180", 6995, "https://www.jademcaustralia.com.au/products/crossfire-guitar-pick-container-pack-180-mixed-picks", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Guitar-Pick-Container-Pack-180-Mixed-Picks-CPB-180_d2cdeeb0-7e47-411b-8060-81d0aa25d656.jpg?v=1680243734", "The photographed container and mixed picks show clear acrylic reflections, printed labels, varied colors, and physical depth."),
+  jadeSeed("jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack", "picks", "Crossfire Stick On Guitar Pick Holder (2 Pack)", "CPH-6-TP", 595, "https://www.jademcaustralia.com.au/products/crossfire-guitar-pick-holders-stick-on-twin-pack", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Stick-On-Guitar-Pick-Holder-2-Pack-CPH-6-TP_5c5141f0-244d-4d43-84f5-2acfd5189e0a.jpg?v=1680243733", "Two real molded pick holders show slot depth, surface highlights, printed packaging, and natural shadows."),
+  jadeSeed("jade-224-crossfire-mic-stand-pick-holder-5-pack", "picks", "Crossfire Mic Stand Pick Holder (5 Pack)", "CMSPH-5P-BLK", 1495, "https://www.jademcaustralia.com.au/products/crossfire-mic-stand-pick-holder-5-pack", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Mic-Stand-Pick-Holder-5-Pack-CMSPH-5P-BLK_8658a606-20f8-4186-8f8e-84374bf5a8eb.jpg?v=1680241475", "Five real flexible pick holders show molded slots, surface texture, edge highlights, and natural overlap."),
+  jadeSeed("jade-225-crossfire-strap-style-classical-guitar-capo", "capos", "Crossfire Strap-Style Classical Guitar Capo", "CFC-SC", 995, "https://www.jademcaustralia.com.au/products/crossfire-strap-style-classical-guitar-capo", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Strap-Style-Classical-Guitar-Capo-CFC-SC_2fb39465-c3db-48b6-b8e8-fb45b0dd9f3c.jpg?v=1680243826", "The complete capo shows photographic woven strap texture, molded edges, hardware detail, and natural shadows."),
+  jadeSeed("jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black", "cases-storage", "Fretz Shaped Dreadnought Acoustic Guitar Polyfoam Case (Black)", "GC-A14P-BLK", 14995, "https://www.jademcaustralia.com.au/products/fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Shaped-Dreadnought-Acoustic-Guitar-Polyfoam-Case-Black-GC-A14P-BLK_d8771001-84c4-4bf7-b56d-3e0f4f9f6ac8.jpg?v=1680243238", "Multiple photographic views show fabric weave, zipper seams, handle hardware, padded interior, and natural depth."),
+  {
+    auditId: "open-boss-tu-80",
+    category: "metronomes",
+    brand: "BOSS",
+    productName: "TU-80 Guitar Tuner & Metronome",
+    modelOrSku: "TU-80",
+    importSku: "TU-80",
+    sourceSku: "TU-80",
+    sitePriceMinor: 2900,
+    siteStock: 20,
+    supplier: "Open-license evidence: BOSS TU-80",
+    imagePath:
+      ".agent-runtime/product-media-audit-cache/official-audit/commons-directed/evidence-images/commons-boss-tu-80.jpg",
+    imageSource:
+      "https://upload.wikimedia.org/wikipedia/commons/3/33/Tuner%26Metronome.jpg",
+    filePage:
+      "https://commons.wikimedia.org/wiki/File:Tuner%26Metronome.jpg",
+    purchaseUrl:
+      "https://www.musicarts.com/boss-tu-80-guitar-tuner-metronome-0061291",
+    rightsCache: "boss-tu80-commons",
+    retailCache: "boss-tu80-retail",
+    robotsCache: "commons-robots",
+    procurementRobotsCache: "musicarts-robots",
+    retailParser: "musicarts-product",
+    rightsType: "commons-public-domain",
+    rightsScope: "public-domain",
+    rightsNeedles: [
+      "fileinfotpl&#95;aut",
+      "I, the copyright holder of this work",
+      "I grant anyone the right to use this work",
+    ],
+    retailNeedles: [
+      'id="partNumber">Model #<!-- -->TU-80',
+      'id="MAPDPprice" class="text-n-600">$29.00',
+      "In Stock &amp; Ready for Delivery",
+    ],
+    imageCapturedAt: "2026-07-19T08:28:24.000Z",
+    visual:
+      "The complete TU-80 is photographed in hand with BOSS and TU-80 markings, LCD, buttons, molded texture, and natural reflections visible without a watermark.",
+    description:
+      "Pocket chromatic tuner and digital metronome with seven rhythms, ten beat variations, and animated LCD.",
+  },
   jadeSeed("jade-059-fretz-a-frame-folding-electric-guitar-stand-black", "cases-storage", "Fretz A-Frame Folding Electric Guitar Stand (Black)", "FGS-2E-BLK", 3295, "https://www.jademcaustralia.com.au/products/fretz-a-frame-folding-electric-guitar-stand-black", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-A-Frame-Folding-Electric-Guitar-Stand-Black-FGS-2E-BLK_856d9bce-1889-4524-bbc5-b7dcdd1684d4.jpg?v=1680243617", "The complete stand shows photographic tube texture, hinge hardware, rubber pads, and natural edge highlights."),
   jadeSeed("jade-060-fretz-deluxe-classical-guitar-gig-bag-black", "cases-storage", "Fretz Deluxe Classical Guitar Gig Bag (Black)", "FGB-C10PE-BLK", 4995, "https://www.jademcaustralia.com.au/products/fretz-deluxe-classical-guitar-gig-bag-black", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Deluxe-Classical-Guitar-Gig-Bag-Black-FGB-C10PE-BLK_cb62e99b-8e69-499f-9dff-2e43316e35fc.jpg?v=1680240741", "Multiple photographic views show fabric weave, zipper seams, wrinkles, and hardware highlights."),
   jadeSeed("jade-061-fretz-deluxe-electric-guitar-gig-bag-black", "cases-storage", "Fretz Deluxe Electric Guitar Gig Bag (Black)", "FGB-E10PE-BLK", 4995, "https://www.jademcaustralia.com.au/products/fretz-deluxe-electric-guitar-gig-bag-black", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Deluxe-Electric-Guitar-Gig-Bag-Black-FGB-E10PE-BLK_e818feab-e0db-4f46-bb05-67b3fe298ca4.jpg?v=1680240741", "Multiple photographic views show fabric weave, zipper seams, wrinkles, and hardware highlights."),
@@ -427,6 +478,22 @@ function parseRights(seed, rawHtml: string) {
   if (!authorCell) throw new Error("Commons Author cell was not parsed");
   const author = decodeHtml(authorCell);
   const text = decodeHtml(rawHtml);
+  if (seed.rightsType === "commons-public-domain") {
+    const normalizedText = text.replace(/\s+([.,;:])/g, "$1");
+    const exactQuote =
+      "I, the copyright holder of this work, release this work into the public domain. This applies worldwide.";
+    const fallbackQuote =
+      "I grant anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.";
+    if (!normalizedText.includes(exactQuote) || !normalizedText.includes(fallbackQuote)) {
+      throw new Error("Commons public-domain declaration was not parsed");
+    }
+    return {
+      author,
+      license: "Public domain (PD-self)",
+      licenseURL: "https://commons.wikimedia.org/wiki/Template:PD-self",
+      exactQuote,
+    };
+  }
   const shareAlike = text.match(
     /This file is licensed under the Creative Commons Attribution-Share Alike ([0-9.]+) (International|Unported|Generic) license\./i,
   );
@@ -495,6 +562,20 @@ function parseRetail(seed, html: string) {
     const price = html.match(/<div class="price">\s*\$([0-9.]+)<\/div>/i)?.[1];
     if (!html.includes(seed.sourceSku) || !price || !/value="Buy Now"/i.test(html)) throw new Error("Elliott item parse failed");
     return { sourceSku: seed.sourceSku, amountMinor: Math.round(Number(price) * 100), currency: "USD", availabilityStatus: "in_stock" };
+  }
+  if (seed.retailParser === "musicarts-product") {
+    const model = html.match(/id="partNumber">Model #<!-- -->([^<]+)<\/span>/i)?.[1];
+    const price = html.match(/id="MAPDPprice"[^>]*>\$([0-9.]+)<\/h4>/i)?.[1];
+    const inStock = /In Stock &amp; Ready for Delivery/i.test(html);
+    if (model !== seed.sourceSku || !price || !inStock) {
+      throw new Error("Music & Arts model/price/stock parse failed");
+    }
+    return {
+      sourceSku: model,
+      amountMinor: Math.round(Number(price) * 100),
+      currency: "USD",
+      availabilityStatus: "in_stock",
+    };
   }
   const title = decodeHtml(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? "");
   const price = html.match(/<meta itemprop="price" content="([0-9.]+)">/i)?.[1];

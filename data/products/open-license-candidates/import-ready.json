@@ -1604,6 +1604,206 @@
       ]
     },
     {
+      "slug": "jade-218-crossfire-thumb-picks-3-pack-copy",
+      "name": "Crossfire XL Size Thumb Picks (3 Pack)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire XL Size Thumb Picks (3 Pack), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/39312cb0-3adb-9c1c-02e6-0a6f6659c077.jpg?v=1779143273",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/files/39312cb0-3adb-9c1c-02e6-0a6f6659c077.jpg?v=1779143273"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CGA-TP-XL",
+          "name": "CGA-TP-XL",
+          "priceMinor": 995,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+      "name": "Crossfire XL Size Finger Picks (3 Pack)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire XL Size Finger Picks (3 Pack), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/35e7a411-380a-9968-b177-2e1ce7ae84e3.jpg?v=1779150336",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/files/35e7a411-380a-9968-b177-2e1ce7ae84e3.jpg?v=1779150336"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CGA-FP-XL",
+          "name": "CGA-FP-XL",
+          "priceMinor": 995,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+      "name": "Crossfire Non Slip Guitar Picks (10 Pack)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire Non Slip Guitar Picks (10 Pack), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/files/de00a257-e13a-e057-1472-a9ff450a32ac-1.jpg?v=1779140240",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/files/de00a257-e13a-e057-1472-a9ff450a32ac-1.jpg?v=1779140240"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CPP-NS10",
+          "name": "CPP-NS10",
+          "priceMinor": 995,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+      "name": "Crossfire Deltek 0.98mm Guitar Picks (10 Pack Assorted)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire Deltek 0.98mm Guitar Picks (10 Pack Assorted), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/IMG_0015.jpg?v=1662954038",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/IMG_0015.jpg?v=1662954038"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CPP-D96-10",
+          "name": "CPP-D96-10",
+          "priceMinor": 799,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+      "name": "Crossfire Guitar Pick Container Pack (180 Mixed Picks)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire Guitar Pick Container Pack (180 Mixed Picks), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Guitar-Pick-Container-Pack-180-Mixed-Picks-CPB-180_d2cdeeb0-7e47-411b-8060-81d0aa25d656.jpg?v=1680243734",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Guitar-Pick-Container-Pack-180-Mixed-Picks-CPB-180_d2cdeeb0-7e47-411b-8060-81d0aa25d656.jpg?v=1680243734"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CPB-180",
+          "name": "CPB-180",
+          "priceMinor": 6995,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+      "name": "Crossfire Stick On Guitar Pick Holder (2 Pack)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire Stick On Guitar Pick Holder (2 Pack), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Stick-On-Guitar-Pick-Holder-2-Pack-CPH-6-TP_5c5141f0-244d-4d43-84f5-2acfd5189e0a.jpg?v=1680243733",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Stick-On-Guitar-Pick-Holder-2-Pack-CPH-6-TP_5c5141f0-244d-4d43-84f5-2acfd5189e0a.jpg?v=1680243733"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CPH-6-TP",
+          "name": "CPH-6-TP",
+          "priceMinor": 799,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-224-crossfire-mic-stand-pick-holder-5-pack",
+      "name": "Crossfire Mic Stand Pick Holder (5 Pack)",
+      "brand": "Crossfire",
+      "categorySlug": "picks",
+      "description": "Crossfire Mic Stand Pick Holder (5 Pack), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Mic-Stand-Pick-Holder-5-Pack-CMSPH-5P-BLK_8658a606-20f8-4186-8f8e-84374bf5a8eb.jpg?v=1680241475",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Mic-Stand-Pick-Holder-5-Pack-CMSPH-5P-BLK_8658a606-20f8-4186-8f8e-84374bf5a8eb.jpg?v=1680241475"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CMSPH-5P-BLK",
+          "name": "CMSPH-5P-BLK",
+          "priceMinor": 1495,
+          "stock": 80
+        }
+      ]
+    },
+    {
+      "slug": "jade-225-crossfire-strap-style-classical-guitar-capo",
+      "name": "Crossfire Strap-Style Classical Guitar Capo",
+      "brand": "Crossfire",
+      "categorySlug": "capos",
+      "description": "Crossfire Strap-Style Classical Guitar Capo, documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Strap-Style-Classical-Guitar-Capo-CFC-SC_2fb39465-c3db-48b6-b8e8-fb45b0dd9f3c.jpg?v=1680243826",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Strap-Style-Classical-Guitar-Capo-CFC-SC_2fb39465-c3db-48b6-b8e8-fb45b0dd9f3c.jpg?v=1680243826"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CFC-SC",
+          "name": "CFC-SC",
+          "priceMinor": 995,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+      "name": "Fretz Shaped Dreadnought Acoustic Guitar Polyfoam Case (Black)",
+      "brand": "Fretz",
+      "categorySlug": "cases-storage",
+      "description": "Fretz Shaped Dreadnought Acoustic Guitar Polyfoam Case (Black), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Shaped-Dreadnought-Acoustic-Guitar-Polyfoam-Case-Black-GC-A14P-BLK_d8771001-84c4-4bf7-b56d-3e0f4f9f6ac8.jpg?v=1680243238",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Shaped-Dreadnought-Acoustic-Guitar-Polyfoam-Case-Black-GC-A14P-BLK_d8771001-84c4-4bf7-b56d-3e0f4f9f6ac8.jpg?v=1680243238"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "GC-A14P-BLK",
+          "name": "GC-A14P-BLK",
+          "priceMinor": 14995,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "boss-tu-80",
+      "name": "TU-80 Guitar Tuner & Metronome",
+      "brand": "BOSS",
+      "categorySlug": "metronomes",
+      "description": "Pocket chromatic tuner and digital metronome with seven rhythms, ten beat variations, and animated LCD.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Tuner%26Metronome.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/3/33/Tuner%26Metronome.jpg"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "TU-80",
+          "name": "TU-80",
+          "priceMinor": 2900,
+          "stock": 20
+        }
+      ]
+    },
+    {
       "slug": "jade-059-fretz-a-frame-folding-electric-guitar-stand-black",
       "name": "Fretz A-Frame Folding Electric Guitar Stand (Black)",
       "brand": "Fretz",
@@ -3104,6 +3304,186 @@
         "originalPrice": {
           "amountMinor": 2495,
           "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-218-crossfire-thumb-picks-3-pack-copy",
+      "importSku": "CGA-TP-XL",
+      "sitePrice": {
+        "amountMinor": 995,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CGA-TP-XL",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-thumb-picks-3-pack-copy",
+        "observedAt": "2026-07-19T08:27:11.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 995,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-219-crossfire-xl-size-thumb-picks-3-pack-copy",
+      "importSku": "CGA-FP-XL",
+      "sitePrice": {
+        "amountMinor": 995,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CGA-FP-XL",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-xl-size-thumb-picks-3-pack-copy",
+        "observedAt": "2026-07-19T08:27:14.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 995,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-220-crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+      "importSku": "CPP-NS10",
+      "sitePrice": {
+        "amountMinor": 995,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CPP-NS10",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-71mm-guitar-picks-10-pack-assorted-copy",
+        "observedAt": "2026-07-19T08:27:17.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 995,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-221-crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+      "importSku": "CPP-D96-10",
+      "sitePrice": {
+        "amountMinor": 799,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CPP-D96-10",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-deltek-0-98mm-guitar-picks-10-pack-assorted-1",
+        "observedAt": "2026-07-19T08:27:20.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 695,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-222-crossfire-guitar-pick-container-pack-180-mixed-picks",
+      "importSku": "CPB-180",
+      "sitePrice": {
+        "amountMinor": 6995,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CPB-180",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-guitar-pick-container-pack-180-mixed-picks",
+        "observedAt": "2026-07-19T08:27:24.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 6995,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-223-crossfire-guitar-pick-holders-stick-on-twin-pack",
+      "importSku": "CPH-6-TP",
+      "sitePrice": {
+        "amountMinor": 799,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CPH-6-TP",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-guitar-pick-holders-stick-on-twin-pack",
+        "observedAt": "2026-07-19T08:27:27.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 595,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-224-crossfire-mic-stand-pick-holder-5-pack",
+      "importSku": "CMSPH-5P-BLK",
+      "sitePrice": {
+        "amountMinor": 1495,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CMSPH-5P-BLK",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-mic-stand-pick-holder-5-pack",
+        "observedAt": "2026-07-19T08:27:30.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1495,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-225-crossfire-strap-style-classical-guitar-capo",
+      "importSku": "CFC-SC",
+      "sitePrice": {
+        "amountMinor": 995,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CFC-SC",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-strap-style-classical-guitar-capo",
+        "observedAt": "2026-07-19T08:27:33.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 995,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-226-fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+      "importSku": "GC-A14P-BLK",
+      "sitePrice": {
+        "amountMinor": 14995,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "GC-A14P-BLK",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/fretz-shaped-dreadnought-acoustic-guitar-polyfoam-case-black",
+        "observedAt": "2026-07-19T08:27:36.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 14995,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "open-boss-tu-80",
+      "importSku": "TU-80",
+      "sitePrice": {
+        "amountMinor": 2900,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "TU-80",
+        "purchaseUrl": "https://www.musicarts.com/boss-tu-80-guitar-tuner-metronome-0061291",
+        "observedAt": "2026-07-19T08:28:24.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 2900,
+          "currency": "USD"
         }
       }
     },
