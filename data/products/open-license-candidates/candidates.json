@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:07:23.000Z",
+  "generatedAt": "2026-07-19T08:11:35.000Z",
   "status": "BLOCKED",
   "catalogReady": false,
   "scope": "Independent trustworthy subset; blocked only on the full 101-product/five-category quota.",
@@ -3153,6 +3153,506 @@
         "procurementSnapshotId": "raw-procurement-jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
         "visualSnapshotId": "visual-jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black",
         "visualImageSha256": "99923fc210f4d29f8946710fcf04a44c75f791a63af60199afdd8db2820cf852"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-201-timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge Light Phosphor Bronze 12-String Acoustic Guitar Strings (10-47)",
+      "modelOrSku": "TS-APB-12L",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47",
+        "httpStatus": 200,
+        "sourceSku": "TS-APB-12L",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 2495,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:10:48.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-12-String-Acoustic-Guitar-Strings-10-47-TS-APB-12L_8ebdf6cd-5c89-4f8a-8644-d4d2249a5b82.jpg?v=1680242723",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 214622,
+        "sha256": "fae22e6be7e668e919ae67279de405f0d98d37b4d3a21786709a9667b3499629"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-201-timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-201-timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47",
+        "rightsSnapshotId": "raw-rights-jade-201-timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47",
+        "procurementSnapshotId": "raw-procurement-jade-201-timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47",
+        "visualSnapshotId": "visual-jade-201-timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47",
+        "visualImageSha256": "fae22e6be7e668e919ae67279de405f0d98d37b4d3a21786709a9667b3499629"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-202-timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge Medium Phosphor Bronze Acoustic Guitar Strings (12-53)",
+      "modelOrSku": "TS-APB-M",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53",
+        "httpStatus": 200,
+        "sourceSku": "TS-APB-M",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1595,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:10:54.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Medium-Phosphor-Bronze-Acoustic-Guitar-Strings-12-53-TS-APB-M_d2ebf246-52ca-45e7-8f83-84d7604fc0e7.jpg?v=1680242729",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 210403,
+        "sha256": "742fdf18da5e46818918295661701ea7e5c6951e70c906cc2a1a47b09b54270e"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-202-timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-202-timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53",
+        "rightsSnapshotId": "raw-rights-jade-202-timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53",
+        "procurementSnapshotId": "raw-procurement-jade-202-timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53",
+        "visualSnapshotId": "visual-jade-202-timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53",
+        "visualImageSha256": "742fdf18da5e46818918295661701ea7e5c6951e70c906cc2a1a47b09b54270e"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-203-timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge Custom Light Phosphor Bronze Acoustic Guitar Strings (11-52)",
+      "modelOrSku": "TS-APB-CL",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52",
+        "httpStatus": 200,
+        "sourceSku": "TS-APB-CL",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1595,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:10:58.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Custom-Light-Phosphor-Bronze-Acoustic-Guitar-Strings-11-52-TS-APB-CL_1e717bf1-837f-41d0-bfc1-5f14d78f32ce.jpg?v=1680242742",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 216117,
+        "sha256": "8e3cc1f50f34f352a72d13af8f4d4849626e917860df5846891c4a53654b8855"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-203-timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-203-timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52",
+        "rightsSnapshotId": "raw-rights-jade-203-timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52",
+        "procurementSnapshotId": "raw-procurement-jade-203-timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52",
+        "visualSnapshotId": "visual-jade-203-timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52",
+        "visualImageSha256": "8e3cc1f50f34f352a72d13af8f4d4849626e917860df5846891c4a53654b8855"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-204-timberidge-classical-guitar-strings-normal-tension",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge Classical Guitar Strings (Normal Tension)",
+      "modelOrSku": "TS-MC-M",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-classical-guitar-strings-normal-tension",
+        "httpStatus": 200,
+        "sourceSku": "TS-MC-M",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1695,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:11:03.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Classical-Guitar-Strings-Normal-Tension-TS-MC-M_44d9dc35-48cc-41d1-b85b-0ae55fa134f0.jpg?v=1680242748",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 175907,
+        "sha256": "8864e8671d84e1b68ed62de8fd7a503ef917bcbdd3e570b564da0419acb38975"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-204-timberidge-classical-guitar-strings-normal-tension.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-204-timberidge-classical-guitar-strings-normal-tension",
+        "rightsSnapshotId": "raw-rights-jade-204-timberidge-classical-guitar-strings-normal-tension",
+        "procurementSnapshotId": "raw-procurement-jade-204-timberidge-classical-guitar-strings-normal-tension",
+        "visualSnapshotId": "visual-jade-204-timberidge-classical-guitar-strings-normal-tension",
+        "visualImageSha256": "8864e8671d84e1b68ed62de8fd7a503ef917bcbdd3e570b564da0419acb38975"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-205-timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Timberidge",
+      "productName": "Timberidge Light Phosphor Bronze Acoustic Guitar Strings (10-47)",
+      "modelOrSku": "TS-APB-L",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47",
+        "httpStatus": 200,
+        "sourceSku": "TS-APB-L",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1595,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:11:12.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-Acoustic-Guitar-Strings-10-47-TS-APB-L_60e1ff03-4a77-4bbb-b87a-a905e52f3265.jpg?v=1680242742",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 213412,
+        "sha256": "54df1546ac1c93e45aefb679b55741c501a72f6a985593d06a6ad3ab914cf3c6"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-205-timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-205-timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47",
+        "rightsSnapshotId": "raw-rights-jade-205-timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47",
+        "procurementSnapshotId": "raw-procurement-jade-205-timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47",
+        "visualSnapshotId": "visual-jade-205-timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47",
+        "visualImageSha256": "54df1546ac1c93e45aefb679b55741c501a72f6a985593d06a6ad3ab914cf3c6"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-206-crossfire-regular-light-bass-guitar-strings-45-100",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Regular Light Bass Guitar Strings (45-100)",
+      "modelOrSku": "CS-BX-R",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-regular-light-bass-guitar-strings-45-100",
+        "httpStatus": 200,
+        "sourceSku": "CS-BX-R",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 2695,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:11:17.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Regular-Light-Bass-Guitar-Strings-45-100-CS-BX-R_83ccd6ac-fb13-4a09-9541-c954d5ff6c8e.jpg?v=1680243797",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 189520,
+        "sha256": "7bbe69631d1efd192b006b2a0e2ef7fe7f8f9fb3142019a73854111c21671e0b"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-206-crossfire-regular-light-bass-guitar-strings-45-100.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-206-crossfire-regular-light-bass-guitar-strings-45-100",
+        "rightsSnapshotId": "raw-rights-jade-206-crossfire-regular-light-bass-guitar-strings-45-100",
+        "procurementSnapshotId": "raw-procurement-jade-206-crossfire-regular-light-bass-guitar-strings-45-100",
+        "visualSnapshotId": "visual-jade-206-crossfire-regular-light-bass-guitar-strings-45-100",
+        "visualImageSha256": "7bbe69631d1efd192b006b2a0e2ef7fe7f8f9fb3142019a73854111c21671e0b"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-207-crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Light 80/20 Bronze Acoustic Guitar Strings (10-47)",
+      "modelOrSku": "CS-A82-L",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47",
+        "httpStatus": 200,
+        "sourceSku": "CS-A82-L",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1195,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:11:22.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-8020-Bronze-Acoustic-Guitar-Strings-10-47-CS-A82-L_3ea1bc09-8e74-42e7-97a9-038c6cecc1b6.jpg?v=1680243797",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 151139,
+        "sha256": "2b90c00644b8a613660bb5d3721a58f3267bdcee840000011cddac38e3ef6717"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-207-crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-207-crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47",
+        "rightsSnapshotId": "raw-rights-jade-207-crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47",
+        "procurementSnapshotId": "raw-procurement-jade-207-crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47",
+        "visualSnapshotId": "visual-jade-207-crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47",
+        "visualImageSha256": "2b90c00644b8a613660bb5d3721a58f3267bdcee840000011cddac38e3ef6717"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-208-crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Medium 80/20 Bronze Acoustic Guitar Strings (12-53)",
+      "modelOrSku": "CS-A82-M",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53",
+        "httpStatus": 200,
+        "sourceSku": "CS-A82-M",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1195,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:11:26.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Medium-8020-Bronze-Acoustic-Guitar-Strings-12-53-CS-A82-M_71be4ecf-2fbf-456b-9b27-3d0ca77409ed.jpg?v=1680243797",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 164883,
+        "sha256": "f6aa26ee19cc2588dad4e28efb33b7bfdd55cb6eb22fae4e06fc9f7758a78ae4"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-208-crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-208-crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53",
+        "rightsSnapshotId": "raw-rights-jade-208-crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53",
+        "procurementSnapshotId": "raw-procurement-jade-208-crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53",
+        "visualSnapshotId": "visual-jade-208-crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53",
+        "visualImageSha256": "f6aa26ee19cc2588dad4e28efb33b7bfdd55cb6eb22fae4e06fc9f7758a78ae4"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-209-crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Light 80/20 Bronze 12-String Acoustic Guitar Strings (10-47)",
+      "modelOrSku": "CS-A82-12L",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47",
+        "httpStatus": 200,
+        "sourceSku": "CS-A82-12L",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1795,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:11:30.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-8020-Bronze-12-String-Acoustic-Guitar-Strings-10-47-CS-A82-12L_6f2e32b6-fe2f-4e3a-9989-8efd340f1318.jpg?v=1680243791",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 168117,
+        "sha256": "11b4a5c2ad2c8134b51a5d34f8149f98092d660089d11c3d66016ce172d0ae83"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-209-crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-209-crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47",
+        "rightsSnapshotId": "raw-rights-jade-209-crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47",
+        "procurementSnapshotId": "raw-procurement-jade-209-crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47",
+        "visualSnapshotId": "visual-jade-209-crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47",
+        "visualImageSha256": "11b4a5c2ad2c8134b51a5d34f8149f98092d660089d11c3d66016ce172d0ae83"
+      },
+      "decision": "accepted",
+      "rejectionReasons": []
+    },
+    {
+      "auditId": "jade-210-crossfire-light-electric-guitar-strings-10-46",
+      "category": "guitar-strings",
+      "supplier": "Explicit retailer catalog syndication: Jade MC Australia",
+      "brand": "Crossfire",
+      "productName": "Crossfire Light Electric Guitar Strings (10-46)",
+      "modelOrSku": "CS-EX-SL",
+      "procurementEvidence": {
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-light-electric-guitar-strings-10-46",
+        "httpStatus": 200,
+        "sourceSku": "CS-EX-SL",
+        "availabilityStatus": "in_stock",
+        "unitPrice": {
+          "amountMinor": 1095,
+          "currency": "AUD"
+        },
+        "observedAt": "2026-07-19T08:11:35.000Z"
+      },
+      "imageEvidence": {
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-Electric-Guitar-Strings-10-46-CS-EX-SL_da3bdbe3-2410-4d1c-97a5-e0abfdbcd0ba.jpg?v=1680243787",
+        "filePageUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "capturedAt": "2026-07-18T19:34:53.489Z",
+        "width": 1200,
+        "height": 1200,
+        "longestEdge": 1200,
+        "format": "jpeg",
+        "bytes": 212120,
+        "sha256": "cb3a95308a2f82de0695d4f9fc452151f8cdf0153f9668ba29099cce904797f8"
+      },
+      "rightsEvidence": {
+        "url": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "license": "Explicit retailer catalog syndication",
+        "licenseUrl": "https://www.jademcaustralia.com.au/pages/media-resources-for-retailers",
+        "exactQuote": "made it easy for you to sell our products online by providing you with a number of 'must haves'",
+        "author": "Jade MC Australia",
+        "capturedAt": "2026-07-19T07:36:03.000Z",
+        "httpStatus": 200,
+        "commercialCatalogReuseScope": "explicit-retailer-catalog-syndication"
+      },
+      "localEvidenceImage": ".agent-runtime/product-media-audit-cache/official-audit/evidence-images/jade-210-crossfire-light-electric-guitar-strings-10-46.jpg",
+      "evidenceBindings": {
+        "sourceAuditId": "source-jade-210-crossfire-light-electric-guitar-strings-10-46",
+        "rightsSnapshotId": "raw-rights-jade-210-crossfire-light-electric-guitar-strings-10-46",
+        "procurementSnapshotId": "raw-procurement-jade-210-crossfire-light-electric-guitar-strings-10-46",
+        "visualSnapshotId": "visual-jade-210-crossfire-light-electric-guitar-strings-10-46",
+        "visualImageSha256": "cb3a95308a2f82de0695d4f9fc452151f8cdf0153f9668ba29099cce904797f8"
       },
       "decision": "accepted",
       "rejectionReasons": []

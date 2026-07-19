@@ -208,6 +208,17 @@ async function runOpenLicenseSubsetMutations(tempRoot) {
     },
     "raw HTTP evidence snapshot is invalid or tampered",
   );
+  await mutateSubset(
+    tempRoot,
+    "image-longest-edge-1199",
+    async (fixtureDir) => {
+      const file = path.join(fixtureDir, "accepted-manifest.json");
+      const doc = JSON.parse(await readFile(file, "utf8"));
+      doc.candidates[0].imageEvidence.longestEdge = 1199;
+      await writeFile(file, JSON.stringify(doc));
+    },
+    "accepted manifest candidate fails one or more hard gates",
+  );
 
   console.log(
     JSON.stringify(
@@ -220,6 +231,7 @@ async function runOpenLicenseSubsetMutations(tempRoot) {
           "formal price and stock bounds violated",
           "attribution author/source mapping tampered",
           "raw HTTP evidence body tampered",
+          "1199px longest edge rejected",
         ],
       },
       null,

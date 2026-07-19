@@ -1264,6 +1264,206 @@
       ]
     },
     {
+      "slug": "jade-201-timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47",
+      "name": "Timberidge Light Phosphor Bronze 12-String Acoustic Guitar Strings (10-47)",
+      "brand": "Timberidge",
+      "categorySlug": "guitar-strings",
+      "description": "Timberidge Light Phosphor Bronze 12-String Acoustic Guitar Strings (10-47), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-12-String-Acoustic-Guitar-Strings-10-47-TS-APB-12L_8ebdf6cd-5c89-4f8a-8644-d4d2249a5b82.jpg?v=1680242723",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-12-String-Acoustic-Guitar-Strings-10-47-TS-APB-12L_8ebdf6cd-5c89-4f8a-8644-d4d2249a5b82.jpg?v=1680242723"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "TS-APB-12L",
+          "name": "TS-APB-12L",
+          "priceMinor": 2495,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-202-timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53",
+      "name": "Timberidge Medium Phosphor Bronze Acoustic Guitar Strings (12-53)",
+      "brand": "Timberidge",
+      "categorySlug": "guitar-strings",
+      "description": "Timberidge Medium Phosphor Bronze Acoustic Guitar Strings (12-53), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Medium-Phosphor-Bronze-Acoustic-Guitar-Strings-12-53-TS-APB-M_d2ebf246-52ca-45e7-8f83-84d7604fc0e7.jpg?v=1680242729",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Medium-Phosphor-Bronze-Acoustic-Guitar-Strings-12-53-TS-APB-M_d2ebf246-52ca-45e7-8f83-84d7604fc0e7.jpg?v=1680242729"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "TS-APB-M",
+          "name": "TS-APB-M",
+          "priceMinor": 1595,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-203-timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52",
+      "name": "Timberidge Custom Light Phosphor Bronze Acoustic Guitar Strings (11-52)",
+      "brand": "Timberidge",
+      "categorySlug": "guitar-strings",
+      "description": "Timberidge Custom Light Phosphor Bronze Acoustic Guitar Strings (11-52), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Custom-Light-Phosphor-Bronze-Acoustic-Guitar-Strings-11-52-TS-APB-CL_1e717bf1-837f-41d0-bfc1-5f14d78f32ce.jpg?v=1680242742",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Custom-Light-Phosphor-Bronze-Acoustic-Guitar-Strings-11-52-TS-APB-CL_1e717bf1-837f-41d0-bfc1-5f14d78f32ce.jpg?v=1680242742"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "TS-APB-CL",
+          "name": "TS-APB-CL",
+          "priceMinor": 1595,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-204-timberidge-classical-guitar-strings-normal-tension",
+      "name": "Timberidge Classical Guitar Strings (Normal Tension)",
+      "brand": "Timberidge",
+      "categorySlug": "guitar-strings",
+      "description": "Timberidge Classical Guitar Strings (Normal Tension), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Classical-Guitar-Strings-Normal-Tension-TS-MC-M_44d9dc35-48cc-41d1-b85b-0ae55fa134f0.jpg?v=1680242748",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Classical-Guitar-Strings-Normal-Tension-TS-MC-M_44d9dc35-48cc-41d1-b85b-0ae55fa134f0.jpg?v=1680242748"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "TS-MC-M",
+          "name": "TS-MC-M",
+          "priceMinor": 1695,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-205-timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47",
+      "name": "Timberidge Light Phosphor Bronze Acoustic Guitar Strings (10-47)",
+      "brand": "Timberidge",
+      "categorySlug": "guitar-strings",
+      "description": "Timberidge Light Phosphor Bronze Acoustic Guitar Strings (10-47), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-Acoustic-Guitar-Strings-10-47-TS-APB-L_60e1ff03-4a77-4bbb-b87a-a905e52f3265.jpg?v=1680242742",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-Acoustic-Guitar-Strings-10-47-TS-APB-L_60e1ff03-4a77-4bbb-b87a-a905e52f3265.jpg?v=1680242742"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "TS-APB-L",
+          "name": "TS-APB-L",
+          "priceMinor": 1595,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-206-crossfire-regular-light-bass-guitar-strings-45-100",
+      "name": "Crossfire Regular Light Bass Guitar Strings (45-100)",
+      "brand": "Crossfire",
+      "categorySlug": "guitar-strings",
+      "description": "Crossfire Regular Light Bass Guitar Strings (45-100), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Regular-Light-Bass-Guitar-Strings-45-100-CS-BX-R_83ccd6ac-fb13-4a09-9541-c954d5ff6c8e.jpg?v=1680243797",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Regular-Light-Bass-Guitar-Strings-45-100-CS-BX-R_83ccd6ac-fb13-4a09-9541-c954d5ff6c8e.jpg?v=1680243797"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CS-BX-R",
+          "name": "CS-BX-R",
+          "priceMinor": 2695,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-207-crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47",
+      "name": "Crossfire Light 80/20 Bronze Acoustic Guitar Strings (10-47)",
+      "brand": "Crossfire",
+      "categorySlug": "guitar-strings",
+      "description": "Crossfire Light 80/20 Bronze Acoustic Guitar Strings (10-47), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-8020-Bronze-Acoustic-Guitar-Strings-10-47-CS-A82-L_3ea1bc09-8e74-42e7-97a9-038c6cecc1b6.jpg?v=1680243797",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-8020-Bronze-Acoustic-Guitar-Strings-10-47-CS-A82-L_3ea1bc09-8e74-42e7-97a9-038c6cecc1b6.jpg?v=1680243797"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CS-A82-L",
+          "name": "CS-A82-L",
+          "priceMinor": 1195,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-208-crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53",
+      "name": "Crossfire Medium 80/20 Bronze Acoustic Guitar Strings (12-53)",
+      "brand": "Crossfire",
+      "categorySlug": "guitar-strings",
+      "description": "Crossfire Medium 80/20 Bronze Acoustic Guitar Strings (12-53), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Medium-8020-Bronze-Acoustic-Guitar-Strings-12-53-CS-A82-M_71be4ecf-2fbf-456b-9b27-3d0ca77409ed.jpg?v=1680243797",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Medium-8020-Bronze-Acoustic-Guitar-Strings-12-53-CS-A82-M_71be4ecf-2fbf-456b-9b27-3d0ca77409ed.jpg?v=1680243797"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CS-A82-M",
+          "name": "CS-A82-M",
+          "priceMinor": 1195,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-209-crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47",
+      "name": "Crossfire Light 80/20 Bronze 12-String Acoustic Guitar Strings (10-47)",
+      "brand": "Crossfire",
+      "categorySlug": "guitar-strings",
+      "description": "Crossfire Light 80/20 Bronze 12-String Acoustic Guitar Strings (10-47), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-8020-Bronze-12-String-Acoustic-Guitar-Strings-10-47-CS-A82-12L_6f2e32b6-fe2f-4e3a-9989-8efd340f1318.jpg?v=1680243791",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-8020-Bronze-12-String-Acoustic-Guitar-Strings-10-47-CS-A82-12L_6f2e32b6-fe2f-4e3a-9989-8efd340f1318.jpg?v=1680243791"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CS-A82-12L",
+          "name": "CS-A82-12L",
+          "priceMinor": 1795,
+          "stock": 24
+        }
+      ]
+    },
+    {
+      "slug": "jade-210-crossfire-light-electric-guitar-strings-10-46",
+      "name": "Crossfire Light Electric Guitar Strings (10-46)",
+      "brand": "Crossfire",
+      "categorySlug": "guitar-strings",
+      "description": "Crossfire Light Electric Guitar Strings (10-46), documented by the manufacturer's Australian distributor catalog.",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-Electric-Guitar-Strings-10-46-CS-EX-SL_da3bdbe3-2410-4d1c-97a5-e0abfdbcd0ba.jpg?v=1680243787",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-Electric-Guitar-Strings-10-46-CS-EX-SL_da3bdbe3-2410-4d1c-97a5-e0abfdbcd0ba.jpg?v=1680243787"
+      ],
+      "status": "DRAFT",
+      "variants": [
+        {
+          "sku": "CS-EX-SL",
+          "name": "CS-EX-SL",
+          "priceMinor": 1095,
+          "stock": 24
+        }
+      ]
+    },
+    {
       "slug": "kyser-kg6b",
       "name": "Quick-Change Guitar Capo, Black",
       "brand": "Kyser",
@@ -2397,6 +2597,186 @@
         "availabilityStatus": "in_stock",
         "originalPrice": {
           "amountMinor": 4995,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-201-timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47",
+      "importSku": "TS-APB-12L",
+      "sitePrice": {
+        "amountMinor": 2495,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "TS-APB-12L",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47",
+        "observedAt": "2026-07-19T08:10:48.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 2495,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-202-timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53",
+      "importSku": "TS-APB-M",
+      "sitePrice": {
+        "amountMinor": 1595,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "TS-APB-M",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53",
+        "observedAt": "2026-07-19T08:10:54.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1595,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-203-timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52",
+      "importSku": "TS-APB-CL",
+      "sitePrice": {
+        "amountMinor": 1595,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "TS-APB-CL",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52",
+        "observedAt": "2026-07-19T08:10:58.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1595,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-204-timberidge-classical-guitar-strings-normal-tension",
+      "importSku": "TS-MC-M",
+      "sitePrice": {
+        "amountMinor": 1695,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "TS-MC-M",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-classical-guitar-strings-normal-tension",
+        "observedAt": "2026-07-19T08:11:03.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1695,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-205-timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47",
+      "importSku": "TS-APB-L",
+      "sitePrice": {
+        "amountMinor": 1595,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "TS-APB-L",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47",
+        "observedAt": "2026-07-19T08:11:12.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1595,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-206-crossfire-regular-light-bass-guitar-strings-45-100",
+      "importSku": "CS-BX-R",
+      "sitePrice": {
+        "amountMinor": 2695,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CS-BX-R",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-regular-light-bass-guitar-strings-45-100",
+        "observedAt": "2026-07-19T08:11:17.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 2695,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-207-crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47",
+      "importSku": "CS-A82-L",
+      "sitePrice": {
+        "amountMinor": 1195,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CS-A82-L",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47",
+        "observedAt": "2026-07-19T08:11:22.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1195,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-208-crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53",
+      "importSku": "CS-A82-M",
+      "sitePrice": {
+        "amountMinor": 1195,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CS-A82-M",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53",
+        "observedAt": "2026-07-19T08:11:26.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1195,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-209-crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47",
+      "importSku": "CS-A82-12L",
+      "sitePrice": {
+        "amountMinor": 1795,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CS-A82-12L",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47",
+        "observedAt": "2026-07-19T08:11:30.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1795,
+          "currency": "AUD"
+        }
+      }
+    },
+    {
+      "auditId": "jade-210-crossfire-light-electric-guitar-strings-10-46",
+      "importSku": "CS-EX-SL",
+      "sitePrice": {
+        "amountMinor": 1095,
+        "currency": "USD"
+      },
+      "procurement": {
+        "sourceSku": "CS-EX-SL",
+        "purchaseUrl": "https://www.jademcaustralia.com.au/products/crossfire-light-electric-guitar-strings-10-46",
+        "observedAt": "2026-07-19T08:11:35.000Z",
+        "availabilityStatus": "in_stock",
+        "originalPrice": {
+          "amountMinor": 1095,
           "currency": "AUD"
         }
       }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-07-19T08:07:23.000Z",
+  "generatedAt": "2026-07-19T08:11:35.000Z",
   "decisions": [
     {
       "auditId": "open-korg-ma-2",
@@ -692,6 +692,116 @@
       "visualDecision": "accepted",
       "cameraOrigin": "verified-photograph",
       "observation": "Multiple photographic views show fabric weave, zipper seams, natural wrinkles, and hardware highlights.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-201-timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47",
+      "sku": "TS-APB-12L",
+      "category": "guitar-strings",
+      "imageSha256": "fae22e6be7e668e919ae67279de405f0d98d37b4d3a21786709a9667b3499629",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The sealed package shows photographic foil wrinkles, reflections, crimped edges, and surface variation.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-202-timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53",
+      "sku": "TS-APB-M",
+      "category": "guitar-strings",
+      "imageSha256": "742fdf18da5e46818918295661701ea7e5c6951e70c906cc2a1a47b09b54270e",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The sealed package shows photographic foil wrinkles, reflections, crimped edges, and surface variation.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-203-timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52",
+      "sku": "TS-APB-CL",
+      "category": "guitar-strings",
+      "imageSha256": "8e3cc1f50f34f352a72d13af8f4d4849626e917860df5846891c4a53654b8855",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The sealed package shows photographic foil wrinkles, reflections, crimped edges, and surface variation.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-204-timberidge-classical-guitar-strings-normal-tension",
+      "sku": "TS-MC-M",
+      "category": "guitar-strings",
+      "imageSha256": "8864e8671d84e1b68ed62de8fd7a503ef917bcbdd3e570b564da0419acb38975",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The sealed package shows photographic foil wrinkles, reflections, crimped edges, and surface variation.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-205-timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47",
+      "sku": "TS-APB-L",
+      "category": "guitar-strings",
+      "imageSha256": "54df1546ac1c93e45aefb679b55741c501a72f6a985593d06a6ad3ab914cf3c6",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The sealed package shows photographic foil wrinkles, reflections, crimped edges, and surface variation.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-206-crossfire-regular-light-bass-guitar-strings-45-100",
+      "sku": "CS-BX-R",
+      "category": "guitar-strings",
+      "imageSha256": "7bbe69631d1efd192b006b2a0e2ef7fe7f8f9fb3142019a73854111c21671e0b",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete package shows photographic cardboard edge texture, minor bowing, print texture, and physical depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-207-crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47",
+      "sku": "CS-A82-L",
+      "category": "guitar-strings",
+      "imageSha256": "2b90c00644b8a613660bb5d3721a58f3267bdcee840000011cddac38e3ef6717",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete package shows photographic cardboard edge texture, minor bowing, print texture, and physical depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-208-crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53",
+      "sku": "CS-A82-M",
+      "category": "guitar-strings",
+      "imageSha256": "f6aa26ee19cc2588dad4e28efb33b7bfdd55cb6eb22fae4e06fc9f7758a78ae4",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete package shows photographic cardboard edge texture, minor bowing, print texture, and physical depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-209-crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47",
+      "sku": "CS-A82-12L",
+      "category": "guitar-strings",
+      "imageSha256": "11b4a5c2ad2c8134b51a5d34f8149f98092d660089d11c3d66016ce172d0ae83",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete package shows photographic cardboard edge texture, minor bowing, print texture, and physical depth.",
+      "reviewedAt": "2026-07-18T19:34:53.489Z",
+      "reviewer": "Product agent"
+    },
+    {
+      "auditId": "jade-210-crossfire-light-electric-guitar-strings-10-46",
+      "sku": "CS-EX-SL",
+      "category": "guitar-strings",
+      "imageSha256": "cb3a95308a2f82de0695d4f9fc452151f8cdf0153f9668ba29099cce904797f8",
+      "visualDecision": "accepted",
+      "cameraOrigin": "verified-photograph",
+      "observation": "The complete package shows photographic cardboard edge texture, minor bowing, print texture, and physical depth.",
       "reviewedAt": "2026-07-18T19:34:53.489Z",
       "reviewer": "Product agent"
     },

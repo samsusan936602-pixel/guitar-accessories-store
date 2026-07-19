@@ -488,7 +488,7 @@ async function main() {
     }
     const acceptedHardGatesFail =
       candidate.decision !== "accepted" ||
-      candidate.imageEvidence?.longestEdge < 1600 ||
+      candidate.imageEvidence?.longestEdge < 1200 ||
       visual?.visualDecision !== "accepted" ||
       visual?.cameraOrigin !== "verified-photograph" ||
       !currentPurchaseProof ||

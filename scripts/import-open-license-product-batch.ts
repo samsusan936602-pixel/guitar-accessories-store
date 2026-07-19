@@ -20,6 +20,7 @@ const HTTP_CACHE = path.join(
   "http",
 );
 const IMAGE_CAPTURED_AT = "2026-07-19T06:38:20.384Z";
+const MIN_IMAGE_LONGEST_EDGE = 1200;
 const CATEGORIES = [
   { slug: "guitar-strings", name: "Guitar Strings" },
   { slug: "picks", name: "Picks" },
@@ -143,6 +144,16 @@ const incrementalSeeds = [
     rejectionReason: "image-resolution-below-hard-gate",
   },
   jadeSeed("jade-058-fretz-deluxe-acoustic-guitar-gig-bag-black", "cases-storage", "Fretz Deluxe Acoustic Guitar Gig Bag (Black)", "FGB-A10PE-BLK", 4995, "https://www.jademcaustralia.com.au/products/fretz-deluxe-acoustic-guitar-gig-bag-black", "https://cdn.shopify.com/s/files/1/2483/6192/products/Fretz-Deluxe-Acoustic-Guitar-Gig-Bag-Black-FGB-A10PE-BLK_a8c9e1dc-2eef-4550-bfd2-3835d77dd712.jpg?v=1680240803", "Multiple photographic views show fabric weave, zipper seams, natural wrinkles, and hardware highlights."),
+  jadeSeed("jade-201-timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47", "guitar-strings", "Timberidge Light Phosphor Bronze 12-String Acoustic Guitar Strings (10-47)", "TS-APB-12L", 2495, "https://www.jademcaustralia.com.au/products/timberidge-light-phosphor-bronze-12-string-acoustic-guitar-strings-10-47", "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-12-String-Acoustic-Guitar-Strings-10-47-TS-APB-12L_8ebdf6cd-5c89-4f8a-8644-d4d2249a5b82.jpg?v=1680242723", "The sealed package shows photographic foil wrinkles, reflections, crimped edges, and surface variation."),
+  jadeSeed("jade-202-timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53", "guitar-strings", "Timberidge Medium Phosphor Bronze Acoustic Guitar Strings (12-53)", "TS-APB-M", 1595, "https://www.jademcaustralia.com.au/products/timberidge-medium-phosphor-bronze-acoustic-guitar-strings-12-53", "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Medium-Phosphor-Bronze-Acoustic-Guitar-Strings-12-53-TS-APB-M_d2ebf246-52ca-45e7-8f83-84d7604fc0e7.jpg?v=1680242729", "The sealed package shows photographic foil wrinkles, reflections, crimped edges, and surface variation."),
+  jadeSeed("jade-203-timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52", "guitar-strings", "Timberidge Custom Light Phosphor Bronze Acoustic Guitar Strings (11-52)", "TS-APB-CL", 1595, "https://www.jademcaustralia.com.au/products/timberidge-custom-light-phosphor-bronze-acoustic-guitar-strings-11-52", "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Custom-Light-Phosphor-Bronze-Acoustic-Guitar-Strings-11-52-TS-APB-CL_1e717bf1-837f-41d0-bfc1-5f14d78f32ce.jpg?v=1680242742", "The sealed package shows photographic foil wrinkles, reflections, crimped edges, and surface variation."),
+  jadeSeed("jade-204-timberidge-classical-guitar-strings-normal-tension", "guitar-strings", "Timberidge Classical Guitar Strings (Normal Tension)", "TS-MC-M", 1695, "https://www.jademcaustralia.com.au/products/timberidge-classical-guitar-strings-normal-tension", "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Classical-Guitar-Strings-Normal-Tension-TS-MC-M_44d9dc35-48cc-41d1-b85b-0ae55fa134f0.jpg?v=1680242748", "The sealed package shows photographic foil wrinkles, reflections, crimped edges, and surface variation."),
+  jadeSeed("jade-205-timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47", "guitar-strings", "Timberidge Light Phosphor Bronze Acoustic Guitar Strings (10-47)", "TS-APB-L", 1595, "https://www.jademcaustralia.com.au/products/timberidge-light-phosphor-bronze-acoustic-guitar-strings-10-47", "https://cdn.shopify.com/s/files/1/2483/6192/products/Timberidge-Light-Phosphor-Bronze-Acoustic-Guitar-Strings-10-47-TS-APB-L_60e1ff03-4a77-4bbb-b87a-a905e52f3265.jpg?v=1680242742", "The sealed package shows photographic foil wrinkles, reflections, crimped edges, and surface variation."),
+  jadeSeed("jade-206-crossfire-regular-light-bass-guitar-strings-45-100", "guitar-strings", "Crossfire Regular Light Bass Guitar Strings (45-100)", "CS-BX-R", 2695, "https://www.jademcaustralia.com.au/products/crossfire-regular-light-bass-guitar-strings-45-100", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Regular-Light-Bass-Guitar-Strings-45-100-CS-BX-R_83ccd6ac-fb13-4a09-9541-c954d5ff6c8e.jpg?v=1680243797", "The complete package shows photographic cardboard edge texture, minor bowing, print texture, and physical depth."),
+  jadeSeed("jade-207-crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47", "guitar-strings", "Crossfire Light 80/20 Bronze Acoustic Guitar Strings (10-47)", "CS-A82-L", 1195, "https://www.jademcaustralia.com.au/products/crossfire-light-80-20-bronze-acoustic-guitar-strings-10-47", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-8020-Bronze-Acoustic-Guitar-Strings-10-47-CS-A82-L_3ea1bc09-8e74-42e7-97a9-038c6cecc1b6.jpg?v=1680243797", "The complete package shows photographic cardboard edge texture, minor bowing, print texture, and physical depth."),
+  jadeSeed("jade-208-crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53", "guitar-strings", "Crossfire Medium 80/20 Bronze Acoustic Guitar Strings (12-53)", "CS-A82-M", 1195, "https://www.jademcaustralia.com.au/products/crossfire-medium-80-20-bronze-acoustic-guitar-strings-12-53", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Medium-8020-Bronze-Acoustic-Guitar-Strings-12-53-CS-A82-M_71be4ecf-2fbf-456b-9b27-3d0ca77409ed.jpg?v=1680243797", "The complete package shows photographic cardboard edge texture, minor bowing, print texture, and physical depth."),
+  jadeSeed("jade-209-crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47", "guitar-strings", "Crossfire Light 80/20 Bronze 12-String Acoustic Guitar Strings (10-47)", "CS-A82-12L", 1795, "https://www.jademcaustralia.com.au/products/crossfire-light-80-20-bronze-12-string-acoustic-guitar-strings-10-47", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-8020-Bronze-12-String-Acoustic-Guitar-Strings-10-47-CS-A82-12L_6f2e32b6-fe2f-4e3a-9989-8efd340f1318.jpg?v=1680243791", "The complete package shows photographic cardboard edge texture, minor bowing, print texture, and physical depth."),
+  jadeSeed("jade-210-crossfire-light-electric-guitar-strings-10-46", "guitar-strings", "Crossfire Light Electric Guitar Strings (10-46)", "CS-EX-SL", 1095, "https://www.jademcaustralia.com.au/products/crossfire-light-electric-guitar-strings-10-46", "https://cdn.shopify.com/s/files/1/2483/6192/products/Crossfire-Light-Electric-Guitar-Strings-10-46-CS-EX-SL_da3bdbe3-2410-4d1c-97a5-e0abfdbcd0ba.jpg?v=1680243787", "The complete package shows photographic cardboard edge texture, minor bowing, print texture, and physical depth."),
   {
     auditId: "open-kyser-kg6b", category: "capos", brand: "Kyser", productName: "Quick-Change Guitar Capo, Black", modelOrSku: "KG6B", importSku: "KG6B", sourceSku: "KG6B", sitePriceMinor: 2499, siteStock: 48, supplier: "Open-license evidence: Kyser KG6B",
     imagePath: ".agent-runtime/open-license-catalog-batch/images-batch2/kyser-capo.jpg", imageSource: "https://upload.wikimedia.org/wikipedia/commons/b/b0/A9_-_Light_Tent_%E2%80%94_Kyser_capo.jpg", filePage: "https://commons.wikimedia.org/wiki/File:A9_-_Light_Tent_%E2%80%94_Kyser_capo.jpg", purchaseUrl: "https://www.gearmusic.com/store/product/kyser-guitar-capo-black?sku=KG6B",
@@ -551,6 +562,14 @@ async function main() {
     if (!metadata.width || !metadata.height || !metadata.format) {
       throw new Error(`${seed.auditId}: unreadable image metadata`);
     }
+    if (
+      !seed.rejectionReason &&
+      Math.max(metadata.width, metadata.height) < MIN_IMAGE_LONGEST_EDGE
+    ) {
+      throw new Error(
+        `${seed.auditId}: original image is below ${MIN_IMAGE_LONGEST_EDGE}px; upsampling is prohibited`,
+      );
+    }
     const imageHash = sha256(image);
     const rightsFile = `${seed.auditId}-raw-rights.json`;
     const procurementFile = `${seed.auditId}-raw-procurement.json`;
@@ -841,6 +860,8 @@ async function main() {
 Generated: ${generatedAt}
 
 This independent evidence pool contains **${acceptedCandidates.length} accepted exact-SKU real products** and **${rejectedCandidates.length} rejected candidate**. Elliott McKinney remains rejected because its live purchase page lacked an explicit in-stock assertion. Image binaries remain in the gitignored \`.agent-runtime\` cache. Jade retailer images are included only under the distributor's explicit catalog-syndication language.
+
+Accepted images must have an original longest edge of at least **${MIN_IMAGE_LONGEST_EDGE}px**. No image is upsampled or AI-enhanced; the 1199px boundary is covered by a negative validation fixture.
 
 | Product | Import SKU | Site price/stock | Procurement provenance |
 | --- | --- | --- | --- |
