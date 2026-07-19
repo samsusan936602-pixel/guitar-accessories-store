@@ -48,10 +48,18 @@ export function Footer() {
           </div>
           <div>
             <h2 className="font-display text-xl font-semibold text-forest">Company</h2>
-            <ul className="mt-4 space-y-4 text-sm text-muted">
+            <ul className="mt-4 space-y-1 text-sm text-muted">
               <li><span>Our story</span></li>
               <li><span>Journal</span></li>
               <li><span>Privacy</span></li>
+              <li>
+                <Link
+                  href="/image-credits"
+                  className="inline-flex min-h-11 items-center hover:text-terracotta"
+                >
+                  Image credits
+                </Link>
+              </li>
             </ul>
           </div>
         </div>
