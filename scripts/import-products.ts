@@ -49,6 +49,10 @@ export function loadData(): ProductFile {
 }
 
 export function validate(data: ProductFile): void {
+  if (data.currency !== "USD") {
+    throw new Error(`Unsupported product currency: ${data.currency}. Expected USD.`);
+  }
+
   const categorySlugs = new Set(data.categories.map((c) => c.slug));
   const productSlugs = new Set<string>();
   const skus = new Set<string>();

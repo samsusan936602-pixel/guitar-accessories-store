@@ -91,8 +91,8 @@ export function ProductDetail({ product }: ProductDetailProps) {
 
         <p className="text-3xl font-semibold tabular-nums text-[var(--ink)]">
           {selectedVariant
-            ? formatPrice(selectedVariant.priceMinor)
-            : formatPrice(product.variants[0]?.priceMinor ?? 0)}
+            ? formatPrice(selectedVariant.priceMinor, selectedVariant.currency)
+            : formatPrice(product.variants[0]?.priceMinor ?? 0, product.variants[0]?.currency)}
         </p>
 
         <div>

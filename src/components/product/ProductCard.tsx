@@ -4,10 +4,12 @@ import { formatPrice } from "@/lib/utils";
 import { ProductImage } from "./ProductImage";
 
 export function ProductCard({ product }: { product: Product }) {
-  const price =
+  const lowestPriceVariant =
     product.variants.length > 0
-      ? Math.min(...product.variants.map((variant) => variant.priceMinor))
-      : 0;
+      ? product.variants.reduce((lowest, variant) =>
+          variant.priceMinor < lowest.priceMinor ? variant : lowest
+        )
+      : null;
 
   return (
     <Link href={`/products/${product.slug}`} className="group block rounded-lg">
@@ -30,7 +32,7 @@ export function ProductCard({ product }: { product: Product }) {
           {product.name}
         </h3>
         <p className="pt-1 text-base font-semibold tabular-nums text-[var(--forest)]">
-          {formatPrice(price)}
+          {formatPrice(lowestPriceVariant?.priceMinor ?? 0, lowestPriceVariant?.currency)}
         </p>
       </div>
     </Link>

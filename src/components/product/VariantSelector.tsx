@@ -31,7 +31,7 @@ export function VariantSelector({ variants, selectedId, onSelect }: VariantSelec
             )}
           >
             <span>{v.name}</span>
-            <span className="ml-2 text-xs tabular-nums">{formatPrice(v.priceMinor)}</span>
+            <span className="ml-2 text-xs tabular-nums">{formatPrice(v.priceMinor, v.currency)}</span>
             {selectedId === v.id && <span className="sr-only"> Selected</span>}
             {!v.available && <span className="ml-2 text-xs font-semibold">Unavailable</span>}
           </button>
