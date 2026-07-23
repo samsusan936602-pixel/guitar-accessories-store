@@ -1,0 +1,10 @@
+[Unit]
+Description=Check JASNGUY QUAVENTA origin health
+After=jasnguyquaventa-web.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/curl --fail --silent --show-error --max-time 15 http://127.0.0.1:3199/api/health
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict

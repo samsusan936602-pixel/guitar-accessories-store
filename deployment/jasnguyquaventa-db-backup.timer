@@ -1,0 +1,10 @@
+[Unit]
+Description=Run JASNGUY QUAVENTA PostgreSQL backup daily
+
+[Timer]
+OnCalendar=*-*-* 03:25:00 UTC
+Persistent=true
+RandomizedDelaySec=10m
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,14 @@
+[Unit]
+Description=JASNGUY QUAVENTA PostgreSQL backup
+After=postgresql.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/jasnguyquaventa-db-backup
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/backups/jasnguyquaventa-web
