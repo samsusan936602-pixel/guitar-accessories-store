@@ -1,10 +1,10 @@
 schema_version: "1.0.0"
-revision: 3
+revision: 4
 site_id: SITE-12
 project_name: guitar-accessories-store
 mode: production
 runtime_mode: node_server
-status: USER_REVIEW
+status: DONE
 priority: 1
 scope_class: standardized_mvp
 contract:
@@ -76,5 +76,5 @@ content_governance:
 ownership:
   shared_files_owner: site-controller
   production_mutation_owner: deployment-operator
-updated_by: architect
-updated_at: "2026-07-23T11:18:18.5529911Z"
+updated_by: site-controller
+updated_at: "2026-07-23T12:46:00Z"

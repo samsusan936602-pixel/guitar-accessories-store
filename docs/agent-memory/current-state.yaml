@@ -1,14 +1,14 @@
 schema_version: "1.0.0"
-revision: 11
+revision: 12
 site_id: SITE-12
-state: USER_REVIEW
+state: DONE
 fact_policy:
   only_merged_and_verified: true
   evidence_required: true
   worker_inferences_allowed: false
 contract:
   version: 1
-  commit: pending
+  commit: 76f1ef833b0e27d9c33104bad153078e7b1494ec
   sha256: CE9A9A3DAD73C4AE89A78BC91A5709952038E2530481467BDC654C140B6E4263
 verified_facts:
   - fact_id: FACT-INITIAL-001
@@ -123,6 +123,43 @@ verified_facts:
       - reports/qa-self-review.md
     invalidated_by:
       - A later catalog or attribution change
+  - fact_id: FACT-DEPLOYMENT-001
+    category: deployment
+    statement: Release 20260723T122118Z is active on the EC2 origin and is publicly available through Cloudflare at https://jasnguyquaventa.com with strict TLS.
+    last_verified_at: "2026-07-23T20:46:00+08:00"
+    evidence_refs:
+      - reports/deployment-2026-07-23.md
+      - deployment/jasnguyquaventa-web.service
+    invalidated_by:
+      - A later production release or rollback
+  - fact_id: FACT-PRODUCTION-DATA-001
+    category: data
+    statement: The production PostgreSQL database was reset before migration and contains the reviewed catalog of 101 products.
+    last_verified_at: "2026-07-23T20:46:00+08:00"
+    evidence_refs:
+      - reports/deployment-2026-07-23.md
+      - prisma/migrations/20260723114500_init/migration.sql
+    invalidated_by:
+      - A later production database reset or catalog import
+  - fact_id: FACT-EMAIL-001
+    category: deployment
+    statement: Cloudflare Email Routing actively forwards support@jasnguyquaventa.com to the verified Gmail destination, and Brevo reports the sender domain verified and authenticated with DKIM and DMARC.
+    last_verified_at: "2026-07-23T20:46:00+08:00"
+    evidence_refs:
+      - reports/deployment-2026-07-23.md
+    invalidated_by:
+      - A later DNS, destination-address, routing-rule, or Brevo-domain change
+  - fact_id: FACT-OPERATIONS-001
+    category: deployment
+    statement: Production has daily validated PostgreSQL backups with seven-day retention and a five-minute systemd health-check timer.
+    last_verified_at: "2026-07-23T20:46:00+08:00"
+    evidence_refs:
+      - reports/deployment-2026-07-23.md
+      - deployment/backup-production-db.sh
+      - deployment/jasnguyquaventa-db-backup.timer
+      - deployment/jasnguyquaventa-healthcheck.timer
+    invalidated_by:
+      - A later operations configuration change
 volatile_state_policy:
   storage: .agent-runtime/<run-id>/
   expires_when: The corresponding run ends or is superseded by a new run.
@@ -132,5 +169,5 @@ operational_state_policy:
 structural_state_policy:
   storage: docs/agent-memory/current-state.yaml
   expires_when: A related decision is formally superseded or its evidence becomes invalid.
-last_verified_at: "2026-07-19T17:29:01+08:00"
+last_verified_at: "2026-07-23T20:46:00+08:00"
 updated_by: site-controller
