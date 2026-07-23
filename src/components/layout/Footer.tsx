@@ -64,9 +64,18 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-12 border-t border-line pt-7">
-          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">
-            &copy; 2026 Common Chord
-          </p>
+          <div className="flex flex-col gap-3 text-xs text-muted sm:flex-row sm:items-end sm:justify-between">
+            <p className="font-semibold uppercase tracking-[0.14em]">
+              &copy; 2026 Common Chord
+            </p>
+            <address className="not-italic leading-5 sm:text-right">
+              <span className="block font-semibold uppercase tracking-[0.14em] text-forest">
+                JASNGUY QUAVENTA LLC
+              </span>
+              <span className="block">30 3rd St Suite 1133, San Francisco, CA 94103</span>
+              <span className="block">San Francisco County</span>
+            </address>
+          </div>
         </div>
       </div>
     </footer>
