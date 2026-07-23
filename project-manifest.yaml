@@ -9,8 +9,8 @@ priority: 1
 scope_class: standardized_mvp
 contract:
   version: 1
-  commit: null
-  sha256: CE9A9A3DAD73C4AE89A78BC91A5709952038E2530481467BDC654C140B6E4263
+  commit: 76f1ef833b0e27d9c33104bad153078e7b1494ec
+  sha256: ce9a9a3dad73c4ae89a78bc91a5709952038e2530481467bdc654c140b6e4263
 budgets:
   target_wall_clock_minutes: 195
   hard_wall_clock_minutes: 240
