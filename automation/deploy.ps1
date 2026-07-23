@@ -114,7 +114,7 @@ if (-not $Apply) {
         current_path = $CurrentPath
         shared_path = $SharedPath
         release_id = $releaseId
-        excluded = @('.git', 'node_modules', '.next', 'out', '.env*', '.agent-runtime', 'coverage', 'test-results', 'playwright-report')
+        excluded = @('.git', 'node_modules', '.next', 'out', '.env*', '.agent-runtime', '.playwright-cli', 'coverage', 'test-results', 'playwright-report', 'output', 'data/raw', 'docs', 'reports', 'test')
     } | ConvertTo-Json -Depth 3
     return
 }
@@ -131,7 +131,9 @@ try {
     & tar -czf $archive -C $source `
         --exclude=.git --exclude=node_modules --exclude=.next --exclude=out `
         --exclude=.env --exclude=.env.* --exclude=.agent-runtime `
-        --exclude=coverage --exclude=test-results --exclude=playwright-report .
+        --exclude=.playwright-cli --exclude=coverage --exclude=test-results `
+        --exclude=playwright-report --exclude=output --exclude=data/raw `
+        --exclude=docs --exclude=reports --exclude=test .
     if ($LASTEXITCODE -ne 0) { throw 'Source archive creation failed.' }
 
     & scp @transportArguments -- $archive "${RemoteHost}:$remoteArchive"
