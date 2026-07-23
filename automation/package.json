@@ -1,0 +1,12 @@
+{
+  "name": "multi-site-website-sop-automation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "validate:site-template": "node site-validator-cli.mjs --manifest ../site-template/templates/project-manifest.yaml --features ../site-template/templates/feature-matrix.yaml"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

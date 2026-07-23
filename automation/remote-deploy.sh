@@ -1,0 +1,179 @@
+#!/usr/bin/env bash
+set -Eeuo pipefail
+
+apply=0
+site_id=''
+archive=''
+site_root=''
+release_root=''
+current_path=''
+shared_path=''
+runtime_mode=''
+systemd_unit=''
+health_url=''
+server_lock_key=''
+migration_lock_key=''
+release_id=''
+keep_releases=3
+
+usage() {
+  echo 'usage: remote-deploy.sh --site-id ID --archive FILE --site-root /var/www/SITE --release-root /var/www/SITE/releases --current-path /var/www/SITE/current --shared-path /var/www/SITE/shared --runtime-mode static_export|node_server --server-lock-key KEY --release-id ID --health-url URL [--systemd-unit UNIT] [--migration-lock-key KEY] [--keep-releases N] [--apply]'
+}
+
+while (($#)); do
+  case "$1" in
+    --site-id) site_id=${2-}; shift 2 ;;
+    --archive) archive=${2-}; shift 2 ;;
+    --site-root) site_root=${2-}; shift 2 ;;
+    --release-root) release_root=${2-}; shift 2 ;;
+    --current-path) current_path=${2-}; shift 2 ;;
+    --shared-path) shared_path=${2-}; shift 2 ;;
+    --runtime-mode) runtime_mode=${2-}; shift 2 ;;
+    --systemd-unit) systemd_unit=${2-}; shift 2 ;;
+    --health-url) health_url=${2-}; shift 2 ;;
+    --server-lock-key) server_lock_key=${2-}; shift 2 ;;
+    --migration-lock-key) migration_lock_key=${2-}; shift 2 ;;
+    --release-id) release_id=${2-}; shift 2 ;;
+    --keep-releases) keep_releases=${2-}; shift 2 ;;
+    --apply) apply=1; shift ;;
+    -h|--help) usage; exit 0 ;;
+    *) echo "unknown argument: $1" >&2; usage >&2; exit 2 ;;
+  esac
+done
+
+[[ $site_id =~ ^[A-Za-z0-9][A-Za-z0-9._-]*$ ]] || { echo 'invalid site id' >&2; exit 2; }
+[[ $release_id =~ ^[0-9]{8}T[0-9]{6}Z$ ]] || { echo 'invalid release id' >&2; exit 2; }
+for path_value in "$site_root" "$release_root" "$current_path" "$shared_path"; do
+  [[ $path_value =~ ^/var/www/[A-Za-z0-9._/-]+$ ]] || { echo 'invalid site path' >&2; exit 2; }
+done
+site_root=${site_root%/}
+[[ $release_root == "$site_root/"* && $current_path == "$site_root/"* && $shared_path == "$site_root/"* ]] || { echo 'release/current/shared paths must be inside site root' >&2; exit 2; }
+[[ $release_root != "$current_path" && $release_root != "$shared_path" && $current_path != "$shared_path" ]] || { echo 'release/current/shared paths must be distinct' >&2; exit 2; }
+[[ $runtime_mode == static_export || $runtime_mode == node_server ]] || { echo 'invalid runtime mode' >&2; exit 2; }
+[[ $server_lock_key =~ ^[A-Za-z0-9._-]+$ ]] || { echo 'invalid server lock key' >&2; exit 2; }
+[[ -z $migration_lock_key || $migration_lock_key =~ ^[A-Za-z0-9._-]+$ ]] || { echo 'invalid migration lock key' >&2; exit 2; }
+[[ $keep_releases =~ ^[1-9][0-9]*$ ]] || { echo 'keep-releases must be positive' >&2; exit 2; }
+[[ $health_url =~ ^https?://[^[:space:]]+$ ]] || { echo 'health URL must be http(s)' >&2; exit 2; }
+if [[ $runtime_mode == node_server ]]; then
+  [[ $systemd_unit =~ ^[A-Za-z0-9._@-]+$ ]] || { echo 'node_server requires a valid systemd unit' >&2; exit 2; }
+else
+  [[ -z $systemd_unit ]] || { echo 'static_export must not specify a systemd unit' >&2; exit 2; }
+  [[ -z $migration_lock_key ]] || { echo 'static_export must not request a database migration' >&2; exit 2; }
+fi
+
+release="$release_root/$release_id"
+echo "Deployment plan: $site_id -> $release ($runtime_mode), server lock $server_lock_key"
+if ((apply == 0)); then
+  echo 'DRY-RUN: no archive was read, build run, lock acquired, symlink switched, service reloaded, or release removed.'
+  exit 0
+fi
+
+((EUID == 0)) || { echo '--apply must run as root' >&2; exit 1; }
+[[ -f $archive ]] || { echo "archive not found: $archive" >&2; exit 1; }
+for command_name in curl flock npm node systemctl tar; do
+  command -v "$command_name" >/dev/null || { echo "missing dependency: $command_name" >&2; exit 1; }
+done
+
+site_root=$(realpath -m "$site_root")
+release_root=$(realpath -m "$release_root")
+current_path=$(realpath -m "$current_path")
+shared_path=$(realpath -m "$shared_path")
+[[ $site_root == /var/www/* && $site_root != /var/www ]] || { echo 'unsafe resolved site root' >&2; exit 1; }
+[[ $release_root == "$site_root/"* && $current_path == "$site_root/"* && $shared_path == "$site_root/"* ]] || { echo 'resolved site paths escaped site root' >&2; exit 1; }
+release="$release_root/$release_id"
+mkdir -p /var/lock/multi-site-sop "$release_root" "$shared_path"
+
+exec 9>"/var/lock/multi-site-sop/server-$server_lock_key.lock"
+flock -w 300 9 || { echo 'server deployment lock timeout' >&2; exit 1; }
+
+if tar -tzf "$archive" | grep -Eq '(^/|(^|/)\.\.(/|$)|(^|/)(\.env($|\.)|id_rsa$|id_ed25519$|.*\.pem$|\.agent-runtime(/|$)|node_modules(/|$)|\.next(/|$)|out(/|$)))'; then
+  echo 'archive contains a forbidden secret, runtime state, dependency, or build artifact' >&2
+  exit 1
+fi
+
+[[ ! -e $release ]] || { echo "release already exists: $release" >&2; exit 1; }
+install -d -m 0750 "$release"
+tar -xzf "$archive" -C "$release" --no-same-owner --no-same-permissions
+[[ -f $release/package.json ]] || { echo 'release has no package.json' >&2; exit 1; }
+
+if [[ -f $shared_path/site.env ]]; then
+  ln -s "$shared_path/site.env" "$release/.env"
+fi
+
+if [[ -f $release/package-lock.json ]]; then
+  (cd "$release" && npm ci --ignore-scripts=false && npm run build)
+  package_runner=npm
+elif [[ -f $release/pnpm-lock.yaml ]]; then
+  command -v corepack >/dev/null || { echo 'corepack is required for pnpm' >&2; exit 1; }
+  (cd "$release" && corepack pnpm install --frozen-lockfile && corepack pnpm run build)
+  package_runner=pnpm
+elif [[ -f $release/yarn.lock ]]; then
+  command -v corepack >/dev/null || { echo 'corepack is required for yarn' >&2; exit 1; }
+  (cd "$release" && corepack yarn install --immutable && corepack yarn build)
+  package_runner=yarn
+else
+  echo 'a committed package-manager lockfile is required' >&2
+  exit 1
+fi
+
+if [[ $runtime_mode == static_export ]]; then
+  [[ -d $release/out ]] || { echo 'static_export build did not create out/' >&2; exit 1; }
+else
+  [[ -d $release/.next ]] || { echo 'node_server build did not create .next/' >&2; exit 1; }
+  if [[ -f $release/prisma/schema.prisma ]]; then
+    [[ -n $migration_lock_key ]] || { echo 'Prisma production release requires a migration lock key' >&2; exit 1; }
+    exec 8>"/var/lock/multi-site-sop/migration-$migration_lock_key.lock"
+    flock -w 300 8 || { echo 'database migration lock timeout' >&2; exit 1; }
+    case $package_runner in
+      npm) (cd "$release" && npm exec -- prisma migrate deploy) ;;
+      pnpm) (cd "$release" && corepack pnpm exec prisma migrate deploy) ;;
+      yarn) (cd "$release" && corepack yarn prisma migrate deploy) ;;
+    esac
+    flock -u 8
+  fi
+fi
+
+previous=''
+if [[ -L $current_path ]]; then
+  previous=$(readlink -f "$current_path")
+fi
+rm -f -- "$current_path.next"
+ln -s "$release" "$current_path.next"
+mv -Tf "$current_path.next" "$current_path"
+
+rollback_current() {
+  echo 'health check failed; reverting only this site' >&2
+  if [[ -n $previous && -d $previous ]]; then
+    rm -f -- "$current_path.rollback"
+    ln -s "$previous" "$current_path.rollback"
+    mv -Tf "$current_path.rollback" "$current_path"
+    if [[ $runtime_mode == node_server ]]; then systemctl restart "$systemd_unit"; else nginx -t && systemctl reload nginx; fi
+  fi
+}
+
+if [[ $runtime_mode == node_server ]]; then
+  systemctl restart "$systemd_unit"
+else
+  nginx -t
+  systemctl reload nginx
+fi
+
+healthy=0
+for _ in 1 2 3 4 5; do
+  if curl --fail --silent --show-error --max-time 10 "$health_url" >/dev/null; then healthy=1; break; fi
+  sleep 2
+done
+if ((healthy == 0)); then
+  rollback_current
+  exit 1
+fi
+
+mapfile -t releases < <(find "$release_root" -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | sort -r)
+for old in "${releases[@]:$keep_releases}"; do
+  candidate=$(realpath -m "$release_root/$old")
+  [[ $candidate == "$release_root/"* ]] || { echo "refusing unsafe prune: $candidate" >&2; exit 1; }
+  rm -rf -- "$candidate"
+done
+
+rm -f -- "$archive"
+echo "DEPLOYMENT_VERIFIED: $site_id $release_id"

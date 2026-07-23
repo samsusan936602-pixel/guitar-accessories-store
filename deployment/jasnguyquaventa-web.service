@@ -1,0 +1,26 @@
+[Unit]
+Description=SITE-12 JASNGUY QUAVENTA website
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=jasnguyquaventa
+Group=jasnguyquaventa
+WorkingDirectory=/var/www/jasnguyquaventa-web/current
+Environment=NODE_ENV=production
+EnvironmentFile=-/var/www/jasnguyquaventa-web/shared/site.env
+ExecStart=/usr/bin/npm run start -- --hostname 127.0.0.1 --port 3199
+Restart=on-failure
+RestartSec=5
+TimeoutStartSec=60
+TimeoutStopSec=30
+KillSignal=SIGTERM
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/www/jasnguyquaventa-web/shared /var/www/jasnguyquaventa-web/logs /var/www/jasnguyquaventa-web/current/.next/cache
+
+[Install]
+WantedBy=multi-user.target
