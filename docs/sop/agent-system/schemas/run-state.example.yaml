@@ -1,0 +1,33 @@
+schema_version: "1.0.0"
+revision: 1
+run_id: run-20260715-000000-site-a
+site_id: SITE-A
+state: BUILDING
+contract:
+  version: 1
+  commit: "0000000000000000000000000000000000000000"
+  sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+started_at: "2026-07-15T00:00:00Z"
+updated_at: "2026-07-15T00:30:00Z"
+updated_by: site-controller
+budgets:
+  wall_clock_limit_minutes: 240
+  agent_work_limit_minutes: 480
+  wall_clock_used_minutes: 30
+  agent_work_used_minutes: 55
+tasks:
+  - task_id: API-01
+    role: backend
+    status: PENDING
+  - task_id: UI-01
+    role: frontend
+    status: PENDING
+  - task_id: DATA-01
+    role: product
+    status: PENDING
+  - task_id: QA-01
+    role: qa
+    status: PENDING
+blockers: []
+evidence_refs:
+  - .agent-runtime/run-20260715-000000-site-a/evidence/controller/contract-freeze.json

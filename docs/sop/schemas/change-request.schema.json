@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Change Request",
+  "description": "Agent 间变更请求：任何 Agent 需要修改非自己所有的文件时提交",
+  "type": "object",
+  "required": ["request_id", "from_agent", "to_agent", "reason", "files_affected", "description", "priority", "timestamp"],
+  "properties": {
+    "request_id": {
+      "type": "string",
+      "pattern": "^CR-[0-9]{3,}$",
+      "description": "变更请求编号，如 CR-001"
+    },
+    "from_agent": {
+      "type": "string",
+      "enum": ["architect", "backend", "frontend", "product", "qa", "devops"],
+      "description": "发起请求的 Agent"
+    },
+    "to_agent": {
+      "type": "string",
+      "enum": ["architect", "backend", "frontend", "product", "qa", "devops", "site-controller"],
+      "description": "文件所有者 Agent"
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 10,
+      "description": "为什么需要这个变更"
+    },
+    "files_affected": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1,
+      "description": "受影响的文件路径"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "description": "期望的具体变更内容"
+    },
+    "priority": {
+      "type": "string",
+      "enum": ["critical", "high", "medium", "low"]
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["pending", "approved", "rejected", "completed"],
+      "default": "pending"
+    },
+    "resolution": {
+      "type": "string",
+      "description": "处理结果说明（批准/驳回原因）"
+    }
+  },
+  "additionalProperties": false
+}

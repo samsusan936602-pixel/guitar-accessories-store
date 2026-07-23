@@ -1,0 +1,77 @@
+schema_version: "1.0.0"
+revision: 1
+site_id: SITE-A
+project_name: standardized-mvp-site
+mode: preview
+runtime_mode: static_export
+status: PLANNED
+priority: 1
+scope_class: standardized_mvp
+contract:
+  version: 0
+  commit: null
+  sha256: null
+budgets:
+  target_wall_clock_minutes: 195
+  hard_wall_clock_minutes: 240
+  agent_work_minutes: 480
+  task_max_minutes: 60
+phases:
+  requirements: 25
+  database_contract: 30
+  backend_api: 45
+  frontend: 55
+  integration_testing: 40
+  deployment: 30
+  shared_buffer: 15
+technology:
+  framework: nextjs-app-router
+  language: typescript
+  database: postgresql
+  orm: prisma
+  orm_major: 7
+  test_runner: vitest
+  e2e: playwright
+  reverse_proxy: nginx
+  process_manager: systemd
+resources:
+  fqdn: site-a.example.invalid
+  local_port: 3101
+  database_cluster: local-postgres
+  database_name: site_a
+  database_schema: public
+  database_user: site_a_app
+  systemd_unit: site-a
+  nginx_server_name: site-a.example.invalid
+  site_root: /var/www/site-a
+  release_root: /var/www/site-a/releases
+  current_path: /var/www/site-a/current
+  shared_path: /var/www/site-a/shared
+  env_file: /var/www/site-a/shared/site.env
+  log_identifier: site-a
+  health_path: /healthz
+  cloudflare_zone_ref: example-invalid-zone
+quality:
+  required_commands:
+    - npm run lint
+    - npm run typecheck
+    - npm run test
+    - npm run test:e2e
+    - npm run build
+  accessibility_standard: WCAG_2_2_AA
+  seo_required: true
+  secret_scan_required: true
+privacy:
+  collects_pii: false
+  pii_classes: []
+  retention_days: 0
+  deletion_process: no-pii-collected
+content_governance:
+  rights_register_required: true
+  claims_review_required: true
+  unreviewed_claims_allowed: false
+ownership:
+  shared_files_owner: site-controller
+  production_mutation_owner: deployment-operator
+updated_by: site-controller
+updated_at: "2026-07-15T00:00:00Z"

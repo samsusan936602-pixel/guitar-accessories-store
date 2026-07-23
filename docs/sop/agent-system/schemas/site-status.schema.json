@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.example.invalid/multi-site/site-status.schema.json",
+  "title": "Site Operational Status",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "revision", "run_id", "site_id", "state", "interrupted_status", "status_reason", "contract", "started_at", "updated_at", "updated_by", "budgets", "tasks", "blockers", "evidence_refs"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "revision": { "type": "integer", "minimum": 1 },
+    "run_id": { "type": ["string", "null"], "pattern": "^run-[0-9]{8}-[0-9]{6}-[a-z0-9-]+$" },
+    "site_id": { "type": "string", "pattern": "^SITE-[A-Z0-9-]+$" },
+    "state": { "enum": ["PLANNING", "BUILDING", "SELF_REVIEW", "USER_REVIEW", "FIXING", "DEPLOYING", "DONE", "ABORTED", "ERROR", "ON_HOLD"] },
+    "interrupted_status": { "type": ["string", "null"] },
+    "status_reason": { "type": "string", "minLength": 1 },
+    "contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "commit", "sha256"],
+      "properties": {
+        "version": { "type": "integer", "minimum": 0 },
+        "commit": { "type": ["string", "null"], "pattern": "^[0-9a-f]{40}$" },
+        "sha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "started_at": { "type": ["string", "null"], "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" },
+    "updated_by": { "const": "site-controller" },
+    "budgets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["wall_clock_limit_minutes", "agent_work_limit_minutes", "wall_clock_used_minutes", "agent_work_used_minutes"],
+      "properties": {
+        "wall_clock_limit_minutes": { "type": "integer", "minimum": 30, "maximum": 480 },
+        "agent_work_limit_minutes": { "type": "integer", "minimum": 60, "maximum": 1440 },
+        "wall_clock_used_minutes": { "type": "integer", "minimum": 0 },
+        "agent_work_used_minutes": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "tasks": { "type": "array" },
+    "blockers": { "type": "array", "items": { "type": "string" } },
+    "evidence_refs": { "type": "array", "uniqueItems": true, "items": { "type": "string" } }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "contract": { "properties": { "version": { "const": 0 } }, "required": ["version"] } } },
+      "then": { "properties": { "contract": { "properties": { "commit": { "type": "null" }, "sha256": { "type": "null" } } } } },
+      "else": { "properties": { "contract": { "properties": { "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" }, "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" } } } } }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.example.invalid/multi-site/run-state.schema.json",
+  "title": "Site Run State",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "revision", "run_id", "site_id", "state", "contract", "started_at", "updated_at", "updated_by", "budgets", "tasks", "blockers", "evidence_refs"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "revision": { "type": "integer", "minimum": 1 },
+    "run_id": { "type": "string", "pattern": "^run-[0-9]{8}-[0-9]{6}-[a-z0-9-]+$" },
+    "site_id": { "type": "string", "pattern": "^SITE-[A-Z0-9-]+$" },
+    "state": {
+      "enum": ["PLANNING", "BUILDING", "SELF_REVIEW", "USER_REVIEW", "FIXING", "DEPLOYING", "DONE", "ABORTED", "ERROR", "ON_HOLD"]
+    },
+    "contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "commit", "sha256"],
+      "properties": {
+        "version": { "type": "integer", "minimum": 0 },
+        "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "started_at": { "type": "string", "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" },
+    "updated_by": { "const": "site-controller" },
+    "budgets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["wall_clock_limit_minutes", "agent_work_limit_minutes", "wall_clock_used_minutes", "agent_work_used_minutes"],
+      "properties": {
+        "wall_clock_limit_minutes": { "type": "integer", "minimum": 30, "maximum": 480 },
+        "agent_work_limit_minutes": { "type": "integer", "minimum": 60, "maximum": 1440 },
+        "wall_clock_used_minutes": { "type": "integer", "minimum": 0 },
+        "agent_work_used_minutes": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "tasks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["task_id", "role", "status"],
+        "properties": {
+          "task_id": { "type": "string", "pattern": "^[A-Z]+-[0-9]{2,4}$" },
+          "role": { "type": "string", "minLength": 3 },
+          "status": { "enum": ["PENDING", "RUNNING", "PASS", "FAIL", "NEEDS_CONTEXT", "BLOCKED", "DEPLOYED", "ROLLED_BACK"] }
+        }
+      }
+    },
+    "blockers": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "evidence_refs": { "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1 } }
+  }
+}

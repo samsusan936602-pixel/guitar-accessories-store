@@ -1,0 +1,51 @@
+schema_version: "1.0.0"
+site_id: SITE-A
+contract:
+  version: 1
+  commit: "0000000000000000000000000000000000000000"
+  sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+shared_owner: site-controller
+shared_paths:
+  - package.json
+  - package-lock.json
+  - tsconfig.json
+  - prisma/**
+  - prisma.config.ts
+  - openapi.yaml
+  - src/generated/**
+  - docs/agent-memory/**
+workers:
+  - role: architect
+    owned_paths:
+      - docs/sop/**
+      - site-status.yaml
+      - memory/**
+      - .opencode/agents/site-controller.md
+  - role: backend
+    owned_paths:
+      - src/app/api/**
+      - src/lib/prisma/**
+      - prisma/seed.ts
+  - role: frontend
+    owned_paths:
+      - src/app/(frontend)/**
+      - src/components/**
+      - src/lib/utils/**
+  - role: product
+    owned_paths:
+      - src/generated/product.schema.ts
+      - docs/product-sku/**
+      - public/products/**
+  - role: qa
+    owned_paths:
+      - tests/**
+      - vitest.config.ts
+      - playwright.config.ts
+  - role: devops
+    owned_paths:
+      - scripts/**
+      - deploy/**
+      - .github/**
+      - nginx/**
+validated_at: "2026-07-15T00:00:00Z"
+validated_by: site-controller

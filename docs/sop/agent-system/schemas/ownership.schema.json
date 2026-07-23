@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.example.invalid/multi-site/ownership.schema.json",
+  "title": "Site Path Ownership",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "site_id", "contract", "shared_owner", "shared_paths", "workers", "validated_at", "validated_by"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "site_id": { "type": "string", "pattern": "^SITE-[A-Z0-9-]+$" },
+    "contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "commit", "sha256"],
+      "properties": {
+        "version": { "type": "integer", "minimum": 1 },
+        "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "shared_owner": { "const": "site-controller" },
+    "shared_paths": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "minLength": 1 } },
+    "workers": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["role", "owned_paths"],
+        "properties": {
+          "role": { "enum": ["architect", "backend", "frontend", "product", "qa", "devops"] },
+          "owned_paths": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "minLength": 1 } }
+        }
+      },
+      "allOf": [
+        { "contains": { "type": "object", "properties": { "role": { "const": "architect" } }, "required": ["role"] } },
+        { "contains": { "type": "object", "properties": { "role": { "const": "backend" } }, "required": ["role"] } },
+        { "contains": { "type": "object", "properties": { "role": { "const": "frontend" } }, "required": ["role"] } },
+        { "contains": { "type": "object", "properties": { "role": { "const": "product" } }, "required": ["role"] } },
+        { "contains": { "type": "object", "properties": { "role": { "const": "qa" } }, "required": ["role"] } },
+        { "contains": { "type": "object", "properties": { "role": { "const": "devops" } }, "required": ["role"] } }
+      ]
+    },
+    "validated_at": { "type": "string", "format": "date-time" },
+    "validated_by": { "const": "site-controller" }
+  }
+}

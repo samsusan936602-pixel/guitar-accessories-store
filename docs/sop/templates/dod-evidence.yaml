@@ -1,0 +1,25 @@
+schema_version: "1.0.0"
+site_id: SITE-A
+run_id: run-20260715-000000-site-a
+contract:
+  version: 0
+  commit: null
+  sha256: null
+phase: requirements
+status: NOT_RUN
+recorded_by: site-controller
+recorded_at: "2026-07-15T00:00:00Z"
+evidence: []
+gates:
+  requirements_traceable: NOT_RUN
+  contract_consistent: NOT_RUN
+  tests_passed: NOT_RUN
+  build_passed: NOT_RUN
+  rights_and_claims_passed: NOT_RUN
+  pii_and_secret_scan_passed: NOT_RUN
+  production_verified: NOT_APPLICABLE
+integrity:
+  manifest_sha256: null
+  evidence_index_sha256: null
+  sensitive_values_redacted: true
+blockers: []

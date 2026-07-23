@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.example.invalid/multi-site-sop/project-manifest.schema.json",
+  "title": "Site Project Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "revision", "site_id", "project_name", "mode", "runtime_mode", "status", "priority", "scope_class", "contract", "budgets", "phases", "technology", "resources", "quality", "privacy", "content_governance", "ownership", "updated_by", "updated_at"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "revision": { "type": "integer", "minimum": 1 },
+    "site_id": { "type": "string", "pattern": "^SITE-[A-Z0-9]+$" },
+    "project_name": { "type": "string", "minLength": 1, "maxLength": 100 },
+    "mode": { "enum": ["preview", "production"] },
+    "runtime_mode": { "enum": ["static_export", "node_server"] },
+    "status": { "enum": ["PLANNING", "BUILDING", "SELF_REVIEW", "USER_REVIEW", "FIXING", "DEPLOYING", "DONE", "ABORTED", "ERROR", "ON_HOLD"] },
+    "priority": { "type": "integer", "minimum": 1, "maximum": 99 },
+    "scope_class": { "const": "standardized_mvp" },
+    "contract": { "$ref": "#/$defs/contract" },
+    "budgets": { "$ref": "#/$defs/budgets" },
+    "phases": { "type": "object", "minProperties": 7, "additionalProperties": { "type": "integer", "minimum": 1, "maximum": 60 } },
+    "technology": { "type": "object", "minProperties": 5 },
+    "resources": { "$ref": "#/$defs/resources" },
+    "quality": { "type": "object", "required": ["required_commands", "accessibility_standard", "seo_required", "secret_scan_required"] },
+    "privacy": { "type": "object", "required": ["collects_pii", "pii_classes", "retention_days", "deletion_process"] },
+    "content_governance": { "type": "object", "required": ["rights_register_required", "claims_review_required", "unreviewed_claims_allowed"] },
+    "ownership": { "type": "object", "required": ["shared_files_owner", "production_mutation_owner"] },
+    "updated_by": { "type": "string", "minLength": 1 },
+    "updated_at": { "type": "string", "format": "date-time" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "enum": ["BUILDING", "SELF_REVIEW", "USER_REVIEW", "FIXING", "DEPLOYING", "DONE"] } } },
+      "then": { "properties": { "contract": { "$ref": "#/$defs/frozenContract" } } }
+    }
+  ],
+  "$defs": {
+    "contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "commit", "sha256"],
+      "properties": {
+        "version": { "type": "integer", "minimum": 0 },
+        "commit": { "type": ["string", "null"] },
+        "sha256": { "type": ["string", "null"] }
+      }
+    },
+    "frozenContract": {
+      "type": "object",
+      "required": ["version", "commit", "sha256"],
+      "properties": {
+        "version": { "type": "integer", "minimum": 1 },
+        "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "budgets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target_wall_clock_minutes", "hard_wall_clock_minutes", "agent_work_minutes", "task_max_minutes"],
+      "properties": {
+        "target_wall_clock_minutes": { "const": 195 },
+        "hard_wall_clock_minutes": { "const": 240 },
+        "agent_work_minutes": { "const": 480 },
+        "task_max_minutes": { "const": 60 }
+      }
+    },
+    "resources": {
+      "type": "object",
+      "required": ["fqdn", "local_port", "database_name", "database_schema", "database_user", "systemd_unit", "nginx_server_name", "site_root", "release_root", "current_path", "shared_path", "env_file", "log_identifier", "health_path"],
+      "properties": {
+        "fqdn": { "type": "string", "minLength": 3 },
+        "local_port": { "type": "integer", "minimum": 1024, "maximum": 65535 },
+        "database_name": { "type": "string", "pattern": "^[a-z][a-z0-9_]{0,62}$" },
+        "database_schema": { "type": "string", "pattern": "^[a-z][a-z0-9_]{0,62}$" },
+        "database_user": { "type": "string", "pattern": "^[a-z][a-z0-9_]{0,62}$" },
+        "systemd_unit": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,62}$" },
+        "nginx_server_name": { "type": "string", "minLength": 3 },
+        "site_root": { "type": "string", "pattern": "^/var/www/[a-z0-9-]+$" },
+        "release_root": { "type": "string", "pattern": "^/var/www/[a-z0-9-]+/releases$" },
+        "current_path": { "type": "string", "pattern": "^/var/www/[a-z0-9-]+/current$" },
+        "shared_path": { "type": "string", "pattern": "^/var/www/[a-z0-9-]+/shared$" },
+        "env_file": { "type": "string", "pattern": "^/var/www/[a-z0-9-]+/shared/[a-z0-9._-]+\\.env$" },
+        "log_identifier": { "type": "string", "minLength": 1 },
+        "health_path": { "type": "string", "pattern": "^/" }
+      }
+    }
+  }
+}

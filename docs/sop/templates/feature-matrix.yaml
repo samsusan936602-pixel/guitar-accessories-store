@@ -1,0 +1,55 @@
+schema_version: "1.0.0"
+site_id: SITE-A
+contract_version: 0
+features:
+  - feature_id: FEAT-CATALOG-001
+    name: 商品目录浏览
+    status: mock
+    routes:
+      - /
+      - /products
+      - /products/{slug}
+    data_source: local-fixtures
+    public_claim: 展示演示商品数据
+    acceptance_ids:
+      - AC-CATALOG-001
+    runtime_requirement: static_export
+    pii_classes: []
+  - feature_id: FEAT-CART-001
+    name: 本地购物车
+    status: mock
+    routes:
+      - /cart
+    data_source: browser-session
+    public_claim: 购物车仅用于交互预览，不会创建真实订单
+    acceptance_ids:
+      - AC-CART-001
+    runtime_requirement: static_export
+    pii_classes: []
+  - feature_id: FEAT-CHECKOUT-001
+    name: 真实结账
+    status: disabled
+    routes: []
+    data_source: none
+    public_claim: 不提供真实支付或履约
+    acceptance_ids:
+      - AC-CHECKOUT-001
+    runtime_requirement: node_server
+    pii_classes: []
+  - feature_id: FEAT-CONTACT-001
+    name: 联系表单
+    status: disabled
+    routes: []
+    data_source: none
+    public_claim: 不收集联系信息
+    acceptance_ids:
+      - AC-CONTACT-001
+    runtime_requirement: node_server
+    pii_classes:
+      - contact
+rules:
+  static_export_allowed_statuses:
+    - disabled
+    - mock
+  live_forces_runtime_mode: node_server
+  production_mock_success_claims_allowed: false

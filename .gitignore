@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Production
+build/
+dist/
+
+# Environment files (never commit real secrets)
+.env*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Generated
+src/generated/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Test artifacts
+coverage/
+playwright-report/
+test-results/
+.playwright-cli/
+output/
+data/raw/openverse-trial/
+
+# TypeScript incremental state
+*.tsbuildinfo
+
+# Agent runtime (volatile state)
+.agent-runtime/

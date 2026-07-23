@@ -1,0 +1,11 @@
+request_id: CR-001
+from_agent: frontend
+to_agent: architect
+reason: "API 返回的字段名和契约不一致，前端无法正确渲染用户名"
+files_affected:
+  - openapi.yaml
+description: "契约中 GET /api/users 响应为 user.name，但实际需求是显示全名，建议契约增加 user.fullName 字段"
+priority: high
+timestamp: "2026-07-15T10:00:00Z"
+status: pending
+resolution: ""

@@ -1,0 +1,32 @@
+schema_version: "1.0.0"
+task_id: API-01
+site_id: SITE-A
+role: backend
+status: DONE
+contract:
+  version: 1
+  commit: "0000000000000000000000000000000000000000"
+  sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+started_at: "2026-07-15T00:00:00Z"
+finished_at: "2026-07-15T00:35:00Z"
+elapsed_minutes: 35
+commits:
+  - "0000000000000000000000000000000000000000"
+changed_paths:
+  - src/app/api/products/route.ts
+  - src/lib/prisma/product.ts
+verification:
+  - command: npm run test:backend
+    cwd: .
+    started_at: "2026-07-15T00:25:00Z"
+    finished_at: "2026-07-15T00:30:00Z"
+    exit_code: 0
+    output_summary: Backend 隔离测试全部通过
+evidence:
+  - evidence_id: EV-API-01-TEST
+    path: .agent-runtime/run-20260715-000000-site-a/evidence/backend/test-results.json
+    sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+    redacted: true
+risks: []
+unfinished: []
+change_requests: []
