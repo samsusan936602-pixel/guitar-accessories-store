@@ -1,0 +1,210 @@
+schema_version: "1.0.0"
+site_id: SITE-12
+contract_version: 1
+features:
+  # ─── 商品目录 ───
+  - feature_id: FEAT-CATALOG-001
+    name: 商品目录浏览
+    status: live
+    routes:
+      - /products
+      - /products/[slug]
+    data_source: database
+    public_claim: 展示真实吉他配件商品数据
+    acceptance_ids:
+      - AC-CATALOG-001
+      - AC-CATALOG-002
+      - AC-CATALOG-003
+    runtime_requirement: node_server
+    pii_classes: []
+  - feature_id: FEAT-CATALOG-002
+    name: 商品搜索与筛选
+    status: live
+    routes:
+      - /products
+      - /api/products
+    data_source: database
+    public_claim: 支持关键词搜索、分类筛选、价格排序
+    acceptance_ids:
+      - AC-CATALOG-004
+      - AC-CATALOG-005
+      - AC-CATALOG-006
+    runtime_requirement: node_server
+    pii_classes: []
+
+  # ─── 用户认证 ───
+  - feature_id: FEAT-AUTH-001
+    name: 用户注册
+    status: live
+    routes:
+      - /auth/register
+    data_source: database
+    public_claim: 支持邮箱密码注册
+    acceptance_ids:
+      - AC-AUTH-001
+      - AC-AUTH-002
+    runtime_requirement: node_server
+    pii_classes:
+      - email
+      - name
+  - feature_id: FEAT-AUTH-002
+    name: 用户登录/登出
+    status: live
+    routes:
+      - /auth/login
+      - /auth/logout
+    data_source: database
+    public_claim: JWT 认证，支持登录登出
+    acceptance_ids:
+      - AC-AUTH-003
+      - AC-AUTH-004
+      - AC-AUTH-005
+    runtime_requirement: node_server
+    pii_classes:
+      - email
+
+  # ─── 购物车 ───
+  - feature_id: FEAT-CART-001
+    name: 购物车管理
+    status: live
+    routes:
+      - /cart
+    data_source: database
+    public_claim: 登录用户购物车持久化存储
+    acceptance_ids:
+      - AC-CART-001
+      - AC-CART-002
+      - AC-CART-003
+      - AC-CART-004
+      - AC-CART-005
+    runtime_requirement: node_server
+    pii_classes: []
+
+  # ─── 订单 ───
+  - feature_id: FEAT-ORDER-001
+    name: 创建订单
+    status: live
+    routes:
+      - /checkout
+    data_source: database
+    public_claim: 从购物车结算创建订单，支付功能暂不启用
+    acceptance_ids:
+      - AC-ORDER-001
+      - AC-ORDER-002
+      - AC-ORDER-003
+    runtime_requirement: node_server
+    pii_classes:
+      - address
+  - feature_id: FEAT-ORDER-002
+    name: 订单历史与详情
+    status: live
+    routes:
+      - /account/orders
+      - /account/orders/[id]
+    data_source: database
+    public_claim: 查看个人订单列表和详情
+    acceptance_ids:
+      - AC-ORDER-004
+      - AC-ORDER-005
+    runtime_requirement: node_server
+    pii_classes: []
+
+  # ─── 用户中心 ───
+  - feature_id: FEAT-USER-001
+    name: 个人资料管理
+    status: live
+    routes:
+      - /account/profile
+    data_source: database
+    public_claim: 管理个人基本信息
+    acceptance_ids:
+      - AC-USER-001
+    runtime_requirement: node_server
+    pii_classes:
+      - name
+      - email
+  - feature_id: FEAT-USER-002
+    name: 地址管理
+    status: live
+    routes:
+      - /account/addresses
+    data_source: database
+    public_claim: 管理收货地址
+    acceptance_ids:
+      - AC-USER-002
+      - AC-USER-003
+    runtime_requirement: node_server
+    pii_classes:
+      - address
+
+  # ─── 后台管理 ───
+  - feature_id: FEAT-ADMIN-001
+    name: 后台商品管理
+    status: live
+    routes:
+      - /admin/products
+      - /admin/products/[id]
+    data_source: database
+    public_claim: 管理员商品 CRUD
+    acceptance_ids:
+      - AC-ADMIN-001
+      - AC-ADMIN-002
+      - AC-ADMIN-003
+      - AC-ADMIN-004
+    runtime_requirement: node_server
+    pii_classes: []
+  - feature_id: FEAT-ADMIN-002
+    name: 后台订单管理
+    status: live
+    routes:
+      - /admin/orders
+      - /admin/orders/[id]
+    data_source: database
+    public_claim: 管理员订单查看与状态更新
+    acceptance_ids:
+      - AC-ADMIN-005
+      - AC-ADMIN-006
+    runtime_requirement: node_server
+    pii_classes: []
+  - feature_id: FEAT-ADMIN-003
+    name: 后台用户查看
+    status: live
+    routes:
+      - /admin/users
+    data_source: database
+    public_claim: 管理员查看用户列表
+    acceptance_ids:
+      - AC-ADMIN-007
+    runtime_requirement: node_server
+    pii_classes: []
+
+  # ─── 支付（预留） ───
+  - feature_id: FEAT-PAYMENT-001
+    name: 在线支付
+    status: disabled
+    routes: []
+    data_source: none
+    public_claim: 暂不提供在线支付
+    acceptance_ids:
+      - AC-PAYMENT-001
+    runtime_requirement: node_server
+    pii_classes: []
+
+  # ─── 系统 ───
+  - feature_id: FEAT-SYSTEM-001
+    name: 健康检查
+    status: live
+    routes:
+      - /api/health
+    data_source: none
+    public_claim: 服务健康探针
+    acceptance_ids:
+      - AC-SYSTEM-001
+    runtime_requirement: node_server
+    pii_classes: []
+
+rules:
+  static_export_allowed_statuses:
+    - disabled
+  live_forces_runtime_mode: node_server
+  production_mock_success_claims_allowed: false

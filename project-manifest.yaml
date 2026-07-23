@@ -1,0 +1,80 @@
+schema_version: "1.0.0"
+revision: 3
+site_id: SITE-12
+project_name: guitar-accessories-store
+mode: production
+runtime_mode: node_server
+status: USER_REVIEW
+priority: 1
+scope_class: standardized_mvp
+contract:
+  version: 1
+  commit: null
+  sha256: CE9A9A3DAD73C4AE89A78BC91A5709952038E2530481467BDC654C140B6E4263
+budgets:
+  target_wall_clock_minutes: 195
+  hard_wall_clock_minutes: 240
+  agent_work_minutes: 480
+  task_max_minutes: 60
+phases:
+  requirements: 25
+  database_contract: 30
+  backend_api: 45
+  frontend: 55
+  integration_testing: 40
+  deployment: 30
+  shared_buffer: 15
+technology:
+  framework: nextjs-app-router
+  language: typescript
+  database: postgresql
+  orm: prisma
+  orm_major: 7
+  test_runner: vitest
+  e2e: playwright
+  reverse_proxy: nginx
+  process_manager: systemd
+resources:
+  fqdn: jasnguyquaventa.com
+  local_port: 3199
+  database_cluster: local-postgres
+  database_name: my_music_shop
+  database_schema: public
+  database_user: my_music_shop_app
+  systemd_unit: jasnguyquaventa-web
+  nginx_server_name: jasnguyquaventa.com
+  site_root: /var/www/jasnguyquaventa-web
+  release_root: /var/www/jasnguyquaventa-web/releases
+  current_path: /var/www/jasnguyquaventa-web/current
+  shared_path: /var/www/jasnguyquaventa-web/shared
+  env_file: /var/www/jasnguyquaventa-web/shared/site.env
+  log_identifier: jasnguyquaventa-web
+  health_path: /api/health
+  cloudflare_zone_ref: jasnguyquaventa.com
+quality:
+  required_commands:
+    - npm run lint
+    - npm run typecheck
+    - npm run test
+    - npm run test:e2e
+    - npm run build
+  accessibility_standard: WCAG_2_2_AA
+  seo_required: true
+  secret_scan_required: true
+privacy:
+  collects_pii: true
+  pii_classes:
+    - email
+    - name
+    - address
+  retention_days: 365
+  deletion_process: user-request
+content_governance:
+  rights_register_required: true
+  claims_review_required: true
+  unreviewed_claims_allowed: false
+ownership:
+  shared_files_owner: site-controller
+  production_mutation_owner: deployment-operator
+updated_by: architect
+updated_at: "2026-07-23T11:18:18.5529911Z"
