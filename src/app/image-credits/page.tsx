@@ -6,7 +6,7 @@ import acceptedManifest from "../../../data/products/open-license-candidates/acc
 export const metadata: Metadata = {
   title: "Image Credits",
   description:
-    "Authors, licenses, source pages, and change notices for open-license product photography used by Common Chord.",
+    "Authors, licenses, source pages, and change notices for open-license product photography used by JASNGUY QUAVENTA.",
   alternates: {
     canonical: "/image-credits",
   },
@@ -68,7 +68,7 @@ export default function ImageCreditsPage() {
             Image credits
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-7 text-muted sm:text-lg">
-            Common Chord uses real product photography. The records below
+            JASNGUY QUAVENTA uses real product photography. The records below
             preserve the creator credit, original source, license, and any
             changes made for every open-license product image in our catalog.
           </p>

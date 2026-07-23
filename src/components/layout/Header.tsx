@@ -85,7 +85,7 @@ export function Header() {
 
         <form onSubmit={handleSearch} className="relative hidden min-w-48 max-w-64 flex-1 lg:block">
           <label htmlFor="desktop-site-search" className="sr-only">
-            Search Common Chord
+            Search JASNGUY QUAVENTA
           </label>
           <Search
             aria-hidden="true"
@@ -220,7 +220,7 @@ export function Header() {
         <div id="mobile-menu" className="border-t border-line bg-paper px-4 pb-6 pt-4 lg:hidden">
           <form onSubmit={handleSearch} className="relative mb-4">
             <label htmlFor="mobile-site-search" className="sr-only">
-              Search Common Chord
+              Search JASNGUY QUAVENTA
             </label>
             <Search
               aria-hidden="true"

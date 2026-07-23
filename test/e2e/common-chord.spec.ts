@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 
 const baseUrl = "http://localhost:3199";
 
-test("homepage presents the Common Chord storefront", async ({ page }) => {
+test("homepage presents the JASNGUY QUAVENTA storefront", async ({ page }) => {
   await page.goto(`${baseUrl}/`);
 
   await expect(

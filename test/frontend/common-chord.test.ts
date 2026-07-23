@@ -57,7 +57,7 @@ interface UnavailableProps {
   onError?: () => void;
 }
 
-describe("Common Chord product images", () => {
+describe("JASNGUY QUAVENTA product images", () => {
   const productCardSource = readFileSync(
     "src/components/product/ProductCard.tsx",
     "utf8",

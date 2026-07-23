@@ -11,12 +11,12 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Common Chord — Guitar Accessories for Everyday Musicians",
+    absolute: "JASNGUY QUAVENTA — Guitar Accessories for Everyday Musicians",
   },
   description:
     "Thoughtfully chosen guitar accessories for practice, rehearsal, and everyday playing.",
   openGraph: {
-    title: "Common Chord — Guitar Accessories for Everyday Musicians",
+    title: "JASNGUY QUAVENTA — Guitar Accessories for Everyday Musicians",
     description:
       "Thoughtfully chosen guitar accessories for practice, rehearsal, and everyday playing.",
   },

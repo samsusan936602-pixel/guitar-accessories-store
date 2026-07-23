@@ -23,15 +23,15 @@ const cormorantGaramond = Cormorant_Garamond({
 
 export const metadata: Metadata = {
   title: {
-    default: "Common Chord — Guitar Accessories for Everyday Musicians",
-    template: "%s | Common Chord",
+    default: "JASNGUY QUAVENTA — Guitar Accessories for Everyday Musicians",
+    template: "%s | JASNGUY QUAVENTA",
   },
   description: "Thoughtfully chosen guitar accessories for practice, rehearsal, and everyday playing.",
-  metadataBase: new URL("https://common-chord.example.invalid"),
+  metadataBase: new URL("https://jasnguy-quaventa.example.invalid"),
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "Common Chord",
+    siteName: "JASNGUY QUAVENTA",
   },
 };
 

@@ -31,7 +31,7 @@ export function TrustStrip() {
             id="community-story"
             className="font-display text-3xl font-semibold leading-tight text-forest sm:text-4xl"
           >
-            “Common Chord has the little things that make a huge difference.”
+            “JASNGUY QUAVENTA has the little things that make a huge difference.”
           </blockquote>
           <figcaption className="mt-6 text-sm font-semibold text-forest-soft">
             Marcus H., Nashville

@@ -66,7 +66,7 @@ export function Footer() {
         <div className="mt-12 border-t border-line pt-7">
           <div className="flex flex-col gap-3 text-xs text-muted sm:flex-row sm:items-end sm:justify-between">
             <p className="font-semibold uppercase tracking-[0.14em]">
-              &copy; 2026 Common Chord
+              &copy; 2026 JASNGUY QUAVENTA
             </p>
             <address className="not-italic leading-5 sm:text-right">
               <span className="block font-semibold uppercase tracking-[0.14em] text-forest">
