@@ -23,7 +23,7 @@ No credentials or real customer data are recorded in this report.
 | 12:37 | systemd timers | database backup and five-minute health-check timers active |
 | 12:39 | Cloudflare Email Routing | destination verified; `support@` forwarding rule enabled |
 | 12:39 | Brevo domain validation | verified and authenticated; two DKIM, Brevo code, and DMARC records valid |
-| 12:40 | Brevo transactional loop test | message accepted for delivery to the support route |
+| 12:41 | Brevo transactional loop test | message accepted, delivered through the support route, and opened |
 | 12:40 | Production-origin Playwright smoke suite | 3/3 passed |
 | 12:43 | `npm run lint` | exit 0; 13 existing warnings, 0 errors |
 | 12:43 | `npm run typecheck` | exit 0 |
