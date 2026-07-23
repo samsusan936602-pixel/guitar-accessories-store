@@ -22,7 +22,7 @@ NoNewPrivileges=true
 PrivateTmp=true
 ProtectHome=true
 ProtectSystem=strict
-ReadWritePaths=/var/www/jasnguyquaventa-web/shared /var/www/jasnguyquaventa-web/logs /var/www/jasnguyquaventa-web/current/.next/cache
+ReadWritePaths=/var/www/jasnguyquaventa-web/shared /var/www/jasnguyquaventa-web/logs
 
 [Install]
 WantedBy=multi-user.target
