@@ -1,16 +1,16 @@
 schema_version: "1.0.0"
-revision: 15
+revision: 16
 run_id: deploy-20260723T122118Z
 site_id: SITE-12
 state: DONE
 interrupted_status: null
-status_reason: production-deployment-domain-tls-email-routing-and-monitoring-verified
+status_reason: production-operational-and-cloudflare-ai-crawlers-explicitly-allowed
 contract:
   version: 1
   commit: 76f1ef833b0e27d9c33104bad153078e7b1494ec
   sha256: CE9A9A3DAD73C4AE89A78BC91A5709952038E2530481467BDC654C140B6E4263
 started_at: "2026-07-17T00:00:00Z"
-updated_at: "2026-07-23T20:46:00+08:00"
+updated_at: "2026-07-24T18:49:00+08:00"
 updated_by: site-controller
 budgets:
   wall_clock_limit_minutes: 240
@@ -80,3 +80,4 @@ evidence_refs:
   - deployment/jasnguyquaventa-web.service
   - deployment/jasnguyquaventa-db-backup.timer
   - deployment/jasnguyquaventa-healthcheck.timer
+  - reports/cloudflare-crawler-policy-2026-07-24.md

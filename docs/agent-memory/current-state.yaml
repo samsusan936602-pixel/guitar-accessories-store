@@ -1,5 +1,5 @@
 schema_version: "1.0.0"
-revision: 12
+revision: 13
 site_id: SITE-12
 state: DONE
 fact_policy:
@@ -160,6 +160,14 @@ verified_facts:
       - deployment/jasnguyquaventa-healthcheck.timer
     invalidated_by:
       - A later operations configuration change
+  - fact_id: FACT-CLOUDFLARE-CRAWLERS-001
+    category: deployment
+    statement: Cloudflare Bot Fight Mode, AI bot blocking, content-bot blocking, crawler labyrinth protection, and managed robots directives are disabled; no AI Crawl Control WAF block rule exists, and six representative AI crawler user agents receive HTTP 200.
+    last_verified_at: "2026-07-24T18:49:00+08:00"
+    evidence_refs:
+      - reports/cloudflare-crawler-policy-2026-07-24.md
+    invalidated_by:
+      - A later Cloudflare Bot Management, AI Crawl Control, WAF, or robots policy change
 volatile_state_policy:
   storage: .agent-runtime/<run-id>/
   expires_when: The corresponding run ends or is superseded by a new run.
@@ -169,5 +177,5 @@ operational_state_policy:
 structural_state_policy:
   storage: docs/agent-memory/current-state.yaml
   expires_when: A related decision is formally superseded or its evidence becomes invalid.
-last_verified_at: "2026-07-23T20:46:00+08:00"
+last_verified_at: "2026-07-24T18:49:00+08:00"
 updated_by: site-controller
