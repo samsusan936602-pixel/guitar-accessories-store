@@ -1,5 +1,6 @@
 import { prisma } from "@/lib/server/prisma";
 import { Prisma } from "@/generated/prisma";
+import type { CartOwner } from "@/lib/server/cart-owner";
 
 export interface AddCartItemInput {
   variantId: string;
@@ -32,18 +33,24 @@ const cartItemSelect = {
   },
 } satisfies Prisma.CartItemSelect;
 
-async function getOrCreateCart(userId: string) {
-  let cart = await prisma.cart.findUnique({
-    where: { userId },
+function ownerWhere(owner: CartOwner): Prisma.CartWhereUniqueInput {
+  return owner.kind === "user"
+    ? { userId: owner.userId }
+    : { guestTokenHash: owner.guestTokenHash };
+}
+
+function ownerData(owner: CartOwner): Prisma.CartUncheckedCreateInput {
+  return owner.kind === "user"
+    ? { userId: owner.userId }
+    : { guestTokenHash: owner.guestTokenHash };
+}
+
+export async function getOrCreateCart(owner: CartOwner) {
+  return prisma.cart.upsert({
+    where: ownerWhere(owner),
+    update: {},
+    create: ownerData(owner),
   });
-
-  if (!cart) {
-    cart = await prisma.cart.create({
-      data: { userId },
-    });
-  }
-
-  return cart;
 }
 
 function formatCartItem(item: Awaited<ReturnType<typeof getCartItems>>[number]) {
@@ -63,8 +70,8 @@ function formatCartItem(item: Awaited<ReturnType<typeof getCartItems>>[number]) 
   };
 }
 
-async function getCartItems(userId: string) {
-  const cart = await getOrCreateCart(userId);
+async function getCartItems(owner: CartOwner) {
+  const cart = await getOrCreateCart(owner);
   return prisma.cartItem.findMany({
     where: { cartId: cart.id },
     select: cartItemSelect,
@@ -72,8 +79,8 @@ async function getCartItems(userId: string) {
   });
 }
 
-export async function getCart(userId: string) {
-  const items = await getCartItems(userId);
+export async function getCart(owner: CartOwner) {
+  const items = await getCartItems(owner);
   const formattedItems = items.map(formatCartItem);
   const subtotalMinor = formattedItems.reduce((sum, item) => sum + item.lineTotal, 0);
   const itemCount = formattedItems.reduce((sum, item) => sum + item.quantity, 0);
@@ -86,14 +93,14 @@ export async function getCart(userId: string) {
   };
 }
 
-export async function addCartItem(userId: string, input: AddCartItemInput) {
+export async function addCartItem(owner: CartOwner, input: AddCartItemInput) {
   const variant = await prisma.productVariant.findUnique({
     where: { id: input.variantId },
     select: { stock: true, currency: true },
   });
   if (!variant) throw new Error("VARIANT_NOT_FOUND");
 
-  const cart = await getOrCreateCart(userId);
+  const cart = await getOrCreateCart(owner);
 
   const existingItem = await prisma.cartItem.findUnique({
     where: { cartId_variantId: { cartId: cart.id, variantId: input.variantId } },
@@ -121,15 +128,15 @@ export async function addCartItem(userId: string, input: AddCartItemInput) {
     });
   }
 
-  return getCart(userId);
+  return getCart(owner);
 }
 
 export async function updateCartItem(
-  userId: string,
+  owner: CartOwner,
   itemId: string,
   input: UpdateCartItemInput,
 ) {
-  const cart = await getOrCreateCart(userId);
+  const cart = await getOrCreateCart(owner);
 
   const item = await prisma.cartItem.findFirst({
     where: { id: itemId, cartId: cart.id },
@@ -151,11 +158,11 @@ export async function updateCartItem(
     data: { quantity: input.quantity },
   });
 
-  return getCart(userId);
+  return getCart(owner);
 }
 
-export async function removeCartItem(userId: string, itemId: string) {
-  const cart = await getOrCreateCart(userId);
+export async function removeCartItem(owner: CartOwner, itemId: string) {
+  const cart = await getOrCreateCart(owner);
 
   const item = await prisma.cartItem.findFirst({
     where: { id: itemId, cartId: cart.id },
@@ -164,15 +171,15 @@ export async function removeCartItem(userId: string, itemId: string) {
 
   await prisma.cartItem.delete({ where: { id: item.id } });
 
-  return getCart(userId);
+  return getCart(owner);
 }
 
-export async function clearCart(userId: string) {
-  const cart = await getOrCreateCart(userId);
+export async function clearCart(owner: CartOwner) {
+  const cart = await getOrCreateCart(owner);
 
   await prisma.cartItem.deleteMany({
     where: { cartId: cart.id },
   });
 
-  return getCart(userId);
+  return getCart(owner);
 }

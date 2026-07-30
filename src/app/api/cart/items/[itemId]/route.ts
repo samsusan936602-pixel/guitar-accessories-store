@@ -1,7 +1,7 @@
 import { NextRequest } from "next/server";
 import { z } from "zod";
-import { generateRequestId, successResponse, validationError, unauthorizedError, notFoundError, errorResponse, internalError } from "@/lib/server/api-response";
-import { getAuthenticatedUser } from "@/lib/server/auth";
+import { generateRequestId, successResponse, validationError, notFoundError, errorResponse, internalError } from "@/lib/server/api-response";
+import { attachGuestCartCookie, resolveCartOwner } from "@/lib/server/cart-owner";
 import { updateCartItem, removeCartItem } from "@/server/services/cart.service";
 
 const updateCartItemSchema = z.object({
@@ -15,12 +15,8 @@ export async function PATCH(
   const requestId = generateRequestId();
   const { itemId } = await params;
 
-  const authPayload = await getAuthenticatedUser(request);
-  if (!authPayload) {
-    return unauthorizedError(requestId);
-  }
-
   try {
+    const resolved = await resolveCartOwner(request);
     const body = await request.json();
     const parsed = updateCartItemSchema.safeParse(body);
 
@@ -29,11 +25,21 @@ export async function PATCH(
         field: e.path.join("."),
         message: e.message,
       }));
-      return validationError("Validation failed", requestId, fields);
+      return attachGuestCartCookie(
+        validationError("Validation failed", requestId, fields),
+        resolved,
+      );
     }
 
-    const cart = await updateCartItem(authPayload.id, itemId, parsed.data);
-    return successResponse(cart, requestId);
+    const cart = await updateCartItem(
+      resolved.owner,
+      itemId,
+      parsed.data,
+    );
+    return attachGuestCartCookie(
+      successResponse(cart, requestId),
+      resolved,
+    );
   } catch (error) {
     if (error instanceof Error) {
       if (error.message === "NOT_FOUND") {
@@ -65,14 +71,13 @@ export async function DELETE(
   const requestId = generateRequestId();
   const { itemId } = await params;
 
-  const authPayload = await getAuthenticatedUser(request);
-  if (!authPayload) {
-    return unauthorizedError(requestId);
-  }
-
   try {
-    const cart = await removeCartItem(authPayload.id, itemId);
-    return successResponse(cart, requestId);
+    const resolved = await resolveCartOwner(request);
+    const cart = await removeCartItem(resolved.owner, itemId);
+    return attachGuestCartCookie(
+      successResponse(cart, requestId),
+      resolved,
+    );
   } catch (error) {
     if (error instanceof Error && error.message === "NOT_FOUND") {
       return notFoundError("Cart item not found", requestId);

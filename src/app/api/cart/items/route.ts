@@ -1,7 +1,7 @@
 import { NextRequest } from "next/server";
 import { z } from "zod";
-import { generateRequestId, successResponse, validationError, unauthorizedError, errorResponse, internalError } from "@/lib/server/api-response";
-import { getAuthenticatedUser } from "@/lib/server/auth";
+import { generateRequestId, successResponse, validationError, errorResponse, internalError } from "@/lib/server/api-response";
+import { attachGuestCartCookie, resolveCartOwner } from "@/lib/server/cart-owner";
 import { addCartItem } from "@/server/services/cart.service";
 
 const addCartItemSchema = z.object({
@@ -12,12 +12,8 @@ const addCartItemSchema = z.object({
 export async function POST(request: NextRequest) {
   const requestId = generateRequestId();
 
-  const authPayload = await getAuthenticatedUser(request);
-  if (!authPayload) {
-    return unauthorizedError(requestId);
-  }
-
   try {
+    const resolved = await resolveCartOwner(request);
     const body = await request.json();
     const parsed = addCartItemSchema.safeParse(body);
 
@@ -26,11 +22,17 @@ export async function POST(request: NextRequest) {
         field: e.path.join("."),
         message: e.message,
       }));
-      return validationError("Validation failed", requestId, fields);
+      return attachGuestCartCookie(
+        validationError("Validation failed", requestId, fields),
+        resolved,
+      );
     }
 
-    const cart = await addCartItem(authPayload.id, parsed.data);
-    return successResponse(cart, requestId);
+    const cart = await addCartItem(resolved.owner, parsed.data);
+    return attachGuestCartCookie(
+      successResponse(cart, requestId),
+      resolved,
+    );
   } catch (error) {
     if (error instanceof Error) {
       if (error.message === "VARIANT_NOT_FOUND") {
