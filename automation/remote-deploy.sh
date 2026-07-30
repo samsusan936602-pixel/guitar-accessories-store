@@ -148,7 +148,7 @@ if [[ -f $release/package-lock.json ]]; then
   (load_site_env; cd "$release"; export npm_config_cache="$npm_cache_dir"; npm ci --include=dev --ignore-scripts=false)
   rm -rf -- "$npm_cache_dir"
   npm_cache_dir=''
-  (load_site_env; cd "$release"; npm run build)
+  (load_site_env; cd "$release"; NODE_OPTIONS=--max-old-space-size=768 npm run build)
   package_runner=npm
 elif [[ -f $release/pnpm-lock.yaml ]]; then
   command -v corepack >/dev/null || { echo 'corepack is required for pnpm' >&2; exit 1; }
