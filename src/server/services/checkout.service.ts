@@ -11,7 +11,7 @@ import type { CartOwner } from "@/lib/server/cart-owner";
 import {
   CHECKOUT_CURRENCY,
   shippingMinorForSubtotal,
-} from "@/lib/server/checkout-rules";
+} from "@/lib/checkout-rules";
 import { prisma } from "@/lib/server/prisma";
 import {
   getStripe,

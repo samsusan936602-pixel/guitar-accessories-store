@@ -5,7 +5,7 @@ import {
   FREE_SHIPPING_THRESHOLD_MINOR,
   STANDARD_SHIPPING_MINOR,
   shippingMinorForSubtotal,
-} from "../../src/lib/server/checkout-rules";
+} from "../../src/lib/checkout-rules";
 
 describe("checkout commercial rules", () => {
   it("uses USD only", () => {

@@ -18,7 +18,7 @@
 - `src/lib/server/cart-owner.ts`: authenticated-or-guest identity resolution and cookie issuance.
 - `src/server/services/cart.service.ts`: owner-scoped cart operations.
 - `src/lib/server/stripe.ts`: lazy server-only Stripe client.
-- `src/lib/server/checkout-rules.ts`: USD and shipping calculations.
+- `src/lib/checkout-rules.ts`: shared USD and shipping calculations.
 - `src/server/services/checkout.service.ts`: session creation, safe status, and paid-order transaction.
 - `src/server/services/email.service.ts`: Brevo order notifications.
 - `src/app/api/checkout/session/route.ts`: create Embedded Checkout Session.
@@ -101,7 +101,7 @@ git commit -m "docs(architect): freeze Stripe checkout contract v2"
 - Modify: `package.json`
 - Modify: `package-lock.json`
 - Create: `test/frontend/checkout-rules.test.ts`
-- Create: `src/lib/server/checkout-rules.ts`
+- Create: `src/lib/checkout-rules.ts`
 
 - [ ] **Step 1: Install supported Stripe packages**
 
@@ -175,7 +175,7 @@ Expected: both exit 0.
 Commit:
 
 ```powershell
-git add package.json package-lock.json src/lib/server/checkout-rules.ts test/frontend/checkout-rules.test.ts
+git add package.json package-lock.json src/lib/checkout-rules.ts test/frontend/checkout-rules.test.ts
 git commit -m "chore(controller): add Stripe checkout dependencies"
 ```
 
