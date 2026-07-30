@@ -63,12 +63,12 @@ export function Header() {
   }, [mobileOpen, userMenuOpen]);
 
   useEffect(() => {
-    if (!authLoading && user) {
+    if (!authLoading) {
       void fetchCart();
     }
   }, [authLoading, fetchCart, user]);
 
-  const visibleCart = user ? cart : null;
+  const visibleCart = cart;
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();

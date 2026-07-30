@@ -1,8 +1,7 @@
 "use client";
 
-import { useEffect } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
-import { useAuth } from "@/contexts/AuthContext";
 import { useCart } from "@/contexts/CartContext";
 import { CartItem } from "@/components/cart/CartItem";
 import { CartSummary } from "@/components/cart/CartSummary";
@@ -10,21 +9,27 @@ import { EmptyState } from "@/components/ui/EmptyState";
 import { PageLoading } from "@/components/ui/LoadingSpinner";
 
 export default function CartPage() {
-  const { user, loading: authLoading } = useAuth();
-  const { cart, loading: cartLoading, fetchCart } = useCart();
+  const { cart, loading, error, fetchCart } = useCart();
+  const [ready, setReady] = useState(false);
+
+  const loadCart = useCallback(async () => {
+    setReady(false);
+    await fetchCart();
+    setReady(true);
+  }, [fetchCart]);
 
   useEffect(() => {
-    if (user) fetchCart();
-  }, [user, fetchCart]);
+    void loadCart();
+  }, [loadCart]);
 
-  if (authLoading || cartLoading) return <PageLoading />;
+  if (!ready || loading) return <PageLoading />;
 
-  if (!user) {
+  if (error) {
     return (
       <EmptyState
-        title="Please sign in"
-        description="You need to be signed in to view your cart."
-        action={{ label: "Sign In", href: "/auth/login" }}
+        title="Unable to load your cart"
+        description="Please check your connection and try again."
+        action={{ label: "Try Again", onClick: () => void loadCart() }}
       />
     );
   }

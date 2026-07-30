@@ -7,6 +7,8 @@ import type {
   ProductListData,
   Category,
   Cart,
+  CheckoutSessionClientConfig,
+  CheckoutSessionStatus,
   Order,
   OrderDetail,
   AdminProduct,
@@ -187,6 +189,20 @@ export async function removeCartItem(itemId: string) {
 
 export async function clearCart() {
   return request<Cart>("/api/cart/clear", { method: "POST" });
+}
+
+// ─── Checkout ───
+export async function createCheckoutSession() {
+  return request<CheckoutSessionClientConfig>(
+    "/api/checkout/session",
+    { method: "POST" },
+  );
+}
+
+export async function getCheckoutSessionStatus(sessionId: string) {
+  return request<CheckoutSessionStatus>(
+    `/api/checkout/session/${encodeURIComponent(sessionId)}`,
+  );
 }
 
 // ─── Orders ───

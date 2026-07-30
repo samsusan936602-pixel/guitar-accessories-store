@@ -95,6 +95,17 @@ export interface Cart {
   itemCount: number;
 }
 
+export interface CheckoutSessionClientConfig {
+  clientSecret: string;
+  publishableKey: string;
+}
+
+export interface CheckoutSessionStatus {
+  status: "open" | "complete" | "expired";
+  paymentStatus: "paid" | "unpaid" | "no_payment_required";
+  orderId: string | null;
+}
+
 export interface Order {
   id: string;
   status: "PENDING" | "CONFIRMED" | "SHIPPED" | "DELIVERED" | "CANCELLED";
