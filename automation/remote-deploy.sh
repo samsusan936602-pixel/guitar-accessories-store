@@ -76,7 +76,9 @@ done
 
 site_root=$(realpath -m "$site_root")
 release_root=$(realpath -m "$release_root")
-current_path=$(realpath -m "$current_path")
+current_name=$(basename "$current_path")
+current_parent=$(realpath -m "$(dirname "$current_path")")
+current_path="$current_parent/$current_name"
 shared_path=$(realpath -m "$shared_path")
 [[ $site_root == /var/www/* && $site_root != /var/www ]] || { echo 'unsafe resolved site root' >&2; exit 1; }
 [[ $release_root == "$site_root/"* && $current_path == "$site_root/"* && $shared_path == "$site_root/"* ]] || { echo 'resolved site paths escaped site root' >&2; exit 1; }
