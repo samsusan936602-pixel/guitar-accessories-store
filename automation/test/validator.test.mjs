@@ -6,12 +6,13 @@ import { spawnSync } from 'node:child_process';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { readSiteArtifact, validateSiteArtifacts } from '../site-validator.mjs';
-import { scanTextEntries } from '../artifact-scanner.mjs';
+import { collectTextEntries, scanTextEntries } from '../artifact-scanner.mjs';
 import * as portfolioValidator from '../validator.mjs';
 
 const cli = fileURLToPath(new URL('../validator-cli.mjs', import.meta.url));
 const siteCli = fileURLToPath(new URL('../site-validator-cli.mjs', import.meta.url));
 const initializeSite = fileURLToPath(new URL('../initialize-site.ps1', import.meta.url));
+const remoteDeploy = fileURLToPath(new URL('../remote-deploy.sh', import.meta.url));
 const powershell = join(process.env.SystemRoot, 'System32', 'WindowsPowerShell', 'v1.0', 'powershell.exe');
 
 function validPortfolio() {
@@ -259,6 +260,26 @@ test('artifact scanner accepts ordinary public output', () => {
   assert.deepEqual(scanTextEntries([{ path: 'out/index.html', text: '<h1>Example catalog</h1>' }]), []);
 });
 
+test('artifact scanner does not treat a bare database scheme literal as a credential', () => {
+  const findings = scanTextEntries([
+    { path: 'server/chunk.js', text: 'const scheme = `postgres://`;' },
+  ]);
+  assert.deepEqual(findings, []);
+});
+
+test('artifact collector skips vendored node_modules source', () => {
+  const root = mkdtempSync(join(tmpdir(), 'artifact-vendor-'));
+  mkdirSync(join(root, 'node_modules', 'example'), { recursive: true });
+  writeFileSync(
+    join(root, 'node_modules', 'example', 'index.js'),
+    'const docs = "postgres://user:password@example.invalid/database";',
+  );
+  writeFileSync(join(root, 'server.js'), 'console.log("runtime");');
+
+  const entries = collectTextEntries([root]);
+  assert.deepEqual(entries.map((entry) => entry.path), ['server.js']);
+});
+
 test('artifact scanner rejects private keys, env files, and source maps', () => {
   const findings = scanTextEntries([
     { path: 'out/.env.production', text: 'DATABASE_URL=postgres://secret' },
@@ -268,6 +289,16 @@ test('artifact scanner rejects private keys, env files, and source maps', () => 
   assert.match(findings.join('\n'), /environment file/);
   assert.match(findings.join('\n'), /source map/);
   assert.match(findings.join('\n'), /private key/);
+});
+
+test('remote deployment keeps shared environment outside standalone artifacts', () => {
+  const source = readFileSync(remoteDeploy, 'utf8');
+
+  assert.doesNotMatch(source, /ln -s "\$shared_path\/site\.env" "\$release\/\.env"/);
+  assert.match(source, /load_site_env/);
+  assert.match(source, /environment file detected in Next build output/);
+  assert.match(source, /cp -a "\$standalone_dir\/\." "\$release\/"/);
+  assert.match(source, /\[\[ -f \$release\/server\.js \]\]/);
 });
 
 test('artifact scanner rejects explicitly supplied forbidden terms', () => {
