@@ -82,6 +82,24 @@ shared_path=$(realpath -m "$shared_path")
 [[ $release_root == "$site_root/"* && $current_path == "$site_root/"* && $shared_path == "$site_root/"* ]] || { echo 'resolved site paths escaped site root' >&2; exit 1; }
 release="$release_root/$release_id"
 mkdir -p /var/lock/multi-site-sop "$release_root" "$shared_path"
+release_prepared=0
+release_switched=0
+runtime_stage=''
+
+cleanup_failed_release() {
+  status=$?
+  trap - EXIT
+  if ((status != 0 && release_switched == 0)); then
+    if [[ -n $runtime_stage && $runtime_stage == "$site_root/.runtime-"* && -e $runtime_stage ]]; then
+      rm -rf -- "$runtime_stage"
+    fi
+    if ((release_prepared == 1)) && [[ $release == "$release_root/"* && -e $release ]]; then
+      rm -rf -- "$release"
+    fi
+  fi
+  exit "$status"
+}
+trap cleanup_failed_release EXIT
 
 exec 9>"/var/lock/multi-site-sop/server-$server_lock_key.lock"
 flock -w 300 9 || { echo 'server deployment lock timeout' >&2; exit 1; }
@@ -93,6 +111,7 @@ fi
 
 [[ ! -e $release ]] || { echo "release already exists: $release" >&2; exit 1; }
 install -d -m 0750 "$release"
+release_prepared=1
 tar -xzf "$archive" -C "$release" --no-same-owner --no-same-permissions
 [[ -f $release/package.json ]] || { echo 'release has no package.json' >&2; exit 1; }
 
@@ -120,7 +139,7 @@ load_site_env() {
 }
 
 if [[ -f $release/package-lock.json ]]; then
-  (load_site_env; cd "$release"; npm ci --ignore-scripts=false; npm run build)
+  (load_site_env; cd "$release"; npm ci --ignore-scripts=false; npm cache clean --force; npm run build)
   package_runner=npm
 elif [[ -f $release/pnpm-lock.yaml ]]; then
   command -v corepack >/dev/null || { echo 'corepack is required for pnpm' >&2; exit 1; }
@@ -161,7 +180,22 @@ else
 
   standalone_dir="$release/.next/standalone"
   [[ -f $standalone_dir/server.js ]] || { echo 'node_server build did not create standalone server.js' >&2; exit 1; }
-  cp -a "$standalone_dir/." "$release/"
+  mkdir -p "$standalone_dir/.next"
+  cp -a "$release/.next/static" "$standalone_dir/.next/static"
+  if [[ -d $release/public ]]; then
+    cp -a "$release/public" "$standalone_dir/public"
+  fi
+  if [[ -d $release/data/products ]]; then
+    mkdir -p "$standalone_dir/data"
+    cp -a "$release/data/products" "$standalone_dir/data/products"
+  fi
+
+  runtime_stage="$site_root/.runtime-$release_id"
+  [[ ! -e $runtime_stage ]] || { echo 'standalone runtime staging path already exists' >&2; exit 1; }
+  mv "$standalone_dir" "$runtime_stage"
+  rm -rf -- "$release"
+  mv "$runtime_stage" "$release"
+  runtime_stage=''
   [[ -f $release/server.js ]] || { echo 'standalone server.js was not promoted to release root' >&2; exit 1; }
 
   service_user=$(systemctl show --property=User --value "$systemd_unit")
@@ -178,6 +212,7 @@ fi
 rm -f -- "$current_path.next"
 ln -s "$release" "$current_path.next"
 mv -Tf "$current_path.next" "$current_path"
+release_switched=1
 
 rollback_current() {
   echo 'health check failed; reverting only this site' >&2
