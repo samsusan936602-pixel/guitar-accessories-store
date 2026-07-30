@@ -2,13 +2,14 @@
 
 ## Outcome
 
-- Final production release: `20260730T162741Z`
-- Deployed source commit: `3f09ab496d165d6109c1a96ab8ae85fb715760d8`
+- Final production release: `20260730T165320Z`
+- Deployed source commit: `01bfa97ee859e728c64fad1ad9d75178037009b0`
 - Public URL: `https://jasnguyquaventa.com`
 - Runtime: Next.js standalone server behind Nginx and Cloudflare
 - Production catalog: 101 reviewed real products, all 101 active, with 101 unique variants
 - Guest checkout: product discovery, add-to-cart, cart isolation, `/checkout`, and Stripe Embedded Checkout verified
 - Payment policy: live Stripe mode, USD only, automatic tax enabled, United States shipping only
+- Stripe Adaptive Pricing: explicitly disabled so Checkout does not offer currency conversion
 - Shipping verified on the sampled checkout: USD 7.95 below the free-shipping threshold
 - Paid-order rows after QA: 0
 - No real payment or charge was submitted during verification
@@ -18,7 +19,7 @@
 | Check | Verified result |
 |---|---|
 | Deployment unit | `Result=success`, `ExecMainStatus=0` |
-| Current release | `/var/www/jasnguyquaventa-web/releases/20260730T162741Z` |
+| Current release | `/var/www/jasnguyquaventa-web/releases/20260730T165320Z` |
 | Application service | `active` |
 | Internal health | HTTP 200, application reports `ready` |
 | Public health | HTTP 200 |
@@ -46,6 +47,7 @@ The latest production-created Checkout Session reported:
 | Session status | `open` |
 | Payment status | `unpaid` |
 | Currency | `usd` |
+| Adaptive Pricing | disabled |
 | Automatic tax | enabled |
 | Allowed shipping countries | `US` only |
 | Sample subtotal | USD 24.99 |
@@ -87,9 +89,12 @@ Secrets and destination personal information are omitted from all commands and o
 | 2026-07-30 16:35 | EC2 production runtime | Stripe Checkout Session and webhook endpoint API reads | 0 | Live embedded USD checkout; automatic tax; US-only; one enabled webhook with the expected events |
 | 2026-07-30 16:36 | EC2 production runtime | Brevo domain and sender API reads | 0 | Domain verified/authenticated; support sender active |
 | 2026-07-30 16:36 | `D:\codex-project\web12` | crawler-user-agent HTTPS requests and public MX lookup | 0 | Four representative AI crawler UAs returned 200; Cloudflare MX records present |
+| 2026-07-30 16:53–16:57 | EC2 site root | systemd production deployment of the USD-only checkout patch | 0 | Release `20260730T165320Z` built, migrated with no pending migrations, switched, and passed internal and public health checks |
+| 2026-07-30 17:00 | production browser | new anonymous visitor: real product → cart → `/checkout` | 0 | Stripe Embedded Checkout showed US$32.94, US-only address selection, email, tax, and payment fields; no currency-conversion selector was present |
+| 2026-07-30 17:00 | production browser | separate anonymous visitor opens `/cart` | 0 | Cart displayed `Your cart is empty`, confirming guest-cart isolation |
+| 2026-07-30 17:01 | `D:\codex-project\web12` | `E2E_BASE_URL=https://jasnguyquaventa.com npm run test:e2e` | 0 | 5/5 production browser checks passed after the USD-only patch |
 
 ## Residual concerns
 
 - The full development-tool dependency audit reports 9 high advisories in the ESLint toolchain and requires breaking major-version upgrades. Those development-only packages are not shipped in the 117 MB standalone production runtime; the production dependency audit reports 0 vulnerabilities.
 - The previously accepted project concerns remain: no API rate limiter and no server-side JWT revocation list.
-

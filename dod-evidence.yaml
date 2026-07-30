@@ -8,7 +8,7 @@ contract:
 phase: deployment
 status: PASSED
 recorded_by: site-controller
-recorded_at: "2026-07-30T16:36:00Z"
+recorded_at: "2026-07-30T17:03:00Z"
 evidence:
   - command: "Production systemd deployment; npm run lint; npm run typecheck; npm run test; E2E_BASE_URL=https://jasnguyquaventa.com npm run test:e2e; production artifact, database, Stripe, Brevo, Cloudflare MX, crawler, and health verification"
     exit_code: 0
@@ -20,6 +20,16 @@ evidence:
     actor: site-controller
     summary: "Release 20260730T162741Z is healthy with 101 active real products; 45 unit tests and 5 production E2E tests pass; live Stripe Embedded Checkout and email infrastructure are verified without a real charge."
     artifact_sha256: 53f6b2a1ee11dab5e7b8bbfb29db325943ef39363405870508de8972af3381bc
+  - command: "Add adaptive_pricing: { enabled: false }; deploy release 20260730T165320Z; run anonymous browser checkout, isolated-cart, Stripe API, E2E, lint, and typecheck verification"
+    exit_code: 0
+    cwd: "D:\\codex-project\\web12"
+    commit_sha: 01bfa97ee859e728c64fad1ad9d75178037009b0
+    contract_sha256: e51faadef4d592eada0e7a833d7864d67271a15e4715dc89aa39a28e51ff8e0b
+    started_at: "2026-07-30T16:51:00Z"
+    finished_at: "2026-07-30T17:03:00Z"
+    actor: site-controller
+    summary: "The current live Stripe Checkout Session is USD with Adaptive Pricing disabled, automatic tax enabled, US-only shipping, and a guest cart flow that passes both manual browser and 5/5 automated E2E checks without a real charge."
+    artifact_sha256: null
 gates:
   requirements_traceable: PASSED
   contract_consistent: PASSED
@@ -29,7 +39,7 @@ gates:
   pii_and_secret_scan_passed: PASSED
   production_verified: PASSED
 integrity:
-  manifest_sha256: 47ed323fdddf541c5ef256d56fd2d9d402e0712d72776b032529ae347d7f939d
-  evidence_index_sha256: 53f6b2a1ee11dab5e7b8bbfb29db325943ef39363405870508de8972af3381bc
+  manifest_sha256: 576ceb706c661a1c01af26b3c031e3633828b06f2cb20ff4f7a09834057a3307
+  evidence_index_sha256: fc51ed379e60dc3f5ee89293a4f80a686bf33b0b13679eedb33f45a5352dd819
   sensitive_values_redacted: true
 blockers: []
