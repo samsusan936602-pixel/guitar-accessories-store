@@ -9,8 +9,8 @@ priority: 1
 scope_class: standardized_mvp
 contract:
   version: 2
-  commit: pending
-  sha256: pending
+  commit: 586c5715ab5d7a5ec05c0b0bc85610bf183125ac
+  sha256: e51faadef4d592eada0e7a833d7864d67271a15e4715dc89aa39a28e51ff8e0b
 budgets:
   target_wall_clock_minutes: 195
   hard_wall_clock_minutes: 240
