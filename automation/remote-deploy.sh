@@ -85,10 +85,14 @@ mkdir -p /var/lock/multi-site-sop "$release_root" "$shared_path"
 release_prepared=0
 release_switched=0
 runtime_stage=''
+npm_cache_dir=''
 
 cleanup_failed_release() {
   status=$?
   trap - EXIT
+  if [[ -n $npm_cache_dir && $npm_cache_dir == /dev/shm/npm-cache-* && -e $npm_cache_dir ]]; then
+    rm -rf -- "$npm_cache_dir"
+  fi
   if ((status != 0 && release_switched == 0)); then
     if [[ -n $runtime_stage && $runtime_stage == "$site_root/.runtime-"* && -e $runtime_stage ]]; then
       rm -rf -- "$runtime_stage"
@@ -139,7 +143,12 @@ load_site_env() {
 }
 
 if [[ -f $release/package-lock.json ]]; then
-  (load_site_env; cd "$release"; npm ci --ignore-scripts=false; npm cache clean --force; npm run build)
+  npm_cache_dir="/dev/shm/npm-cache-$site_id-$release_id"
+  install -d -m 0700 "$npm_cache_dir"
+  (load_site_env; cd "$release"; export npm_config_cache="$npm_cache_dir"; npm ci --ignore-scripts=false)
+  rm -rf -- "$npm_cache_dir"
+  npm_cache_dir=''
+  (load_site_env; cd "$release"; npm run build)
   package_runner=npm
 elif [[ -f $release/pnpm-lock.yaml ]]; then
   command -v corepack >/dev/null || { echo 'corepack is required for pnpm' >&2; exit 1; }
