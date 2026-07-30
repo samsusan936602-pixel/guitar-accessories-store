@@ -197,8 +197,8 @@ else
     cp -a "$release/public" "$standalone_dir/public"
   fi
   if [[ -d $release/data/products ]]; then
-    mkdir -p "$standalone_dir/data"
-    cp -a "$release/data/products" "$standalone_dir/data/products"
+    mkdir -p "$standalone_dir/data/products"
+    cp -a "$release/data/products/." "$standalone_dir/data/products/"
   fi
 
   runtime_stage="$site_root/.runtime-$release_id"
