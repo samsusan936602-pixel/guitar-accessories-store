@@ -205,7 +205,12 @@ export async function adminListOrders(params: AdminOrderListParams) {
   if (params.q) {
     where.OR = [
       { id: { contains: params.q, mode: "insensitive" } },
-      { user: { email: { contains: params.q, mode: "insensitive" } } },
+      {
+        customerEmail: {
+          contains: params.q,
+          mode: "insensitive",
+        },
+      },
     ];
   }
 
@@ -220,6 +225,7 @@ export async function adminListOrders(params: AdminOrderListParams) {
         totalMinor: true,
         itemCount: true,
         createdAt: true,
+        customerEmail: true,
         user: {
           select: {
             id: true,
@@ -242,7 +248,18 @@ export async function adminListOrders(params: AdminOrderListParams) {
   const data = hasMore ? items.slice(0, params.limit) : items;
   const nextCursor = hasMore ? data[data.length - 1].id : null;
 
-  return { items: data, nextCursor, total };
+  return {
+    items: data.map(({ customerEmail, user, ...order }) => ({
+      ...order,
+      user: user ?? {
+        id: "",
+        email: customerEmail,
+        name: "Guest",
+      },
+    })),
+    nextCursor,
+    total,
+  };
 }
 
 export async function adminGetOrder(orderId: string) {
@@ -257,6 +274,7 @@ export async function adminGetOrder(orderId: string) {
       itemCount: true,
       createdAt: true,
       note: true,
+      customerEmail: true,
       user: {
         select: {
           id: true,
@@ -285,6 +303,11 @@ export async function adminGetOrder(orderId: string) {
 
   return {
     ...order,
+    user: order.user ?? {
+      id: "",
+      email: order.customerEmail,
+      name: "Guest",
+    },
     shippingAddress: {
       id: "",
       label: null,
@@ -320,6 +343,7 @@ export async function adminUpdateOrder(
       totalMinor: true,
       itemCount: true,
       createdAt: true,
+      customerEmail: true,
       user: {
         select: {
           id: true,
@@ -330,7 +354,15 @@ export async function adminUpdateOrder(
     },
   });
 
-  return order;
+  const { customerEmail, user, ...data } = order;
+  return {
+    ...data,
+    user: user ?? {
+      id: "",
+      email: customerEmail,
+      name: "Guest",
+    },
+  };
 }
 
 export interface AdminUserListParams {
