@@ -36,6 +36,11 @@ export async function createOrder(
 
   const address = await prisma.address.findFirst({
     where: { id: input.shippingAddressId, userId },
+    include: {
+      user: {
+        select: { email: true },
+      },
+    },
   });
   if (!address) throw new Error("ADDRESS_NOT_FOUND");
 
@@ -90,6 +95,7 @@ export async function createOrder(
     const newOrder = await tx.order.create({
       data: {
         userId,
+        customerEmail: address.user.email,
         idempotencyKey,
         currency: "USD",
         subtotalMinor,
