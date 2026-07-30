@@ -297,7 +297,8 @@ test('remote deployment keeps shared environment outside standalone artifacts', 
   assert.doesNotMatch(source, /ln -s "\$shared_path\/site\.env" "\$release\/\.env"/);
   assert.match(source, /load_site_env/);
   assert.match(source, /environment file detected in Next build output/);
-  assert.match(source, /npm cache clean --force/);
+  assert.match(source, /npm_config_cache="\$npm_cache_dir"/);
+  assert.match(source, /\/dev\/shm\/npm-cache-/);
   assert.match(source, /mv "\$standalone_dir" "\$runtime_stage"/);
   assert.match(source, /rm -rf -- "\$release"/);
   assert.match(source, /\[\[ -f \$release\/server\.js \]\]/);
