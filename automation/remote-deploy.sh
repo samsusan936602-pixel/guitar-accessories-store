@@ -96,25 +96,52 @@ install -d -m 0750 "$release"
 tar -xzf "$archive" -C "$release" --no-same-owner --no-same-permissions
 [[ -f $release/package.json ]] || { echo 'release has no package.json' >&2; exit 1; }
 
-if [[ -f $shared_path/site.env ]]; then
-  ln -s "$shared_path/site.env" "$release/.env"
-fi
+load_site_env() {
+  local env_file="$shared_path/site.env"
+  local line key value
+  [[ -f $env_file ]] || return 0
+
+  while IFS= read -r line || [[ -n $line ]]; do
+    line=${line%$'\r'}
+    [[ -z $line || $line == \#* ]] && continue
+    [[ $line == *=* ]] || { echo 'shared environment contains an invalid line' >&2; return 1; }
+    key=${line%%=*}
+    value=${line#*=}
+    [[ $key =~ ^[A-Za-z_][A-Za-z0-9_]*$ ]] || { echo 'shared environment contains an invalid key' >&2; return 1; }
+    if ((${#value} >= 2)); then
+      if [[ ${value:0:1} == '"' && ${value: -1} == '"' ]]; then
+        value=${value:1:${#value}-2}
+      elif [[ ${value:0:1} == "'" && ${value: -1} == "'" ]]; then
+        value=${value:1:${#value}-2}
+      fi
+    fi
+    export "$key=$value"
+  done < "$env_file"
+}
 
 if [[ -f $release/package-lock.json ]]; then
-  (cd "$release" && npm ci --ignore-scripts=false && npm run build)
+  (load_site_env; cd "$release"; npm ci --ignore-scripts=false; npm run build)
   package_runner=npm
 elif [[ -f $release/pnpm-lock.yaml ]]; then
   command -v corepack >/dev/null || { echo 'corepack is required for pnpm' >&2; exit 1; }
-  (cd "$release" && corepack pnpm install --frozen-lockfile && corepack pnpm run build)
+  (load_site_env; cd "$release"; corepack pnpm install --frozen-lockfile; corepack pnpm run build)
   package_runner=pnpm
 elif [[ -f $release/yarn.lock ]]; then
   command -v corepack >/dev/null || { echo 'corepack is required for yarn' >&2; exit 1; }
-  (cd "$release" && corepack yarn install --immutable && corepack yarn build)
+  (load_site_env; cd "$release"; corepack yarn install --immutable; corepack yarn build)
   package_runner=yarn
 else
   echo 'a committed package-manager lockfile is required' >&2
   exit 1
 fi
+
+for build_root in "$release/.next" "$release/out"; do
+  [[ -d $build_root ]] || continue
+  if find "$build_root" -type f \( -name '.env' -o -name '.env.*' \) -print -quit | grep -q .; then
+    echo 'environment file detected in Next build output' >&2
+    exit 1
+  fi
+done
 
 if [[ $runtime_mode == static_export ]]; then
   [[ -d $release/out ]] || { echo 'static_export build did not create out/' >&2; exit 1; }
@@ -125,12 +152,23 @@ else
     exec 8>"/var/lock/multi-site-sop/migration-$migration_lock_key.lock"
     flock -w 300 8 || { echo 'database migration lock timeout' >&2; exit 1; }
     case $package_runner in
-      npm) (cd "$release" && npm exec -- prisma migrate deploy) ;;
-      pnpm) (cd "$release" && corepack pnpm exec prisma migrate deploy) ;;
-      yarn) (cd "$release" && corepack yarn prisma migrate deploy) ;;
+      npm) (load_site_env; cd "$release"; npm exec -- prisma migrate deploy) ;;
+      pnpm) (load_site_env; cd "$release"; corepack pnpm exec prisma migrate deploy) ;;
+      yarn) (load_site_env; cd "$release"; corepack yarn prisma migrate deploy) ;;
     esac
     flock -u 8
   fi
+
+  standalone_dir="$release/.next/standalone"
+  [[ -f $standalone_dir/server.js ]] || { echo 'node_server build did not create standalone server.js' >&2; exit 1; }
+  cp -a "$standalone_dir/." "$release/"
+  [[ -f $release/server.js ]] || { echo 'standalone server.js was not promoted to release root' >&2; exit 1; }
+
+  service_user=$(systemctl show --property=User --value "$systemd_unit")
+  service_group=$(systemctl show --property=Group --value "$systemd_unit")
+  [[ $service_user =~ ^[A-Za-z_][A-Za-z0-9_-]*$ ]] || { echo 'systemd unit has no safe service user' >&2; exit 1; }
+  [[ $service_group =~ ^[A-Za-z_][A-Za-z0-9_-]*$ ]] || service_group=$service_user
+  chown -R "$service_user:$service_group" "$release"
 fi
 
 previous=''
