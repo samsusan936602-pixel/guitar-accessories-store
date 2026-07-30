@@ -49,7 +49,9 @@ test("guest can add a product and mount Stripe Embedded Checkout", async ({
   ).toBeVisible();
   await expect(page.getByText("Calculated by Stripe")).toBeVisible();
   await expect(
-    page.locator('iframe[src*="checkout.stripe.com"]'),
+    page
+      .getByRole("region", { name: "Payment details" })
+      .locator("iframe"),
   ).toBeVisible({ timeout: 30_000 });
 });
 
@@ -66,7 +68,9 @@ test("a separate guest cannot see another guest cart", async ({
     }),
   ).toBeVisible();
   await expect(
-    isolatedPage.locator('iframe[src*="checkout.stripe.com"]'),
+    isolatedPage
+      .getByRole("region", { name: "Payment details" })
+      .locator("iframe"),
   ).toHaveCount(0);
 
   await isolatedContext.close();
