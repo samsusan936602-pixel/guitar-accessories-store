@@ -145,7 +145,7 @@ load_site_env() {
 if [[ -f $release/package-lock.json ]]; then
   npm_cache_dir="/dev/shm/npm-cache-$site_id-$release_id"
   install -d -m 0700 "$npm_cache_dir"
-  (load_site_env; cd "$release"; export npm_config_cache="$npm_cache_dir"; npm ci --ignore-scripts=false)
+  (load_site_env; cd "$release"; export npm_config_cache="$npm_cache_dir"; npm ci --include=dev --ignore-scripts=false)
   rm -rf -- "$npm_cache_dir"
   npm_cache_dir=''
   (load_site_env; cd "$release"; npm run build)
