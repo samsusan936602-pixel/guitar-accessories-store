@@ -1,5 +1,5 @@
 schema_version: "1.0.0"
-revision: 13
+revision: 14
 site_id: SITE-12
 state: DONE
 fact_policy:
@@ -7,9 +7,9 @@ fact_policy:
   evidence_required: true
   worker_inferences_allowed: false
 contract:
-  version: 1
-  commit: 76f1ef833b0e27d9c33104bad153078e7b1494ec
-  sha256: CE9A9A3DAD73C4AE89A78BC91A5709952038E2530481467BDC654C140B6E4263
+  version: 2
+  commit: 586c5715ab5d7a5ec05c0b0bc85610bf183125ac
+  sha256: e51faadef4d592eada0e7a833d7864d67271a15e4715dc89aa39a28e51ff8e0b
 verified_facts:
   - fact_id: FACT-INITIAL-001
     category: structural
@@ -21,16 +21,17 @@ verified_facts:
       - A formally superseding AGENTS.md rule
   - fact_id: FACT-CONTRACT-001
     category: contract
-    statement: API contract v1 remains frozen at the recorded OpenAPI SHA256.
-    last_verified_at: "2026-07-17T17:56:12+08:00"
+    statement: API contract v2, including guest cart and Stripe Embedded Checkout endpoints, remains frozen at the recorded OpenAPI SHA256.
+    last_verified_at: "2026-07-31T00:36:00+08:00"
     evidence_refs:
       - openapi.yaml
+      - project-manifest.yaml
   - fact_id: FACT-BUILD-001
     category: build
-    statement: Next.js production build and TypeScript typecheck pass with 32 generated routes, including the image-credits page.
-    last_verified_at: "2026-07-19T17:29:01+08:00"
+    statement: Next.js production build and TypeScript typecheck pass; the production build generates 35 static pages and includes the guest cart, embedded checkout, return, and Stripe webhook routes.
+    last_verified_at: "2026-07-31T00:36:00+08:00"
     evidence_refs:
-      - reports/qa-self-review.md
+      - reports/deployment-stripe-2026-07-30.md
   - fact_id: FACT-DATA-001
     category: data
     statement: The formal catalog and PostgreSQL contain 5 categories, 101 active real products, and 101 active unique-SKU variants; category counts are 20, 20, 20, 20, and 21.
@@ -57,12 +58,13 @@ verified_facts:
       - design-qa.md
   - fact_id: FACT-AUTOMATION-001
     category: quality
-    statement: Frontend unit tests and Common Chord browser E2E tests now exist and pass; this supersedes the earlier claim that no automated tests exist.
-    last_verified_at: "2026-07-17T17:52:26+08:00"
+    statement: Frontend unit tests and production browser E2E tests pass, including guest cart isolation, real-product add-to-cart, and semantic Stripe Embedded Checkout mounting.
+    last_verified_at: "2026-07-31T00:36:00+08:00"
     evidence_refs:
       - test/frontend/common-chord.test.ts
       - test/e2e/common-chord.spec.ts
-      - reports/qa-self-review.md
+      - test/e2e/guest-checkout.spec.ts
+      - reports/deployment-stripe-2026-07-30.md
   - fact_id: FACT-CONCERNS-001
     category: known_issues
     statement: Remaining accepted concerns are no API rate limiting and no server-side JWT blacklist.
@@ -125,28 +127,28 @@ verified_facts:
       - A later catalog or attribution change
   - fact_id: FACT-DEPLOYMENT-001
     category: deployment
-    statement: Release 20260723T122118Z is active on the EC2 origin and is publicly available through Cloudflare at https://jasnguyquaventa.com with strict TLS.
-    last_verified_at: "2026-07-23T20:46:00+08:00"
+    statement: Release 20260730T162741Z is active on the EC2 origin and is publicly available through Cloudflare at https://jasnguyquaventa.com with internal and public health checks returning HTTP 200.
+    last_verified_at: "2026-07-31T00:36:00+08:00"
     evidence_refs:
-      - reports/deployment-2026-07-23.md
+      - reports/deployment-stripe-2026-07-30.md
       - deployment/jasnguyquaventa-web.service
     invalidated_by:
       - A later production release or rollback
   - fact_id: FACT-PRODUCTION-DATA-001
     category: data
-    statement: The production PostgreSQL database was reset before migration and contains the reviewed catalog of 101 products.
-    last_verified_at: "2026-07-23T20:46:00+08:00"
+    statement: Production PostgreSQL contains 101 reviewed real products, all 101 active, with 101 unique variants; checkout QA created only open unpaid sessions and left 0 paid Order rows.
+    last_verified_at: "2026-07-31T00:36:00+08:00"
     evidence_refs:
-      - reports/deployment-2026-07-23.md
+      - reports/deployment-stripe-2026-07-30.md
       - prisma/migrations/20260723114500_init/migration.sql
     invalidated_by:
       - A later production database reset or catalog import
   - fact_id: FACT-EMAIL-001
     category: deployment
     statement: Cloudflare Email Routing actively forwards support@jasnguyquaventa.com to the verified Gmail destination, and Brevo reports the sender domain verified and authenticated with DKIM and DMARC.
-    last_verified_at: "2026-07-23T20:46:00+08:00"
+    last_verified_at: "2026-07-31T00:36:00+08:00"
     evidence_refs:
-      - reports/deployment-2026-07-23.md
+      - reports/deployment-stripe-2026-07-30.md
     invalidated_by:
       - A later DNS, destination-address, routing-rule, or Brevo-domain change
   - fact_id: FACT-OPERATIONS-001
@@ -168,6 +170,26 @@ verified_facts:
       - reports/cloudflare-crawler-policy-2026-07-24.md
     invalidated_by:
       - A later Cloudflare Bot Management, AI Crawl Control, WAF, or robots policy change
+  - fact_id: FACT-STRIPE-CHECKOUT-001
+    category: deployment
+    statement: Production uses live Stripe Embedded Checkout for guest purchases in USD, with automatic tax enabled, United States shipping only, the configured site shipping rules, and one enabled verified-webhook endpoint; no real charge was made during QA.
+    last_verified_at: "2026-07-31T00:36:00+08:00"
+    evidence_refs:
+      - reports/deployment-stripe-2026-07-30.md
+      - src/app/api/checkout/session/route.ts
+      - src/app/api/stripe/webhook/route.ts
+      - test/e2e/guest-checkout.spec.ts
+    invalidated_by:
+      - A later Stripe account, checkout policy, webhook, shipping-rule, tax, or application release change
+  - fact_id: FACT-PRODUCTION-DEPENDENCIES-001
+    category: quality
+    statement: The standalone production dependency audit reports 0 vulnerabilities; 9 high advisories remain confined to the non-shipped development lint toolchain and require breaking major-version upgrades.
+    last_verified_at: "2026-07-31T00:36:00+08:00"
+    evidence_refs:
+      - reports/deployment-stripe-2026-07-30.md
+      - package-lock.json
+    invalidated_by:
+      - A later package-lock or deployment-artifact change
 volatile_state_policy:
   storage: .agent-runtime/<run-id>/
   expires_when: The corresponding run ends or is superseded by a new run.
@@ -177,5 +199,5 @@ operational_state_policy:
 structural_state_policy:
   storage: docs/agent-memory/current-state.yaml
   expires_when: A related decision is formally superseded or its evidence becomes invalid.
-last_verified_at: "2026-07-24T18:49:00+08:00"
+last_verified_at: "2026-07-31T00:36:00+08:00"
 updated_by: site-controller

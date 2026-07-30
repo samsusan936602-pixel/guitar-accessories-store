@@ -1,25 +1,35 @@
 schema_version: "1.0.0"
 site_id: SITE-12
-run_id: run-20260715-000000-my-music-shop
+run_id: run-20260730-stripe-production
 contract:
-  version: 0
-  commit: null
-  sha256: null
-phase: requirements
-status: NOT_RUN
+  version: 2
+  commit: 586c5715ab5d7a5ec05c0b0bc85610bf183125ac
+  sha256: e51faadef4d592eada0e7a833d7864d67271a15e4715dc89aa39a28e51ff8e0b
+phase: deployment
+status: PASSED
 recorded_by: site-controller
-recorded_at: "2026-07-16T06:12:26.4407709Z"
-evidence: []
+recorded_at: "2026-07-30T16:36:00Z"
+evidence:
+  - command: "Production systemd deployment; npm run lint; npm run typecheck; npm run test; E2E_BASE_URL=https://jasnguyquaventa.com npm run test:e2e; production artifact, database, Stripe, Brevo, Cloudflare MX, crawler, and health verification"
+    exit_code: 0
+    cwd: "D:\\codex-project\\web12"
+    commit_sha: 7a2cdfe7dd9231d1b16350f30d4f66dcee792e8c
+    contract_sha256: e51faadef4d592eada0e7a833d7864d67271a15e4715dc89aa39a28e51ff8e0b
+    started_at: "2026-07-30T16:28:43Z"
+    finished_at: "2026-07-30T16:36:00Z"
+    actor: site-controller
+    summary: "Release 20260730T162741Z is healthy with 101 active real products; 45 unit tests and 5 production E2E tests pass; live Stripe Embedded Checkout and email infrastructure are verified without a real charge."
+    artifact_sha256: 53f6b2a1ee11dab5e7b8bbfb29db325943ef39363405870508de8972af3381bc
 gates:
-  requirements_traceable: NOT_RUN
-  contract_consistent: NOT_RUN
-  tests_passed: NOT_RUN
-  build_passed: NOT_RUN
-  rights_and_claims_passed: NOT_RUN
-  pii_and_secret_scan_passed: NOT_RUN
-  production_verified: NOT_APPLICABLE
+  requirements_traceable: PASSED
+  contract_consistent: PASSED
+  tests_passed: PASSED
+  build_passed: PASSED
+  rights_and_claims_passed: PASSED
+  pii_and_secret_scan_passed: PASSED
+  production_verified: PASSED
 integrity:
-  manifest_sha256: null
-  evidence_index_sha256: null
+  manifest_sha256: 47ed323fdddf541c5ef256d56fd2d9d402e0712d72776b032529ae347d7f939d
+  evidence_index_sha256: 53f6b2a1ee11dab5e7b8bbfb29db325943ef39363405870508de8972af3381bc
   sensitive_values_redacted: true
 blockers: []
