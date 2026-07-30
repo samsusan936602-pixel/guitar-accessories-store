@@ -1,16 +1,16 @@
 schema_version: "1.0.0"
-revision: 4
+revision: 5
 site_id: SITE-12
 project_name: guitar-accessories-store
 mode: production
 runtime_mode: node_server
-status: DONE
+status: BUILDING
 priority: 1
 scope_class: standardized_mvp
 contract:
-  version: 1
-  commit: 76f1ef833b0e27d9c33104bad153078e7b1494ec
-  sha256: ce9a9a3dad73c4ae89a78bc91a5709952038e2530481467bdc654c140b6e4263
+  version: 2
+  commit: pending
+  sha256: pending
 budgets:
   target_wall_clock_minutes: 195
   hard_wall_clock_minutes: 240
@@ -77,4 +77,4 @@ ownership:
   shared_files_owner: site-controller
   production_mutation_owner: deployment-operator
 updated_by: site-controller
-updated_at: "2026-07-23T12:46:00Z"
+updated_at: "2026-07-30T14:05:00Z"

@@ -1,19 +1,17 @@
 openapi: 3.1.0
 info:
   title: Guitar Accessories E-Commerce API
-  version: 1.0.0
+  version: 2.0.0
   description: |
     乐器配件电商 API 契约。面向美国市场的吉他配件销售平台。
     所有价格使用最小货币单位（美分）。认证采用 JWT Bearer。
-    支付功能暂未启用，API 结构已预留。
+    购物车支持登录用户和安全访客 Cookie；支付使用 Stripe Embedded Checkout。
   license:
     name: Proprietary
     identifier: LicenseRef-Proprietary
 servers:
-  - url: https://my-music-shop.example.invalid
+  - url: https://jasnguyquaventa.com
     description: Production
-  - url: http://localhost:3199
-    description: Local development
 
 tags:
   - name: System
@@ -27,7 +25,9 @@ tags:
   - name: Categories
     description: Product category listing
   - name: Cart
-    description: Shopping cart operations (authenticated)
+    description: Shopping cart operations for authenticated customers and guests
+  - name: Checkout
+    description: Stripe Embedded Checkout session and webhook operations
   - name: Orders
     description: Order creation and history (authenticated)
   - name: Admin Products
@@ -391,15 +391,16 @@ paths:
           $ref: "#/components/responses/RateLimited"
 
   # ════════════════════════════════════════════
-  #  Cart (Authenticated)
+  #  Cart (Authenticated or guest cookie)
   # ════════════════════════════════════════════
   /api/cart:
     get:
-      summary: Get current user's cart
+      summary: Get the current authenticated or guest cart
       tags: [Cart]
       operationId: getCart
       security:
         - bearerAuth: []
+        - guestCart: []
       responses:
         "200":
           description: Cart contents
@@ -407,8 +408,8 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/CartResult"
-        "401":
-          $ref: "#/components/responses/Unauthorized"
+        "400":
+          $ref: "#/components/responses/ValidationError"
 
   /api/cart/items:
     post:
@@ -417,6 +418,7 @@ paths:
       operationId: addCartItem
       security:
         - bearerAuth: []
+        - guestCart: []
       requestBody:
         required: true
         content:
@@ -432,8 +434,6 @@ paths:
                 $ref: "#/components/schemas/CartResult"
         "400":
           $ref: "#/components/responses/ValidationError"
-        "401":
-          $ref: "#/components/responses/Unauthorized"
         "409":
           description: Insufficient stock
           content:
@@ -448,6 +448,7 @@ paths:
       operationId: updateCartItem
       security:
         - bearerAuth: []
+        - guestCart: []
       parameters:
         - name: itemId
           in: path
@@ -469,8 +470,6 @@ paths:
                 $ref: "#/components/schemas/CartResult"
         "400":
           $ref: "#/components/responses/ValidationError"
-        "401":
-          $ref: "#/components/responses/Unauthorized"
         "404":
           $ref: "#/components/responses/NotFound"
         "409":
@@ -485,6 +484,7 @@ paths:
       operationId: removeCartItem
       security:
         - bearerAuth: []
+        - guestCart: []
       parameters:
         - name: itemId
           in: path
@@ -498,8 +498,6 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/CartResult"
-        "401":
-          $ref: "#/components/responses/Unauthorized"
         "404":
           $ref: "#/components/responses/NotFound"
 
@@ -510,6 +508,7 @@ paths:
       operationId: clearCart
       security:
         - bearerAuth: []
+        - guestCart: []
       responses:
         "200":
           description: Cart cleared
@@ -517,8 +516,84 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/CartResult"
-        "401":
-          $ref: "#/components/responses/Unauthorized"
+        "400":
+          $ref: "#/components/responses/ValidationError"
+
+  # ════════════════════════════════════════════
+  #  Checkout
+  # ════════════════════════════════════════════
+  /api/checkout/session:
+    post:
+      summary: Create or resume an embedded Stripe Checkout Session
+      tags: [Checkout]
+      operationId: createCheckoutSession
+      security:
+        - bearerAuth: []
+        - guestCart: []
+      responses:
+        "200":
+          description: Embedded Checkout client configuration
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CheckoutSessionResult"
+        "400":
+          $ref: "#/components/responses/ValidationError"
+        "409":
+          $ref: "#/components/responses/Conflict"
+
+  /api/checkout/session/{sessionId}:
+    get:
+      summary: Get a safe owner-bound Checkout Session status
+      tags: [Checkout]
+      operationId: getCheckoutSessionStatus
+      security:
+        - bearerAuth: []
+        - guestCart: []
+      parameters:
+        - name: sessionId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Safe payment and order status
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CheckoutStatusResult"
+        "404":
+          $ref: "#/components/responses/NotFound"
+
+  /api/stripe/webhook:
+    post:
+      summary: Receive signed Stripe Checkout events
+      tags: [Checkout]
+      operationId: receiveStripeWebhook
+      security: []
+      parameters:
+        - name: stripe-signature
+          in: header
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: true
+      responses:
+        "200":
+          description: Event accepted or already processed
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WebhookResult"
+        "400":
+          $ref: "#/components/responses/ValidationError"
 
   # ════════════════════════════════════════════
   #  Orders (Authenticated)
@@ -866,6 +941,10 @@ components:
       type: http
       scheme: bearer
       bearerFormat: JWT
+    guestCart:
+      type: apiKey
+      in: cookie
+      name: guest_cart
 
   parameters:
     PageCursor:
@@ -1230,15 +1309,55 @@ components:
       properties:
         quantity: { type: integer, minimum: 1, maximum: 99 }
 
-    # ─── Orders ───
-    CreateOrderItemInput:
+    # ─── Checkout ───
+    CheckoutSession:
       type: object
       additionalProperties: false
-      required: [variantId, quantity]
+      required: [clientSecret, publishableKey]
       properties:
-        variantId: { type: string }
-        quantity: { type: integer, minimum: 1, maximum: 99 }
+        clientSecret: { type: string, minLength: 1 }
+        publishableKey: { type: string, minLength: 1 }
 
+    CheckoutSessionResult:
+      type: object
+      additionalProperties: false
+      required: [ok, data, requestId]
+      properties:
+        ok: { const: true }
+        data: { $ref: "#/components/schemas/CheckoutSession" }
+        requestId: { type: string }
+
+    CheckoutStatus:
+      type: object
+      additionalProperties: false
+      required: [status, paymentStatus, orderId]
+      properties:
+        status:
+          type: string
+          enum: [open, complete, expired]
+        paymentStatus:
+          type: string
+          enum: [paid, unpaid, no_payment_required]
+        orderId:
+          type: [string, "null"]
+
+    CheckoutStatusResult:
+      type: object
+      additionalProperties: false
+      required: [ok, data, requestId]
+      properties:
+        ok: { const: true }
+        data: { $ref: "#/components/schemas/CheckoutStatus" }
+        requestId: { type: string }
+
+    WebhookResult:
+      type: object
+      additionalProperties: false
+      required: [received]
+      properties:
+        received: { const: true }
+
+    # ─── Orders ───
     CreateOrderInput:
       type: object
       additionalProperties: false
