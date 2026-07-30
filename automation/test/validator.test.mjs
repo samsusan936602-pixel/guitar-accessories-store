@@ -301,6 +301,8 @@ test('remote deployment keeps shared environment outside standalone artifacts', 
   assert.match(source, /\/dev\/shm\/npm-cache-/);
   assert.match(source, /npm ci --include=dev --ignore-scripts=false/);
   assert.match(source, /NODE_OPTIONS=--max-old-space-size=768 npm run build/);
+  assert.doesNotMatch(source, /current_path=\$\(realpath -m "\$current_path"\)/);
+  assert.match(source, /current_parent=\$\(realpath -m "\$\(dirname "\$current_path"\)"\)/);
   assert.match(source, /mv "\$standalone_dir" "\$runtime_stage"/);
   assert.match(source, /rm -rf -- "\$release"/);
   assert.match(source, /\[\[ -f \$release\/server\.js \]\]/);
