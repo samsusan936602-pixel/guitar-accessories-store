@@ -9,7 +9,7 @@ const SECRET_PATTERNS = [
   ['AWS access key', /\bAKIA[0-9A-Z]{16}\b/],
   ['GitHub token', /\bgh[oprsu]_[A-Za-z0-9_]{20,}\b/],
   ['generic bearer token', /\bBearer\s+[A-Za-z0-9._~+/-]{24,}={0,2}\b/i],
-  ['database connection string', /\b(?:postgres(?:ql)?|mysql|mongodb(?:\+srv)?):\/\/[^\s"'<>]+/i],
+  ['database connection string', /\b(?:postgres(?:ql)?|mysql|mongodb(?:\+srv)?):\/\/[^\s"'<>`]{4,}/i],
 ];
 
 function extension(path) {
@@ -41,6 +41,7 @@ export function collectTextEntries(roots, maxBytes = 5 * 1024 * 1024) {
   function visit(root, path) {
     const stats = statSync(path);
     if (stats.isDirectory()) {
+      if (basename(path).toLowerCase() === 'node_modules') return;
       for (const name of readdirSync(path)) visit(root, join(path, name));
       return;
     }
