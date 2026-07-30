@@ -230,6 +230,7 @@ export async function createEmbeddedCheckout(
     {
       ui_mode: "embedded_page",
       mode: "payment",
+      adaptive_pricing: { enabled: false },
       automatic_tax: { enabled: true },
       billing_address_collection: "required",
       customer_creation: "always",

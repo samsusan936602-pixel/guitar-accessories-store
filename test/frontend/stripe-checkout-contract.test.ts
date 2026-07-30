@@ -9,6 +9,7 @@ describe("Stripe checkout server contract", () => {
     );
 
     expect(source).toContain('ui_mode: "embedded_page"');
+    expect(source).toContain("adaptive_pricing: { enabled: false }");
     expect(source).toContain("automatic_tax: { enabled: true }");
     expect(source).toContain('allowed_countries: ["US"]');
     expect(source).toContain("shippingMinorForSubtotal");
