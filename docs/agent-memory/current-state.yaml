@@ -1,5 +1,5 @@
 schema_version: "1.0.0"
-revision: 15
+revision: 16
 site_id: SITE-12
 state: DONE
 fact_policy:
@@ -127,19 +127,19 @@ verified_facts:
       - A later catalog or attribution change
   - fact_id: FACT-DEPLOYMENT-001
     category: deployment
-    statement: Release 20260730T165320Z is active on the EC2 origin and is publicly available through Cloudflare at https://jasnguyquaventa.com with internal and public health checks returning HTTP 200.
-    last_verified_at: "2026-07-31T01:03:00+08:00"
+    statement: Release 20260828T092100Z is active on the Alibaba Cloud ECS origin at 47.90.241.167 and is publicly available through Cloudflare at https://jasnguyquaventa.com and https://www.jasnguyquaventa.com with HTTP 200 health checks.
+    last_verified_at: "2026-08-28T17:44:00+08:00"
     evidence_refs:
-      - reports/deployment-stripe-2026-07-30.md
+      - reports/deployment-alicloud-2026-08-28.md
       - deployment/jasnguyquaventa-web.service
     invalidated_by:
       - A later production release or rollback
   - fact_id: FACT-PRODUCTION-DATA-001
     category: data
-    statement: Production PostgreSQL contains 101 reviewed real products, all 101 active, with 101 unique variants; checkout QA created only open unpaid sessions and left 0 paid Order rows.
-    last_verified_at: "2026-07-31T00:36:00+08:00"
+    statement: The Alibaba Cloud production PostgreSQL database was initialized from the approved catalog and contains 5 categories, 101 reviewed real products, 101 unique variants, and 0 Order rows.
+    last_verified_at: "2026-08-28T17:44:00+08:00"
     evidence_refs:
-      - reports/deployment-stripe-2026-07-30.md
+      - reports/deployment-alicloud-2026-08-28.md
       - prisma/migrations/20260723114500_init/migration.sql
     invalidated_by:
       - A later production database reset or catalog import
@@ -153,10 +153,10 @@ verified_facts:
       - A later DNS, destination-address, routing-rule, or Brevo-domain change
   - fact_id: FACT-OPERATIONS-001
     category: deployment
-    statement: Production has daily validated PostgreSQL backups with seven-day retention and a five-minute systemd health-check timer.
-    last_verified_at: "2026-07-23T20:46:00+08:00"
+    statement: Alibaba Cloud production has a validated PostgreSQL backup with seven-day retention and enabled daily backup plus five-minute origin health-check systemd timers.
+    last_verified_at: "2026-08-28T17:44:00+08:00"
     evidence_refs:
-      - reports/deployment-2026-07-23.md
+      - reports/deployment-alicloud-2026-08-28.md
       - deployment/backup-production-db.sh
       - deployment/jasnguyquaventa-db-backup.timer
       - deployment/jasnguyquaventa-healthcheck.timer
@@ -173,7 +173,7 @@ verified_facts:
   - fact_id: FACT-STRIPE-CHECKOUT-001
     category: deployment
     statement: Production uses live Stripe Embedded Checkout for guest purchases in USD, with Adaptive Pricing explicitly disabled, automatic tax enabled, United States shipping only, the configured site shipping rules, and one enabled verified-webhook endpoint; no real charge was made during QA.
-    last_verified_at: "2026-07-31T01:03:00+08:00"
+    last_verified_at: "2026-08-28T17:44:00+08:00"
     evidence_refs:
       - reports/deployment-stripe-2026-07-30.md
       - src/app/api/checkout/session/route.ts
@@ -199,5 +199,5 @@ operational_state_policy:
 structural_state_policy:
   storage: docs/agent-memory/current-state.yaml
   expires_when: A related decision is formally superseded or its evidence becomes invalid.
-last_verified_at: "2026-07-31T01:03:00+08:00"
+last_verified_at: "2026-08-28T17:44:00+08:00"
 updated_by: site-controller
